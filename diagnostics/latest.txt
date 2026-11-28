@@ -1,167 +1,144 @@
-DIGEST RUN 2026-11-26T19:47:39.531684+00:00  status=ok  model=google/gemini-2.5-flash-lite  20.5s
-note: candidates_after_dedupe = 458
+DIGEST RUN 2026-11-28T18:25:02.317723+00:00  status=ok  model=google/gemini-2.5-flash-lite  119.0s
+note: candidates_after_dedupe = 193
 
-USAGE: 6 calls, 41,394 tokens in, 3,320 out, cost $0.0055
-   cluster                     1 calls     4,853 in     288 out
-   selection:atlanta           1 calls     5,196 in     631 out
-   selection:global            1 calls     8,032 in     653 out
-   selection:opinion           1 calls     5,550 in     551 out
-   selection:turkey            1 calls     9,322 in     546 out
-   selection:us-politics       1 calls     8,441 in     651 out
-RETRIES: http=0 connection=0 unparseable_reply=0
+USAGE: 6 calls, 28,478 tokens in, 3,315 out, cost $0.0037
+   cluster                     1 calls     4,125 in     233 out
+   selection:global            1 calls     5,401 in     603 out
+   selection:opinion           1 calls     1,750 in     548 out
+   selection:turkey            2 calls    11,570 in   1,255 out
+   selection:us-politics       1 calls     5,632 in     676 out
+RETRIES: http=0 connection=0 unparseable_reply=1
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics    105    15     13        6/6  quota reached
-  global          93    15      8        6/6  quota reached
-  turkey         103    14     11        2/4  ran out of events
-  atlanta         75    15     11        4/4  quota reached
-  opinion         82    15     15        5/5  quota reached
+  us-politics     66    15     13        6/6  quota reached
+  global          51    15     10        6/6  quota reached
+  turkey          56    15     13        0/4  ran out of events (2 events already taken by an earlier section)
+  atlanta          0     0      0        0/4  ran out of events
+  opinion         20    15     15        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   53%   0%   0%   7%  40%
-  global        27%  27%  27%  13%   7%
-  turkey        86%  14%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta       27%  13%  13%  20%  27%
-  opinion       73%   7%   7%   0%  13%   <- front-loaded: possible position bias
+  us-politics   40%   0%  13%  33%  13%
+  global        40%   7%   7%  27%  20%
+  turkey        40%  47%  13%   0%   0%   <- front-loaded: possible position bias
+  opinion       20%  27%  13%  13%  27%
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   5 ->   1
-  atlanta      GPB             25 ->   5 ->   1
-  atlanta      WSB-TV          25 ->   5 ->   2
-  global       AP              25 ->   1 ->   0
-  global       BBC             20 ->   6 ->   2
-  global       Guardian        20 ->   2 ->   1
+  atlanta      AJC              0 ->   0 ->   0
+  atlanta      GPB              0 ->   0 ->   0
+  atlanta      WSB-TV           0 ->   0 ->   0
+  global       AP               0 ->   0 ->   0
+  global       BBC             20 ->   5 ->   2
+  global       Guardian        20 ->   4 ->   1
   global       HDN              0 ->   0 ->   1
-  global       NYT             15 ->   4 ->   2
-  global       Reuters         25 ->   2 ->   0
-  opinion      AJC             25 ->   0 ->   0   <- zero picks
-  opinion      BBC             25 ->   1 ->   1
-  opinion      NPR             21 ->   1 ->   1
-  opinion      NYT             20 ->  11 ->   2
-  opinion      Sözcü            3 ->   0 ->   0
-  opinion      T24             13 ->   2 ->   1
-  turkey       BBC Türkçe      12 ->   1 ->   1
-  turkey       Cumhuriyet      12 ->   1 ->   1
-  turkey       HDN             20 ->  12 ->   0
-  turkey       Now TV          25 ->   0 ->   0   <- zero picks
+  global       NYT             15 ->   6 ->   2
+  global       Reuters          0 ->   0 ->   0
+  opinion      AJC              0 ->   0 ->   0
+  opinion      BBC              0 ->   0 ->   0
+  opinion      NPR              0 ->   0 ->   0
+  opinion      NYT             20 ->  15 ->   5
+  opinion      Sözcü            0 ->   0 ->   0
+  opinion      T24              0 ->   0 ->   0
+  turkey       BBC Türkçe      12 ->   2 ->   0
+  turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
+  turkey       HDN             20 ->  13 ->   0
+  turkey       Now TV           0 ->   0 ->   0
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP              25 ->   0 ->   0   <- zero picks
-  us-politics  BBC             22 ->   0 ->   0   <- zero picks
-  us-politics  NPR             10 ->   3 ->   2
-  us-politics  NYT             25 ->   8 ->   2
-  us-politics  PBS NewsHour    20 ->   1 ->   0
-  us-politics  ProPublica       7 ->   3 ->   2
+  turkey       T24              0 ->   0 ->   0
+  us-politics  AP               0 ->   0 ->   0
+  us-politics  BBC             21 ->   2 ->   2
+  us-politics  NPR              9 ->   2 ->   1
+  us-politics  NYT             25 ->   6 ->   1
+  us-politics  PBS NewsHour    15 ->   5 ->   2
+  us-politics  ProPublica       1 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  us-politics | AP
-      2 baby meerkats make their debut at a Peruvian zoo, spotlighting conservation
-      Heavy rain, wind and flooding plague much of US on Thanksgiving holiday
-      Schizophrenic man found guilty of attempted murders of 14 people, including 10 on London-b
-  us-politics | BBC
-      Fireball steals the show during Thanksgiving drone display in Indiana
-      Pregnant US inmate escapes in prison vehicle after medical appointment
-      US Army says controlled blast of explosives in Iowa was 'huge success'
+  us-politics | ProPublica
+      FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns
+  turkey | Cumhuriyet
+      Bolu’da mahsur kalan öğrencilerin aracı balçıktan çıkarıldı: Araçta kalan çocukların çamur
+      Potadaki derbide kazanan Galatasaray Çağdaş Faktoring
+      Gaziantep FK üst üste 8. mağlubiyetini aldı
   turkey | Sözcü
-      Güneş nereye giderse o yöne dönecek ev inşa edecekler
-      Denizli’de feci kaza: Devrilen TIR’ın 29 yaşındaki sürücüsü kurtarılamadı
-      Nehirleri istila eden bitkiyi iş makineleriyle bile temizleyemiyorlar
-  turkey | T24
-      #taksim yeşilyurt
-      CANLI | Anayasa Mahkemesi, Ekrem İmamoğlu’nun tutukluluğuna yaptığı itirazı reddetti!
-      Ayrılık sonrası yükselen trend: Boşanma yüzüğü nedir?
-  turkey | Now TV
-      Yeraltı Dizisi 24 Bölüm
-      Anne Yarısı Dizisi 9 Bölüm
-      Ömür Usta Dizisi 9 Bölüm
-  opinion | AJC
-      AJC goes behind the scenes of Hulu’s ‘The Circle’ in Midtown Atlanta
-      How to watch Georgia vs. Georgia Tech football, TV channel, streaming info
-  opinion | Sözcü
-      Çalışma hayatında devrim niteliğinde dönüşüm: Diploma dönemi bitiyor
-      Arkadaşlıkları bitiren 6 masum söz
+      California'da 5 büyüklüğünde deprem oldu
+      Batman'da alacak-verecek anlaşmazlığı! Silahlı kavgada 5 tutuklama
+      İsrail Sınır Tanımayan Doktorları hedef aldı: DSÖ’den saldırıya tepki
 
 CLUSTERING
-  AI clustering: ok   74 candidates -> 58 groups   sizes {1: 47, 2: 6, 3: 5}
+  AI clustering: ok   60 candidates -> 49 groups   sizes {1: 43, 2: 3, 3: 2, 5: 1}
   response repairs: none
   auto-merged by similarity: 0
   WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
-  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
+  CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
+      cluster-16 ['global', 'turkey']
+      cluster-27 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-8 (3)
-          NPR: Sen. Tim Kaine, D-Va., shares why he opposes Trump's proposed tariffs
+      cluster-0 (2)
+          NYT: Trump Administration’s Cuts to SNAP Threaten Free School Meals
+          NYT: Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps
+      cluster-1 (2)
           NPR: Trump administration proposes new tariffs on goods from major U.S. trading partners
-          PBS NewsHour: Trump administration to raise tariffs on China, EU, Brazil and others
+          BBC: US announces new tariffs on host of countries including China
       cluster-15 (3)
-          NYT: Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say
-          Reuters: Two Italians killed in attack on Kuwait site, Iran denies involvement
-          BBC: Two Italians killed in strike in Kuwait, as Iran denies responsibility
-      cluster-18 (2)
-          NYT: 13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain
-          BBC: Thirteen dead as mine disaster highlights illegal hunt for gold
-      cluster-19 (2)
-          NYT: Brazilian Duped Into Fighting for Russia: ‘War Is Hell’
-          NYT: Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia
-      cluster-20 (3)
-          BBC: Deadly fire erupts near Cairo killing dozens of people
-          BBC: Egyptian authorities arrest motorist over tanker crash that killed 31
-          AP: Fuel tanker crash ignites a massive fire on a highway surrounding Cairo, killing at least 31 people
-      cluster-27 (3)
-          BBC: Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza
-          Reuters: Hamas weighs response after Israel kills 10 people in Gaza
-          Guardian: Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says
-      cluster-31 (2)
-          BBC Türkçe: Anayasa Mahkemesi'nden İmamoğlu'nun tutukluluk itirazına ret
-          HDN: Turkish top court rejects İmamoğlu’s appeal against arrest
-      cluster-34 (2)
-          HDN: $330 million plant to cut Türkiye’s chemical imports
-          Cumhuriyet: Rusya’dan Türkiye’ye 330 milyon dolarlık petrokimya yatırımı: Başbakan Yardımcısı, tesisin açılışına
-      cluster-44 (2)
-          WSB-TV: Fulton County wins emergency stay in fight over unredacted 2020 election records
-          GPB: Judge halts order for Georgia's Fulton County to give 2020 election records to State Election Board
-      cluster-50 (3)
-          WSB-TV: Georgia governor-elect Keisha Lance Bottoms announces inauguration plans
-          AJC: How Brian Kemp and Keisha Lance Bottoms can unite behind Georgia veterans
-          GPB: Inauguration ceremony for Gov.-elect Bottoms set for Jan. 12 in Atlanta's State Farm Arena
-      cluster-57 (2)
-          GPB: Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says
-          GPB: U.S. Judge rules FCC violated ABC's free speech rights to please Trump
-  LEXICAL AUDIT (similar but not merged): 0 shown
+          NYT: Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says
+          Guardian: Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says
+          BBC: Two staff killed in Israeli strike on Gaza medical clinic, MSF says
+      cluster-16 (5)
+          HDN: Spanish vote opens election cycle with wider EU stakes
+          NYT: Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say
+          Guardian: Spain to vote in election that could put far right in power for first time since Franco
+          BBC: Spanish PM and rivals rally supporters in final pitch for votes
+          BBC Türkçe: İspanya seçimleri: Sanchez iktidarda kalabilecek mi, aşırı sağcı Vox kilit parti mi olacak?
+      cluster-27 (2)
+          BBC: Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
+          BBC Türkçe: Zelenskiy BBC'ye konuştu: Trump-Putin dostluğu 'tuhaf'
+      cluster-28 (3)
+          NYT: Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.
+          Guardian: Argentina fails to block oil drilling off Falkland Islands
+          BBC: Argentina's bid to stop Falklands oil drilling rejected
+  LEXICAL AUDIT (similar but not merged): 1 shown
+      0.21  HDN: Turkish goods and services exports reach record $413 billion  |  HDN: Türkiye, Russia reaffirm $100 bln bilateral trade target
 
 SCORES (min / median / max)
   us-politics   picks 6 / 7 / 8        published 7 / 7.0 / 8
-  global        picks 7 / 8 / 9        published 5 / 8.0 / 9
-  turkey        picks 5 / 7.0 / 8      published 7 / 7.5 / 8
-  atlanta       picks 5 / 6 / 8        published 6 / 7.0 / 8
-  opinion       picks 5 / 7 / 8        published 6 / 6 / 8
+  global        picks 5 / 7 / 9        published 7 / 8.0 / 9
+  turkey        picks 6 / 7 / 9        published -
+  atlanta       picks None / None / None published -
+  opinion       picks 6 / 8 / 9        published 9 / 9 / 9
 
-PUBLISHED (23) section | score | age | source | title
- * us-politics    8    9.7h  NYT: Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress
-   us-politics    7   33.8h  ProPublica: An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset
-   us-politics    7    8.1h  NPR: Sen. Tim Kaine, D-Va., shares why he opposes Trump's proposed tariffs
-   us-politics    8   25.8h  NYT: C.I.A. Waterboarded More Detainees Than It Admitted, F.B.I. Interview Suggests
-   us-politics    7   57.8h  ProPublica: Delayed Cancer Treatment. Missed Medication. How a Popular Insurance Plan’s Use of Prior Authorization Hurt Patients.
-   us-politics    7   46.7h  NPR: The U.S. government is investigating Iranian ties to as many as 50 hacked commercial vessels
- * global         9    0.2h  NYT: Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say
-   global         8   10.6h  BBC: Deadly fire erupts near Cairo killing dozens of people
-   global         8    1.6h  Guardian: What would happen if Russia detonated a nuclear weapon in space?
-   global         5    7.5h  HDN: Netanyahu’s grip on Israeli parliament weakens
-   global         8    4.9h  NYT: 13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain
-   global         8    3.4h  BBC: Nine injured, three critically, after Bangkok oil refinery explosion
- * turkey         8    7.5h  BBC Türkçe: Anayasa Mahkemesi'nden İmamoğlu'nun tutukluluk itirazına ret
-   turkey         7    0.7h  Cumhuriyet: Rusya’dan Türkiye’ye 330 milyon dolarlık petrokimya yatırımı: Başbakan Yardımcısı, tesisin açılışına katıldı
- * atlanta        8   24.0h  WSB-TV: Fulton County wins emergency stay in fight over unredacted 2020 election records
-   atlanta        7    6.6h  GPB: Georgia leads nation in permanent loss of forest land
-   atlanta        6    1.3h  AJC: Atlanta adds 20,500 jobs, but unemployment edges higher
-   atlanta        7    2.0h  WSB-TV: Georgia city targeted in cyberattack day before Thanksgiving
- * opinion        8    7.6h  NYT: Don’t Sign Up for Debt This Black Friday
-   opinion        6   70.8h  T24: Hakan Okçal | COP31 Antalya İklim Zirvesi anlaşma sağlanamadan kapandı: Suçlu fosil yakıt lobisi
-   opinion        6   34.1h  NPR: Iowans are worried about toxic fallout from a planned detonation. A look at the risks
-   opinion        6    1.4h  BBC: Second court defeat for Trump's deep-sea mining ambitions
-   opinion        8    2.4h  NYT: These Batteries Are Big. And They’re Revolutionizing America’s Power Supply.
+PUBLISHED (17) section | score | age | source | title
+ * us-politics    8   50.7h  NYT: Trump Administration’s Cuts to SNAP Threaten Free School Meals
+   us-politics    8   32.5h  NPR: Trump effectively ended asylum. Advocates look to the Supreme Court to restore it
+   us-politics    7   46.5h  BBC: Analysis: Why Trump's new tariffs are less of a threat
+   us-politics    7   18.8h  PBS NewsHour: Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership
+   us-politics    7   25.6h  PBS NewsHour: Republicans rethink tariffs, giving Democrats an opening to challenge Trump
+   us-politics    7   62.3h  BBC: US announces new tariffs on host of countries including China
+ * global         9    0.5h  NYT: Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says
+   global         8    1.2h  Guardian: Counter-terrorism police watching far-right group who pose as security guards
+   global         8   12.0h  HDN: EU leaders fail to agree on seven-year budget
+   global         7   23.7h  BBC: Weary of war but with no sign of backing down, Kyiv faces another punishing winter
+   global         8    0.9h  NYT: Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say
+   global         7   24.4h  BBC: Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
+ * opinion        9   40.8h  NYT: Abandon All Hope, Ye Who Enter Airports
+   opinion        9    3.2h  NYT: I Interrogated Saddam Hussein. This Is What We Got Wrong.
+   opinion        9   31.4h  NYT: I Prosecuted Government Corruption. We’re in Trouble.
+   opinion        9    6.4h  NYT: I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.
+   opinion        9    6.4h  NYT: Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
 
-FEED PROBLEMS (0)
+FEED PROBLEMS (13)
+  us-politics | AP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en
+  global | AP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:apnews.com&hl=en-US&gl=US&ceid=US:en
+  global | Reuters: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:reuters.com&hl=en-US&gl=US&ceid=US:en
+  turkey | T24: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:t24.com.tr&hl=tr&gl=TR&ceid=TR:tr
+  turkey | Now TV: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:nowtv.com.tr&hl=tr&gl=TR&ceid=TR:tr
+  atlanta | AJC: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ajc.com+when:3d&hl=en-US&gl=US&ceid=US:en
+  atlanta | WSB-TV: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:wsbtv.com+when:3d&hl=en-US&gl=US&ceid=US:en
+  atlanta | GPB: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:gpb.org+when:3d&hl=en-US&gl=US&ceid=US:en
+  opinion | NPR: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:npr.org+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
+  opinion | BBC: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:bbc.com+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
+  opinion | T24: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:t24.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr
+  opinion | AJC: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ajc.com+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
+  opinion | Sözcü: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:sozcu.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr

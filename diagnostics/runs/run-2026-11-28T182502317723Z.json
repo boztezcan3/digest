@@ -1,0 +1,790 @@
+{
+ "started": "2026-11-28T18:25:02.317723+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 193
+ },
+ "counters": {
+  "parse_retries": 1
+ },
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 18,
+   "unseen": 17,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 19,
+   "unseen": 19,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 24,
+   "in_window": 21,
+   "unseen": 21,
+   "sent": 21,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 9,
+   "sent": 9,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 1,
+   "unseen": 1,
+   "sent": 1,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 58,
+   "in_window": 54,
+   "unseen": 53,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 40,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 26,
+   "in_window": 26,
+   "unseen": 26,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:apnews.com&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:reuters.com&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 17,
+   "in_window": 16,
+   "unseen": 16,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:t24.com.tr&hl=tr&gl=TR&ceid=TR:tr"
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:nowtv.com.tr&hl=tr&gl=TR&ceid=TR:tr"
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ajc.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:wsbtv.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:gpb.org+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 37,
+   "unseen": 35,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:npr.org+opinion+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:bbc.com+opinion+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:t24.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr"
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ajc.com+opinion+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:sozcu.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr"
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 28478,
+  "completion_tokens": 3315,
+  "cost": 0.0037195699999999997,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 5632,
+    "completion_tokens": 676
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 5401,
+    "completion_tokens": 603
+   },
+   "selection:turkey": {
+    "calls": 2,
+    "prompt_tokens": 11570,
+    "completion_tokens": 1255
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 1750,
+    "completion_tokens": 548
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4125,
+    "completion_tokens": 233
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 66,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    0,
+    2,
+    5,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "BBC": 21,
+    "PBS NewsHour": 15,
+    "NPR": 9,
+    "ProPublica": 1
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "BBC": 2,
+    "PBS NewsHour": 5,
+    "NPR": 2
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 8
+  },
+  "global": {
+   "candidates": 51,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    1,
+    1,
+    4,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 16
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 4,
+    "BBC": 5
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 56,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    7,
+    2,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12
+   },
+   "by_source_picks": {
+    "HDN": 13,
+    "BBC Türkçe": 2
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Bolu’da mahsur kalan öğrencilerin aracı balçıktan çıkarıldı: Araçta kalan çocukların çamur",
+     "Potadaki derbide kazanan Galatasaray Çağdaş Faktoring",
+     "Gaziantep FK üst üste 8. mağlubiyetini aldı"
+    ],
+    "Sözcü": [
+     "California'da 5 büyüklüğünde deprem oldu",
+     "Batman'da alacak-verecek anlaşmazlığı! Silahlı kavgada 5 tutuklama",
+     "İsrail Sınır Tanımayan Doktorları hedef aldı: DSÖ’den saldırıya tepki"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 0,
+   "picks": 0,
+   "position_quintiles": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {},
+   "by_source_picks": {},
+   "zero_pick_sources": {},
+   "score_min": null,
+   "score_median": null,
+   "score_max": null
+  },
+  "opinion": {
+   "candidates": 20,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    4,
+    2,
+    2,
+    4
+   ],
+   "by_source_candidates": {
+    "NYT": 20
+   },
+   "by_source_picks": {
+    "NYT": 15
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 0,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 0,
+   "distinct_events": 0,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 15,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 60,
+  "groups": 49,
+  "size_histogram": {
+   "1": 43,
+   "2": 3,
+   "3": 2,
+   "5": 1
+  },
+  "auto_merged": [],
+  "weak_links": [],
+  "cross_section": [
+   {
+    "cluster": "cluster-16",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   },
+   {
+    "cluster": "cluster-27",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Administration’s Cuts to SNAP Threaten Free School Meals"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-1",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Trump administration proposes new tariffs on goods from major U.S. trading partners"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "US announces new tariffs on host of countries including China"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-16",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "Spanish vote opens election cycle with wider EU stakes"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Spain to vote in election that could put far right in power for first time since Franco"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Spanish PM and rivals rally supporters in final pitch for votes"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "İspanya seçimleri: Sanchez iktidarda kalabilecek mi, aşırı sağcı Vox kilit parti mi olacak?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-27",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Zelenskiy BBC'ye konuştu: Trump-Putin dostluğu 'tuhaf'"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-28",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know."
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Argentina fails to block oil drilling off Falkland Islands"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.21,
+    "a": "HDN: Turkish goods and services exports reach record $413 billion",
+    "b": "HDN: Türkiye, Russia reaffirm $100 bln bilateral trade target"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Administration’s Cuts to SNAP Threaten Free School Meals",
+   "link": "https://www.nytimes.com/2026/11/26/us/politics/snap-food-stamps-school-meals.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 50.7,
+   "summary": "Cuts to the Supplemental Nutrition Assistance Program by the Trump administration may impact free school meals for children."
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+   "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
+   "score": 8,
+   "star": false,
+   "age_hours": 32.5,
+   "summary": "Trump's immigration changes have effectively ended asylum; advocates are now looking to the Supreme Court to restore it."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Analysis: Why Trump's new tariffs are less of a threat",
+   "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 46.5,
+   "summary": "Analysis suggests Trump's new tariffs are less of a threat as other countries have rerouted trade and are looking beyond his tenure."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership",
+   "score": 7,
+   "star": false,
+   "age_hours": 18.8,
+   "summary": "Brooks and Capehart discuss Trump's new tariffs, Nvidia's future, and Democratic leadership, including Trump's relationship with Putin."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
+   "link": "https://www.pbs.org/newshour/politics/republicans-rethink-tariffs-giving-democrats-an-opening-to-challenge-trump",
+   "score": 7,
+   "star": false,
+   "age_hours": 25.6,
+   "summary": "Republicans are reconsidering tariffs after election losses, potentially opening an avenue for Democrats to challenge Trump's trade agenda."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "US announces new tariffs on host of countries including China",
+   "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 62.3,
+   "summary": "US announces new tariffs on a host of countries including China and the EU, impacting many of America's biggest trading partners."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+   "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 0.5,
+   "summary": "Israeli strike kills two Doctors Without Borders workers at Gaza clinic; Israel claims it targeted Hamas operatives."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Counter-terrorism police watching far-right group who pose as security guards",
+   "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.2,
+   "summary": "Counter-terrorism police are monitoring a far-right group in Britain that poses as security guards and has threatened a Muslim event."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "EU leaders fail to agree on seven-year budget",
+   "link": "https://www.hurriyetdailynews.com/eu-leaders-fail-to-agree-on-seven-year-budget-229935",
+   "score": 8,
+   "star": false,
+   "age_hours": 12.0,
+   "summary": "EU leaders failed to agree on the bloc’s 2028-2034 budget after talks ended early on November 27."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 23.7,
+   "summary": "Weary of war, Ukraine faces another punishing winter with questions persisting about how the conflict will end."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+   "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.9,
+   "summary": "Far-right activists have inflamed France's unrest, fighting left-wing counterparts in multiple towns, officials say."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+   "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 24.4,
+   "summary": "Zelensky criticizes the 'strange' Trump-Putin friendship and says the US is not pushing Russia hard enough for peace."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Abandon All Hope, Ye Who Enter Airports",
+   "link": "https://www.nytimes.com/2026/11/25/opinion/airports-travel-holiday.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 40.8,
+   "summary": "The author compares the punishing experience of navigating airports to Dante's Inferno."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "I Interrogated Saddam Hussein. This Is What We Got Wrong.",
+   "link": "https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 3.2,
+   "summary": "An FBI interrogator of Saddam Hussein reflects on what pre-war profilers got wrong about the Iraqi dictator."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "I Prosecuted Government Corruption. We’re in Trouble.",
+   "link": "https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 31.4,
+   "summary": "A former prosecutor warns that federal prosecutors will struggle to convict corrupt government officials for years."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
+   "link": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 6.4,
+   "summary": "A Holocaust survivor reflects on a play depicting the leisure time of SS guards, finding their humanity more disturbing than monstrosity."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn",
+   "link": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 6.4,
+   "summary": "The author argues Trump's attacks on the ICC leave victims of figures like Rodrigo Duterte with no recourse."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-11-28T18:27:01.308440+00:00",
+ "seconds": 119.0
+}
