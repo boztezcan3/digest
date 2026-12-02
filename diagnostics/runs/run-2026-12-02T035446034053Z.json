@@ -1,0 +1,1121 @@
+{
+ "started": "2026-12-02T03:54:46.034053+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 438
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 27,
+   "in_window": 26,
+   "unseen": 26,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 23,
+   "in_window": 16,
+   "unseen": 16,
+   "sent": 16,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 52,
+   "in_window": 52,
+   "unseen": 52,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 38,
+   "unseen": 38,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 25,
+   "in_window": 24,
+   "unseen": 24,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 63,
+   "unseen": 63,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 69,
+   "unseen": 69,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 28,
+   "unseen": 27,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 13,
+   "in_window": 13,
+   "unseen": 13,
+   "sent": 13,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 73,
+   "in_window": 73,
+   "unseen": 73,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 13,
+   "in_window": 12,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 98,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 3,
+   "in_window": 3,
+   "unseen": 3,
+   "sent": 3,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 41405,
+  "completion_tokens": 3344,
+  "cost": 0.0054781,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 7993,
+    "completion_tokens": 624
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7830,
+    "completion_tokens": 663
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9907,
+    "completion_tokens": 596
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5354,
+    "completion_tokens": 614
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5313,
+    "completion_tokens": 562
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5008,
+    "completion_tokens": 285
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 96,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    2,
+    2,
+    6,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 16,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 3,
+    "AP": 2,
+    "BBC": 2,
+    "PBS NewsHour": 6,
+    "NPR": 2
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus S",
+     "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Secur",
+     "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong."
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 90,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    2,
+    4,
+    2,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 13,
+    "Guardian": 20,
+    "BBC": 17,
+    "AP": 15,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "Guardian": 1,
+    "BBC": 4,
+    "AP": 3
+   },
+   "zero_pick_sources": {
+    "Reuters": [
+     "Bannon says Stephen Miller's rise signals return to MAGA roots, tougher immigration push",
+     "John Wayne's name stripped from California airport over racist remarks",
+     "Then and now: Warren Buffett's America in 1956"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 101,
+   "picks": 14,
+   "position_quintiles": [
+    9,
+    4,
+    0,
+    1,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 20
+   },
+   "by_source_picks": {
+    "HDN": 9,
+    "BBC Türkçe": 4,
+    "T24": 1
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Ticaret Bakanı Bolat’tan fon krizi önergesine yanıt: ‘Açıklanmasını istediğiniz bilgiler s",
+     "YENİ Parti kurmayları, diploma hamlesinin seçmeni olumlu etkilediğini söylüyor: ‘Çaresiz d",
+     "İmamoğlu’nun ikinci diplomasının ardından iktidar kulisleri hareketlendi: Cumhur İttifakı’"
+    ],
+    "Sözcü": [
+     "WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi",
+     "ABD, Azerbaycan'a 34 yıllık yardım kısıtlamasını kaldırdı",
+     "Başkentte kar etkisini artırdı"
+    ],
+    "Now TV": [
+     "Yeraltı Dizisi 24 Bölüm",
+     "Dizi, Film, Haber, TV",
+     "Ömür Usta Dizisi 10 Bölüm"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 7.0,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 75,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    4,
+    2,
+    2,
+    4
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 25
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 4,
+    "GPB": 5
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 76,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    5,
+    2,
+    0,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "NPR": 13,
+    "BBC": 25,
+    "T24": 12,
+    "AJC": 4,
+    "Sözcü": 3
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "NPR": 5,
+    "BBC": 1,
+    "T24": 2
+   },
+   "zero_pick_sources": {
+    "AJC": [
+     "In Atlanta, Warren Buffett made his mark with his love of Coca-Cola and more",
+     "Douglas County flag football used 'confidence and focus' in playoff upsets",
+     "NFC South rundown: Division slipping away from Falcons as Panthers take control"
+    ],
+    "Sözcü": [
+     "WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi",
+     "İnsan düşünmüyor - İpek Özbey",
+     "Bir diziyle gönüllerin \"İdris Baba\"sı oldu: Habersiz görüntülenince verdiği tepki dikkat ç"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 4,
+   "distinct_events": 4,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 1,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 1,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 73,
+  "groups": 38,
+  "size_histogram": {
+   "1": 21,
+   "2": 5,
+   "3": 8,
+   "4": 2,
+   "5": 2
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 4,
+    "similarity": 0.06,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Trump Can’t Veto Blue State Governors"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 4,
+    "similarity": 0.09,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Trump and His Team Have Sided With the Enemy"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-3",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-33",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes."
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-3",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "House overwhelmingly passes bill to compel the release of more Epstein records"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "House passes bill to compel the release of more Epstein records"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-7",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Huang tells Congress he didn't believe affair partner was Chinese spy"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Nvidia's Huang tells lawmakers he did not believe woman with whom he had affair was a spy"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Nvidia's Huang dodges crowds before facing questions from lawmakers"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-11",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Supreme Court weighs seizure of Alaska pilot's plane for illegal attempt to fly beer to dry village"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-16",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Modi government's bills to expand parliament clear first hurdle"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Plan to Transform India’s Parliament Passes Its First Test"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-19",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Israeli Extremists Attack 2 Churches in West Bank"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
+     },
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "UN slams likely Israeli ‘crimes against humanity’ in Lebanon"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-25",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "End of Sanchez’s tenure thrills Trump and Europe’s right"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "global",
+      "title": "Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-27",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-28",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-33",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "Xi welcomes North Korea’s Kim in Beijing"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti neden önemli?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-35",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Trump says US will supply F-35 jets to Türkiye"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'"
+     },
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Millî Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth'le görüştü: S-400'lerin sahipliğinden çıkmaya h"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye says return to F-35 program among top strategic priorities"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-44",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "GOP runoff victory narrows Democrats’ new majority in the Georgia House"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Georgia Today: Southwest Georgia runoff election; Gas tax suspension; McCaysville SBA loans"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Southwest Georgia contest carries significant Capitol implications"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-48",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "18-year-old accused in 2 shootings hours before being shot by MARTA police, investigators say"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Alleged MARTA shooter accused in other crimes in metro Atlanta, warrants show"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "MARTA officers shot 18-year-old after he pointed gun at them: GBI"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-51",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Brian Kemp keeps 2028 options open, declines to rule out Senate or presidential run"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Brian Kemp's advice to Republicans: 'Say less and do more'"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-58",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America."
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Trump and His Team Have Sided With the Enemy"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "America’s Power Is Eroding, One Bad Decision at a Time"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Trump Can’t Veto Blue State Governors"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-65",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?"
+     },
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "The future of abortion policy in Texas"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.37,
+    "a": "GPB: Georgia Today: Southwest Georgia runoff election; Gas tax suspension; McCaysvill",
+    "b": "GPB: Kemp extends gas tax suspension another month"
+   }
+  ]
+ },
+ "repairs": {
+  "mixed_news_opinion": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes.",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 8.1,
+   "summary": "Supreme Court weighs if AR-15 bans violate the Second Amendment, questioning if the rifle is in \"common use.\""
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 6.7,
+   "summary": "Nvidia CEO Jensen Huang tells Congress he does not believe his alleged affair partner was a Chinese spy."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.0,
+   "summary": "House passes another bill to compel the Justice Department to release more files related to the Jeffrey Epstein inquiry."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 8.0,
+   "summary": "Supreme Court weighs if a pilot should lose his plane for attempting to transport alcohol into a dry Alaskan village."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+   "link": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 3.9,
+   "summary": "Global average temperatures exceeded 2 degrees Celsius above preindustrial levels for nearly two weeks, a modern record."
+  },
+  {
+   "section": "global",
+   "source": "BBC Türkçe",
+   "title": "Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi",
+   "link": "https://www.bbc.com/turkce/articles/c5vg2kv10wvdo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 20.3,
+   "summary": "Vox leader Santiago Abascal became a key figure, enabling the ousting of Prime Minister Pedro Sanchez from Spain's government."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "Xi welcomes North Korea’s Kim in Beijing",
+   "link": "https://www.hurriyetdailynews.com/xi-welcomes-north-koreas-kim-in-beijing-230032",
+   "score": 7,
+   "star": false,
+   "age_hours": 17.8,
+   "summary": "China's President Xi Jinping welcomed North Korean leader Kim Jong Un for talks in Beijing."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Plan to Transform India’s Parliament Passes Its First Test",
+   "link": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 0.8,
+   "summary": "India's lower house passed a bill to enlarge the legislature and reserve one-third of seats for women, the biggest overhaul in 50 years."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.3,
+   "summary": "A UN report suggests Israel may have committed war crimes in its conflict with Hezbollah in Lebanon."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Israeli Extremists Attack 2 Churches in West Bank",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.3,
+   "summary": "Israeli extremists attacked two churches in the West Bank, vandalizing and setting them on fire."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'",
+   "link": "https://www.bbc.com/turkce/articles/cm98x9lj2yxno?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 11.0,
+   "summary": "US President Donald Trump stated that Türkiye will receive F-35 fighter jets after agreeing to relinquish its Russian S-400 defense systems."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Report: Medicaid expansion could cover nearly half of Georgia’s uninsured poor",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTjdRZ0l4akV1aHM0aHJRdzdTWk9hZWNCNjFYRGp6SXQ3c05tek1QTEFoY0VuTXNna2JZREZqQk1YdHlJR2k4d0hlX1laUnpkOWZvOXpLb0NnNy1wbmNTdENTcmJUVjBrRTVtZC1HdE05aWpwQVE?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 6.4,
+   "summary": "Report suggests Medicaid expansion could cover nearly half of Georgia's uninsured poor."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Kemp extends gas tax suspension another month",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkZUdHAwZ1JfM2xCZ1FDY3JTRzVveUhZbkpZbFRkNmNiMWhFWDNOMzhQOVJsLUlsaTk2YW9WRXJXOHBWZXplMkU2V04zb1FUSEZya1RfRVlwb2Z4RS1XRnhDYWxHbl8yR01VNDlvSVV0Z1VhVGJIa3FoYndjY1JZSjVqd2NGVVJZ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 11.1,
+   "summary": "Governor Kemp extends gas tax suspension for another month."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Newly-elected state leader faces ethics complaint before being sworn in",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkxjRnFnR0hXNUYtQl9zVkJFNEd5aFJHaGw3V0hZM1dwUUNScVV1LVYtYm1ySjdYSkw3UVBnaHhPMjJpY3BoS19idXl4ckMtSmRVNUtEYW1lQWJmN0VJSm5BbmZob2N3OHlTT3diUDhWMGZMX3VtbUNtN2lGdXVoOUxScFFBRHZhckdIaFF6SE1rWVVRX2VYMUNsRTg2ampLLW5MTGM5MGlob0JDckE0d00zTG0zVHBmc0NLci0yLXZmY1pqUGI3NmdiaVZZdXhwc1Q00gHnAUFVX3lxTFB6ZnZKbnhtNWVWS1F1ejRJZjNoLVljMXprZGg5RGhGRHFKZEdnZDhXbTlVdU1mTkN3ei13R2tNZTJ4ck10V3dmWXFtNUQ3YmpRT1ZuaEtkejZza2t2cXFfY2R6RGlTM09JTnhnQURZSWZxMXl5ME0tWUlVTDZXZ2t1Q0F2dGlueHczUWl5dWktbndra19kTHBaMG91M2RvVDJsVXV3UV9sWUdndVg0V2hvaVg1T3BTTnJObTd3T01FRXJFV2lKYW5jRWxTN0wzdVR5UFZQTmhSX2FEckxjeWV5NnJldDNqVQ?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 1.6,
+   "summary": "Newly-elected state leader faces ethics complaint before being sworn in."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "GOP runoff victory narrows Democrats’ new majority in the Georgia House",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWJibERULVFVekpic0R1VXZxazh2akF1T2tQRUYxVzdzQ3ZEX0dpcy1TdVBmZjM5aEQwOVhJZl9tR25OOTB6YnAzUEk2bUg3a1VtYnJUUzJ4c1c1S1lNYmRZblBoWmY0TmZYX3BjS3RuUkt0UmJkOG94SzBZbHRhWEZWSUhpX3c?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 1.8,
+   "summary": "GOP runoff victory narrows Democrats' new majority in the Georgia House."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.",
+   "link": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 7.0,
+   "summary": "Former British Foreign Minister argues Trump's actions show Britain needs to build a powerful bloc for security and prosperity."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Cansu Çamlıbel | Yazar Ahmet Taşgetiren: İslami camia devreye girmiyor, 'Benim oylarımla iktidara geldin, değerlerime bedel ödetiyorsun' demeleri lazım; 'Tutukluluk istisnadır' diyen Adalet Bakanı Türkiye'yi aptal mı sanıyor?",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTE9ZYkQwcEFTaFZoV1Fxc3JSVkxCTDA5RHg0aU14TFhCM1pHWVNJRlUtVk5VOXJtU2k0amVKWDJ5dUhsMVZIQVJjcmJ0VGhodjRtV2hVTWdkamE0Qm1lU0VJLTZ5aE93cnJORWQxWG9rTF9WTXFIWUNzaTVyUnhSQWdVRjRaZW9zaV9YdFA2cW4zYl9LZ3V1RUVhZWZWN1hfLWdZYmV4VXRjR0dDclhtR2VvcU1zYk5lUFR2NjA5eUxqRTl3Ulg5NFpiR3B2LVdnTUp0WmJXWl8xS0p4YjRmbng4OTBZZ2RWYUF0dmdsdGJ1djBVQTZOTzNWcEVKOXFYNUZVYTAzMy1Ha25uWlVVZW1qY3ptdWVsTTFQS3NMbF9FU01wQWFhS1dWdGR0WGVSLWFhNlhGTnVQUkZDeTU1UDVvZXozMEg1UEhNdFBPbzg4dDMxOWZOU1VGbG1TNnRiaHpEVWVR?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 54.9,
+   "summary": "An opinion piece criticizes the Islamic community for not demanding accountability from the government on values and detention policies."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdElZNzdDUVh5NU8wdUNuNk8zUVdlMEEwMW1hcXpNOGoxbGNXLTF4VXQ0TkdIUVJVc1FzZ1VKWk5IZi1wd2hwZ2VEUVo5ZHZ3SlRkNW5qVEtpZDA1UGh0R2gtN1EtOEppYkNUc3cyLXVuMV9DZUVJeDVPVmtCQTdYUE9yWDA0VkJFcFI2dzZVRXNLZEFWbUFjQnZ4VnBxd1phRnQ3SkdsWnN1NHByOFJj?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 41.9,
+   "summary": "Democrats' success in Texas raises questions about loosening the state's strict abortion bans."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Senedd backs calls for more powers over justice, rail and Crown Estate",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNjR5TzlsSHlTX2ZzSzlKWEc4SC1fbWpTWVNmY1ZhdC1reGZLVFZOcDVqYTBnVWh5NWlUM2VndGNoOUxRa0dlcmNDNV9VWkhMc3dMRm43SWhGdE0?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 6.7,
+   "summary": "The Senedd backs calls for more powers over justice, rail, and the Crown Estate in the UK."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?",
+   "link": "https://www.nytimes.com/2026/12/01/opinion/supreme-court-assault-weapons-ban.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.3,
+   "summary": "An opinion piece questions whether the Supreme Court will prevent legislative bans on assault weapons."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-02T03:55:07.377360+00:00",
+ "seconds": 21.3
+}

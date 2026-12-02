@@ -1,144 +1,203 @@
-DIGEST RUN 2026-11-28T18:25:02.317723+00:00  status=ok  model=google/gemini-2.5-flash-lite  119.0s
-note: candidates_after_dedupe = 193
+DIGEST RUN 2026-12-02T03:54:46.034053+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.3s
+note: candidates_after_dedupe = 438
 
-USAGE: 6 calls, 28,478 tokens in, 3,315 out, cost $0.0037
-   cluster                     1 calls     4,125 in     233 out
-   selection:global            1 calls     5,401 in     603 out
-   selection:opinion           1 calls     1,750 in     548 out
-   selection:turkey            2 calls    11,570 in   1,255 out
-   selection:us-politics       1 calls     5,632 in     676 out
-RETRIES: http=0 connection=0 unparseable_reply=1
+USAGE: 6 calls, 41,405 tokens in, 3,344 out, cost $0.0055
+   cluster                     1 calls     5,008 in     285 out
+   selection:atlanta           1 calls     5,354 in     614 out
+   selection:global            1 calls     7,830 in     663 out
+   selection:opinion           1 calls     5,313 in     562 out
+   selection:turkey            1 calls     9,907 in     596 out
+   selection:us-politics       1 calls     7,993 in     624 out
+RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     66    15     13        6/6  quota reached
-  global          51    15     10        6/6  quota reached
-  turkey          56    15     13        0/4  ran out of events (2 events already taken by an earlier section)
-  atlanta          0     0      0        0/4  ran out of events
-  opinion         20    15     15        5/5  quota reached
+  us-politics     96    15      4        4/6  ran out of events
+  global          90    15     10        6/6  quota reached
+  turkey         101    14      5        1/4  ran out of events (1 events already taken by an earlier section)
+  atlanta         75    15     10        4/4  quota reached (1 events already taken by an earlier section)
+  opinion         76    15     11        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   40%   0%  13%  33%  13%
-  global        40%   7%   7%  27%  20%
-  turkey        40%  47%  13%   0%   0%   <- front-loaded: possible position bias
-  opinion       20%  27%  13%  13%  27%
+  us-politics   20%  13%  13%  40%  13%
+  global        47%  13%  27%  13%   0%   <- front-loaded: possible position bias
+  turkey        64%  29%   0%   7%   0%   <- front-loaded: possible position bias
+  atlanta       20%  27%  13%  13%  27%
+  opinion       40%  33%  13%   0%  13%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC              0 ->   0 ->   0
-  atlanta      GPB              0 ->   0 ->   0
-  atlanta      WSB-TV           0 ->   0 ->   0
-  global       AP               0 ->   0 ->   0
-  global       BBC             20 ->   5 ->   2
-  global       Guardian        20 ->   4 ->   1
+  atlanta      AJC             25 ->   6 ->   2
+  atlanta      GPB             25 ->   5 ->   1
+  atlanta      WSB-TV          25 ->   4 ->   1
+  global       AP              25 ->   3 ->   0
+  global       BBC             20 ->   4 ->   0
+  global       BBC Türkçe       0 ->   0 ->   1
+  global       Guardian        20 ->   1 ->   0
   global       HDN              0 ->   0 ->   1
-  global       NYT             15 ->   6 ->   2
-  global       Reuters          0 ->   0 ->   0
-  opinion      AJC              0 ->   0 ->   0
-  opinion      BBC              0 ->   0 ->   0
-  opinion      NPR              0 ->   0 ->   0
-  opinion      NYT             20 ->  15 ->   5
-  opinion      Sözcü            0 ->   0 ->   0
-  opinion      T24              0 ->   0 ->   0
-  turkey       BBC Türkçe      12 ->   2 ->   0
+  global       NYT             15 ->   7 ->   4
+  global       Reuters         25 ->   0 ->   0   <- zero picks
+  opinion      AJC             25 ->   0 ->   0   <- zero picks
+  opinion      BBC             25 ->   1 ->   1
+  opinion      NPR             13 ->   5 ->   1
+  opinion      NYT             20 ->   7 ->   2
+  opinion      Sözcü            3 ->   0 ->   0
+  opinion      T24             12 ->   2 ->   1
+  turkey       BBC Türkçe      12 ->   4 ->   1
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->  13 ->   0
-  turkey       Now TV           0 ->   0 ->   0
+  turkey       HDN             20 ->   9 ->   0
+  turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24              0 ->   0 ->   0
-  us-politics  AP               0 ->   0 ->   0
-  us-politics  BBC             21 ->   2 ->   2
-  us-politics  NPR              9 ->   2 ->   1
-  us-politics  NYT             25 ->   6 ->   1
-  us-politics  PBS NewsHour    15 ->   5 ->   2
-  us-politics  ProPublica       1 ->   0 ->   0
+  turkey       T24             25 ->   1 ->   0
+  us-politics  AP              25 ->   2 ->   0
+  us-politics  BBC             16 ->   2 ->   1
+  us-politics  NPR             10 ->   2 ->   0
+  us-politics  NYT             25 ->   3 ->   3
+  us-politics  PBS NewsHour    20 ->   6 ->   0
+  us-politics  ProPublica       5 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
   us-politics | ProPublica
-      FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns
+      Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus S
+      New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Secur
+      Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.
+  global | Reuters
+      Bannon says Stephen Miller's rise signals return to MAGA roots, tougher immigration push
+      John Wayne's name stripped from California airport over racist remarks
+      Then and now: Warren Buffett's America in 1956
   turkey | Cumhuriyet
-      Bolu’da mahsur kalan öğrencilerin aracı balçıktan çıkarıldı: Araçta kalan çocukların çamur
-      Potadaki derbide kazanan Galatasaray Çağdaş Faktoring
-      Gaziantep FK üst üste 8. mağlubiyetini aldı
+      Ticaret Bakanı Bolat’tan fon krizi önergesine yanıt: ‘Açıklanmasını istediğiniz bilgiler s
+      YENİ Parti kurmayları, diploma hamlesinin seçmeni olumlu etkilediğini söylüyor: ‘Çaresiz d
+      İmamoğlu’nun ikinci diplomasının ardından iktidar kulisleri hareketlendi: Cumhur İttifakı’
   turkey | Sözcü
-      California'da 5 büyüklüğünde deprem oldu
-      Batman'da alacak-verecek anlaşmazlığı! Silahlı kavgada 5 tutuklama
-      İsrail Sınır Tanımayan Doktorları hedef aldı: DSÖ’den saldırıya tepki
+      WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi
+      ABD, Azerbaycan'a 34 yıllık yardım kısıtlamasını kaldırdı
+      Başkentte kar etkisini artırdı
+  turkey | Now TV
+      Yeraltı Dizisi 24 Bölüm
+      Dizi, Film, Haber, TV
+      Ömür Usta Dizisi 10 Bölüm
+  opinion | AJC
+      In Atlanta, Warren Buffett made his mark with his love of Coca-Cola and more
+      Douglas County flag football used 'confidence and focus' in playoff upsets
+      NFC South rundown: Division slipping away from Falcons as Panthers take control
+  opinion | Sözcü
+      WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi
+      İnsan düşünmüyor - İpek Özbey
+      Bir diziyle gönüllerin "İdris Baba"sı oldu: Habersiz görüntülenince verdiği tepki dikkat ç
 
 CLUSTERING
-  AI clustering: ok   60 candidates -> 49 groups   sizes {1: 43, 2: 3, 3: 2, 5: 1}
-  response repairs: none
+  AI clustering: ok   73 candidates -> 38 groups   sizes {1: 21, 2: 5, 3: 8, 4: 2, 5: 2}
+  response repairs: {'mixed_news_opinion': 1}
   auto-merged by similarity: 0
-  WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
+  WEAK LINKS (2): cluster members barely similar to the rest; review for false merges
+      0.06 cluster-58 (size 4) NYT: Trump Can’t Veto Blue State Governors
+      0.09 cluster-58 (size 4) NYT: Trump and His Team Have Sided With the Enemy
   CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-16 ['global', 'turkey']
-      cluster-27 ['global', 'turkey']
+      cluster-3 ['atlanta', 'us-politics']
+      cluster-33 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-0 (2)
-          NYT: Trump Administration’s Cuts to SNAP Threaten Free School Meals
-          NYT: Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps
-      cluster-1 (2)
-          NPR: Trump administration proposes new tariffs on goods from major U.S. trading partners
-          BBC: US announces new tariffs on host of countries including China
-      cluster-15 (3)
-          NYT: Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says
-          Guardian: Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says
-          BBC: Two staff killed in Israeli strike on Gaza medical clinic, MSF says
-      cluster-16 (5)
-          HDN: Spanish vote opens election cycle with wider EU stakes
-          NYT: Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say
-          Guardian: Spain to vote in election that could put far right in power for first time since Franco
-          BBC: Spanish PM and rivals rally supporters in final pitch for votes
-          BBC Türkçe: İspanya seçimleri: Sanchez iktidarda kalabilecek mi, aşırı sağcı Vox kilit parti mi olacak?
-      cluster-27 (2)
-          BBC: Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
-          BBC Türkçe: Zelenskiy BBC'ye konuştu: Trump-Putin dostluğu 'tuhaf'
-      cluster-28 (3)
-          NYT: Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.
-          Guardian: Argentina fails to block oil drilling off Falkland Islands
-          BBC: Argentina's bid to stop Falklands oil drilling rejected
+      cluster-0 (3)
+          NYT: Is the AR-15 Too Common to Ban? This Gun Company Says Yes.
+          PBS NewsHour: LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional
+          PBS NewsHour: Supreme Court to weigh whether AR-15 bans violate Second Amendment
+      cluster-3 (5)
+          NPR: Bill allowing Epstein survivors to sue the Justice Department passes in the House
+          NYT: House Passes Another Epstein Files Bill, Defying G.O.P. Leaders
+          PBS NewsHour: House overwhelmingly passes bill to compel the release of more Epstein records
+          AP: House passes bill to compel the release of more Epstein records
+          GPB: Bill allowing Epstein survivors to sue the Justice Department passes in the House
+      cluster-7 (5)
+          PBS NewsHour: Huang tells Congress he didn't believe affair partner was Chinese spy
+          BBC: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+          PBS NewsHour: Nvidia's Huang tells lawmakers he did not believe woman with whom he had affair was a spy
+          PBS NewsHour: Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers
+          BBC: Nvidia's Huang dodges crowds before facing questions from lawmakers
+      cluster-11 (3)
+          NYT: Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?
+          NPR: Supreme Court justices seem split over fine for a beer-carrying plane in Alaska
+          AP: Supreme Court weighs seizure of Alaska pilot's plane for illegal attempt to fly beer to dry village
+      cluster-16 (3)
+          AP: India’s lower house passes bill to expand Parliament and reserve a third of seats for women
+          BBC: Modi government's bills to expand parliament clear first hurdle
+          NYT: Plan to Transform India’s Parliament Passes Its First Test
+      cluster-19 (3)
+          AP: 2 churches and a monastery attacked in the West Bank as Israeli settler violence surges
+          NYT: Israeli Extremists Attack 2 Churches in West Bank
+          BBC: Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'
+      cluster-20 (3)
+          NYT: Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says
+          BBC: UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict
+          HDN: UN slams likely Israeli ‘crimes against humanity’ in Lebanon
+      cluster-25 (2)
+          HDN: End of Sanchez’s tenure thrills Trump and Europe’s right
+          BBC Türkçe: Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi
+      cluster-27 (3)
+          NYT: Israel’s Eisenkot Poised to Form New Government Without Netanyahu
+          Guardian: Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal
+          AP: Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran
+      cluster-28 (2)
+          NYT: Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100
+          BBC: More than 220 migrants die after boat capsizes off Mauritania, official says
+      cluster-33 (2)
+          HDN: Xi welcomes North Korea’s Kim in Beijing
+          BBC Türkçe: Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti neden önemli?
+      cluster-35 (4)
+          HDN: Trump says US will supply F-35 jets to Türkiye
+          BBC Türkçe: Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'
+          T24: Millî Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth'le görüştü: S-400'lerin sahipliğinden çıkmaya h
+          HDN: Türkiye says return to F-35 program among top strategic priorities
+      cluster-44 (3)
+          AJC: GOP runoff victory narrows Democrats’ new majority in the Georgia House
+          GPB: Georgia Today: Southwest Georgia runoff election; Gas tax suspension; McCaysville SBA loans
+          AJC: Southwest Georgia contest carries significant Capitol implications
+      cluster-48 (3)
+          WSB-TV: 18-year-old accused in 2 shootings hours before being shot by MARTA police, investigators say
+          AJC: Alleged MARTA shooter accused in other crimes in metro Atlanta, warrants show
+          WSB-TV: MARTA officers shot 18-year-old after he pointed gun at them: GBI
+      cluster-51 (2)
+          AJC: Brian Kemp keeps 2028 options open, declines to rule out Senate or presidential run
+          AJC: Brian Kemp's advice to Republicans: 'Say less and do more'
+      cluster-58 (4)
+          NYT: I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.
+          NYT: Trump and His Team Have Sided With the Enemy
+          NYT: America’s Power Is Eroding, One Bad Decision at a Time
+          NYT: Trump Can’t Veto Blue State Governors
+      cluster-65 (2)
+          NPR: Democrats won big in Texas. Could they loosen the state's strict bans on abortion?
+          NPR: The future of abortion policy in Texas
   LEXICAL AUDIT (similar but not merged): 1 shown
-      0.21  HDN: Turkish goods and services exports reach record $413 billion  |  HDN: Türkiye, Russia reaffirm $100 bln bilateral trade target
+      0.37  GPB: Georgia Today: Southwest Georgia runoff election; Gas tax suspension; McCaysvill  |  GPB: Kemp extends gas tax suspension another month
 
 SCORES (min / median / max)
-  us-politics   picks 6 / 7 / 8        published 7 / 7.0 / 8
-  global        picks 5 / 7 / 9        published 7 / 8.0 / 9
-  turkey        picks 6 / 7 / 9        published -
-  atlanta       picks None / None / None published -
-  opinion       picks 6 / 8 / 9        published 9 / 9 / 9
+  us-politics   picks 7 / 8 / 9        published 8 / 8.0 / 9
+  global        picks 7 / 8 / 9        published 7 / 8.0 / 9
+  turkey        picks 7 / 7.0 / 9      published 9 / 9 / 9
+  atlanta       picks 6 / 6 / 8        published 6 / 7.0 / 8
+  opinion       picks 6 / 7 / 9        published 6 / 7 / 9
 
-PUBLISHED (17) section | score | age | source | title
- * us-politics    8   50.7h  NYT: Trump Administration’s Cuts to SNAP Threaten Free School Meals
-   us-politics    8   32.5h  NPR: Trump effectively ended asylum. Advocates look to the Supreme Court to restore it
-   us-politics    7   46.5h  BBC: Analysis: Why Trump's new tariffs are less of a threat
-   us-politics    7   18.8h  PBS NewsHour: Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership
-   us-politics    7   25.6h  PBS NewsHour: Republicans rethink tariffs, giving Democrats an opening to challenge Trump
-   us-politics    7   62.3h  BBC: US announces new tariffs on host of countries including China
- * global         9    0.5h  NYT: Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says
-   global         8    1.2h  Guardian: Counter-terrorism police watching far-right group who pose as security guards
-   global         8   12.0h  HDN: EU leaders fail to agree on seven-year budget
-   global         7   23.7h  BBC: Weary of war but with no sign of backing down, Kyiv faces another punishing winter
-   global         8    0.9h  NYT: Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say
-   global         7   24.4h  BBC: Zelensky criticises 'strange' Trump-Putin friendship in BBC interview
- * opinion        9   40.8h  NYT: Abandon All Hope, Ye Who Enter Airports
-   opinion        9    3.2h  NYT: I Interrogated Saddam Hussein. This Is What We Got Wrong.
-   opinion        9   31.4h  NYT: I Prosecuted Government Corruption. We’re in Trouble.
-   opinion        9    6.4h  NYT: I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.
-   opinion        9    6.4h  NYT: Trump’s War on the I.C.C. Would Leave Victims Nowhere to Turn
+PUBLISHED (20) section | score | age | source | title
+ * us-politics    9    8.1h  NYT: Is the AR-15 Too Common to Ban? This Gun Company Says Yes.
+   us-politics    8    6.7h  BBC: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+   us-politics    8    4.0h  NYT: House Passes Another Epstein Files Bill, Defying G.O.P. Leaders
+   us-politics    8    8.0h  NYT: Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?
+ * global         9    3.9h  NYT: Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.
+   global         7   20.3h  BBC Türkçe: Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi
+   global         7   17.8h  HDN: Xi welcomes North Korea’s Kim in Beijing
+   global         9    0.8h  NYT: Plan to Transform India’s Parliament Passes Its First Test
+   global         8    0.3h  NYT: Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says
+   global         8    0.3h  NYT: Israeli Extremists Attack 2 Churches in West Bank
+ * turkey         9   11.0h  BBC Türkçe: Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'
+ * atlanta        8    6.4h  AJC: Report: Medicaid expansion could cover nearly half of Georgia’s uninsured poor
+   atlanta        7   11.1h  GPB: Kemp extends gas tax suspension another month
+   atlanta        6    1.6h  WSB-TV: Newly-elected state leader faces ethics complaint before being sworn in
+   atlanta        7    1.8h  AJC: GOP runoff victory narrows Democrats’ new majority in the Georgia House
+ * opinion        9    7.0h  NYT: I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.
+   opinion        7   54.9h  T24: Cansu Çamlıbel | Yazar Ahmet Taşgetiren: İslami camia devreye girmiyor, 'Benim oylarımla iktidara geldin, değerlerime bedel ödetiyorsun' demeleri lazım; 'Tutukluluk istisnadır' diyen Adalet Bakanı Türkiye'yi aptal mı sanıyor?
+   opinion        7   41.9h  NPR: Democrats won big in Texas. Could they loosen the state's strict bans on abortion?
+   opinion        6    6.7h  BBC: Senedd backs calls for more powers over justice, rail and Crown Estate
+   opinion        8    7.3h  NYT: Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
 
-FEED PROBLEMS (13)
-  us-politics | AP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en
-  global | AP: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:apnews.com&hl=en-US&gl=US&ceid=US:en
-  global | Reuters: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:reuters.com&hl=en-US&gl=US&ceid=US:en
-  turkey | T24: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:t24.com.tr&hl=tr&gl=TR&ceid=TR:tr
-  turkey | Now TV: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=when:3d+site:nowtv.com.tr&hl=tr&gl=TR&ceid=TR:tr
-  atlanta | AJC: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ajc.com+when:3d&hl=en-US&gl=US&ceid=US:en
-  atlanta | WSB-TV: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:wsbtv.com+when:3d&hl=en-US&gl=US&ceid=US:en
-  atlanta | GPB: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:gpb.org+when:3d&hl=en-US&gl=US&ceid=US:en
-  opinion | NPR: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:npr.org+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
-  opinion | BBC: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:bbc.com+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
-  opinion | T24: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:t24.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr
-  opinion | AJC: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ajc.com+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
-  opinion | Sözcü: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:sozcu.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr
+FEED PROBLEMS (0)
