@@ -1,0 +1,1061 @@
+{
+ "started": "2026-12-02T08:13:23.676945+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 436
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 21,
+   "in_window": 21,
+   "unseen": 18,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 28,
+   "in_window": 27,
+   "unseen": 24,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 23,
+   "in_window": 18,
+   "unseen": 18,
+   "sent": 18,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 52,
+   "in_window": 52,
+   "unseen": 48,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 39,
+   "unseen": 39,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 26,
+   "in_window": 26,
+   "unseen": 26,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 62,
+   "in_window": 20,
+   "unseen": 19,
+   "sent": 19,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 14,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 70,
+   "unseen": 70,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 98,
+   "unseen": 97,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 29,
+   "unseen": 26,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 16,
+   "in_window": 16,
+   "unseen": 15,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 11,
+   "in_window": 11,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 3,
+   "in_window": 3,
+   "unseen": 3,
+   "sent": 3,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 41184,
+  "completion_tokens": 6563,
+  "cost": 0.006743599999999999,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8076,
+    "completion_tokens": 3781
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7884,
+    "completion_tokens": 519
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9723,
+    "completion_tokens": 634
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5128,
+    "completion_tokens": 616
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5080,
+    "completion_tokens": 708
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5293,
+    "completion_tokens": 305
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 98,
+   "picks": 94,
+   "position_quintiles": [
+    18,
+    19,
+    19,
+    20,
+    18
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 18,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 18,
+    "AP": 24,
+    "BBC": 18,
+    "PBS NewsHour": 20,
+    "NPR": 9,
+    "ProPublica": 5
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 7.0,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 90,
+   "picks": 13,
+   "position_quintiles": [
+    7,
+    4,
+    1,
+    0,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 13,
+    "Guardian": 20,
+    "BBC": 16,
+    "AP": 16,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 3,
+    "BBC": 3,
+    "Reuters": 1
+   },
+   "zero_pick_sources": {
+    "AP": [
+     "Florida carries out 21st execution in a record-setting year for the state",
+     "Alabama tumbles out of playoff position in the CFP rankings, while Iowa nudges into the to",
+     "Colorado State fires football coach Jim Mora for cause, citing 'intimidating, demeaning' b"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 100,
+   "picks": 14,
+   "position_quintiles": [
+    12,
+    2,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 19,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 20
+   },
+   "by_source_picks": {
+    "HDN": 11,
+    "BBC Türkçe": 3
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Ankara-Çankırı yolunda 3 araçlık zincirleme kaza: Uzun araç kuyrukları oluştu",
+     "Sakallı ejder, tarantula, makak... İstanbul’da egzotik hayvan operasyonlarında bin 286 hay",
+     "90'lı yılların ünlü oyuncusu Lucinda Weist'e 18 ay hapis cezası"
+    ],
+    "Sözcü": [
+     "İstanbul’da milyonluk dolandırıcılık operasyonları: 9 tutuklama",
+     "5 bin liradan 35 bin liraya emekli maaşı promosyonu: Hangi banka ne kadar veriyor?",
+     "İkinci evi olanların ceplerinden servet çıkacak: Yeni vergi ülkeyi karıştırdı"
+    ],
+    "T24": [
+     "#Harcanan",
+     "Geniş Aile'nin senaristi Cüneyt İnay: Önce yanlarına çekmeye çalıştılar, kabul etmeyince s",
+     "Ünlü oyuncu Cengiz Bozkurt'tan \"Türkiye Sineması\" tartışmasına yanıt: Kim ne demek istiyor"
+    ],
+    "Now TV": [
+     "Anne Yarısı - 8. Bölüm 2. Fragmanı",
+     "Ömür Usta Dizisi 9 Bölüm",
+     "Yeraltı Dizisi 24 Bölüm"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7.0,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 72,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    4,
+    3,
+    2,
+    3
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 22
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 5,
+    "GPB": 4
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 76,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    3,
+    2,
+    0,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "NPR": 15,
+    "BBC": 25,
+    "T24": 10,
+    "AJC": 4,
+    "Sözcü": 3
+   },
+   "by_source_picks": {
+    "NYT": 9,
+    "NPR": 2,
+    "BBC": 1,
+    "T24": 2,
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi",
+     "İnsan düşünmüyor - İpek Özbey",
+     "Bir diziyle gönüllerin \"İdris Baba\"sı oldu: Habersiz görüntülenince verdiği tepki dikkat ç"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 4,
+   "distinct_events": 4,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 16,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 3,
+   "distinct_events": 8,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 77,
+  "groups": 51,
+  "size_histogram": {
+   "1": 38,
+   "2": 7,
+   "3": 2,
+   "4": 2,
+   "5": 1,
+   "6": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-24",
+    "cluster_size": 3,
+    "similarity": 0.08,
+    "source": "Guardian",
+    "section": "global",
+    "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in a"
+   },
+   {
+    "cluster": "cluster-21",
+    "cluster_size": 2,
+    "similarity": 0.1,
+    "source": "BBC",
+    "section": "global",
+    "title": "Mass trial of more than 560 alleged gang members begins in El Salvador"
+   },
+   {
+    "cluster": "cluster-21",
+    "cluster_size": 2,
+    "similarity": 0.1,
+    "source": "NYT",
+    "section": "global",
+    "title": "The Bukeleization of the Americas"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Chuck Schumer elected Senate majority leader"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Democrats select Chuck Schumer as US Senate majority leader"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Senate Democrats go with Schumer over Van Hollen for majority leader"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Senate Democrats pick Chuck Schumer to serve as majority leader"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-3",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Huang tells Congress he didn't believe affair partner was Chinese spy"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Nvidia's Huang tells lawmakers he did not believe woman with whom he had affair was a spy"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Nvidia’s Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scanda"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-4",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "North Korea's Kim tells Xi ties with China are 'first strategic task'"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-21",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "The Bukeleization of the Americas"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-24",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-28",
+    "members": [
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Papua New Guinea parliament votes against Bougainville region's independence bid"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-36",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Poland identifies Türkiye as key southern security partner in NATO defense strategy"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Turkish FM to attend NATO meeting in Brussels"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye says return to F-35 program among top strategic priorities"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-39",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Meclis'te kurulacak İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "New parliamentary panel on anti-terror bid set for 1st meeting"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-42",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Belçika'daki üniversiteden diploma açıklaması: 'İmamoğlu cezaevinden ilk öğrencimiz değil'"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "New Party leader criticizes probe into İmamoğlu’s new diploma"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-51",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "18-year-old accused in 2 shootings hours before being shot by MARTA police, investigators say"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Alleged MARTA shooter accused in other crimes in metro Atlanta, warrants show"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "MARTA officers shot 18-year-old after he pointed gun at them: GBI"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "‘Someone just shot me’: Grandmother hurt in shooting spree that ended with suspect shot by police"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-66",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "İstanbul'da binlerce kişi \"Adalet, ekmek ve özgürlük\" mitinginde buluştu: Ekonomik krize, fon vurgun"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "“Adalet, ekmek ve özgürlük” mitingine katılan Yeni Parti İstanbul İl Başkanı Özgür Çelik: Türkiye'de"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-68",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Ishiguro on Sam Altman’s Vision of the Future"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I."
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.25,
+    "a": "AP: India’s lower house passes bill to expand Parliament and reserve a third of seat",
+    "b": "GPB: Bill allowing Epstein survivors to sue the Justice Department passes in the Hous"
+   }
+  ]
+ },
+ "repairs": {
+  "mixed_news_opinion": 3,
+  "bad_or_repeated_index": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+   "score": 7,
+   "star": true,
+   "age_hours": 10.5,
+   "summary": "Chuck Schumer was re-elected Senate Majority Leader, defeating a challenge from Chris Van Hollen."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.5,
+   "summary": "Republicans claim Nvidia CEO Jensen Huang was evasive and showed 'wilful blindness' in a hearing."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban",
+   "link": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 14.0,
+   "summary": "Supreme Court review of Connecticut's AR-15 ban threatens a key achievement for Sandy Hook families."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
+   "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 12.6,
+   "summary": "US forces destroyed eight Ecuadorian fishing vessels, claiming they were refueling drug boats."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 3.2,
+   "summary": "German spy chiefs are taking steps to protect national secrets as the far-right party nears power in a German state."
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmtlcjNaQk4yOFNpaVBOUlpnU09lMEY3aWJmN2c5MzFBU0tuMnV6ZU5QX09zUFU0UXAxUXNYV0JPMHJOSmxXdHhsZjJERndOelFtMVRlSWdoc2tENjBna25uLTltZ2pfbklxOHlaMVprTjEzR2tIalRMc1d4aFNmMEkwcHNqWm9tQXFuVE1tcmtRNEZnbUNaa2ljZEVkbFo0WFlFMnVlSW1mRGMxSG5pcnBSR2dDUQ?oc=5",
+   "score": 9,
+   "star": false,
+   "age_hours": 7.9,
+   "summary": "Estonia closed its border with Russia, blaming Moscow for sabotage and arson plots."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "Greece weighs asylum freeze amid Crete migrant surge",
+   "link": "https://www.hurriyetdailynews.com/greece-weighs-asylum-freeze-amid-crete-migrant-surge-230038",
+   "score": 7,
+   "star": false,
+   "age_hours": 20.2,
+   "summary": "Greece is considering suspending asylum procedures due to a sharp increase in migrant arrivals on the island of Crete."
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWFSMmNwc3BBV0ZKTDRKaVdOcm5LNExqZEdtWm9vUUExX1Vfd1dKSGRLLUpOUVlrb2FGQmpzblpmU2ZkM0ViaDlvUFVJYXhoZlRpMlhMV0xTVjBqcVhfYi1QZ085NW5WNzdQdDhBUUpxUVZOVEhhRTRzNERFSlQ2RkpQakZOUEc4VmtxYWNpUmhSSGp0QXZpSG5fbGg5MGlsOHUxclZZSEEyMHBBRVdWZ3NpQlhpcy1NNG95cmRxeTdoTHIzT2lkaG9yRkpqVWc?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.0,
+   "summary": "Papua New Guinea's parliament voted against the Bougainville region's independence bid, following a 2019 referendum."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Quebec lawmakers refuse to take oath to King Charles after court allows it",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy4v9dgyddo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 11.8,
+   "summary": "Quebec lawmakers are refusing to take an oath to King Charles, pending a court decision."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 3.0,
+   "summary": "Gadi Eisenkot is poised to form a new Israeli government, potentially excluding Prime Minister Benjamin Netanyahu."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Meclis'te kurulacak İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak",
+   "link": "https://www.bbc.com/turkce/articles/cqlymzd4l1r5o?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": true,
+   "age_hours": 0.2,
+   "summary": "A new parliamentary monitoring committee for the \"Terror-Free Türkiye\" initiative will hold its first meeting on December 4."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Belçika'daki üniversiteden diploma açıklaması: 'İmamoğlu cezaevinden ilk öğrencimiz değil'",
+   "link": "https://www.bbc.com/turkce/articles/cjp3vxe706e9o?at_medium=RSS&at_campaign=rss",
+   "score": 6,
+   "star": false,
+   "age_hours": 39.3,
+   "summary": "A Belgian university confirmed Istanbul Mayor İmamoğlu's diploma, stating academic standards were met and he is not their first student to receive one after imprisonment."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Oxford tarafından 2026'nın kelimesi seçilen 'slopaganda' ne demek?",
+   "link": "https://www.bbc.com/turkce/articles/cwkgrm2l4pl9o?at_medium=RSS&at_campaign=rss",
+   "score": 6,
+   "star": false,
+   "age_hours": 20.2,
+   "summary": "Oxford University Press selected 'slopaganda,' referring to low-quality AI-generated propaganda, as its word of the year for 2026."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Georgia Gov. Brian Kemp says he's keeping options open for a 2028 Senate or presidential campaign",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSEl0b0RJMjJaTmd3THdjTGZGc1JmeVRyaEhuR1E0WEE0Q0tCbDUwZUFYYjByNmhCQWZFNGgtV1c4TWh1ZEpBRnhDS3VpR0p4TDRoMjJRRElxaUhEblBJQ2FRRzlxT0I3SlJubEFRbHpwMDlUbFZtWFF4RHBEYUZXTWpoRGRKRlRKdm1QczluaEc0MGNNYmxaTjlNNXp5a0g5bGRuM0tvTGVWYUhYTEV0MHpNOWtSd2NhM1Rndjdibw?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 15.1,
+   "summary": "Georgia Gov. Brian Kemp is keeping options open for a 2028 Senate or presidential campaign."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Supreme Court weighs whether employees can sue under Title IX in fired Georgia Tech coach's case",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkQ5VWxNVjdicGQwSC1QQXNDbU80SlFzR29pcEp2SFlGR2JPbEZNX0l4NVQ4elBxYnJLNUphUnZCNjIyRWhqNlNXOEJfbFRJbXpfM1FaOWo0eHFpSDBTUnJ3VzZidTVYRWVrc0hfYWFXX0M0Vk44ZDNka0U0Zld2TllkaWxhMUw3ZUtXUVI5cTd1MElNaV9QcEE0eUdqWGtQNkR4cTE2aTluMVZZcno1cW83eXRzdVhRUTl3?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 14.0,
+   "summary": "Supreme Court weighs Title IX lawsuit from fired Georgia Tech coach."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "US Senators working to protect Georgians, Americans from traumatic brain injuries",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORzI2YURRano3d0pnUi00X3FNOWdXbWtTVFhXQ3YwVW1iTEZ4V2k3S1Y0N1V2Y0xjbXNfVWNRSWVBTWR4YldadmlXdkZ0U25fV01BcDYtTXlKUkRSN3RLZ3dPYk16YlRDTkkwcGdycEg0UnUzOHozSHRCTmpGemlNYWxuQV9OaFRrd0RkYUlxNmRCMjM0WUJGaEY0ZUtRdWJzOHA3amp1ZHlqN29BZGEyMlhac29CcUg0SDAzQXQyZjUtbGNRMmJLWnBheDNvRVh4TXU1WlYxbjXSAewBQVVfeXFMTWE0QzNkRmkzZ0VJNWo0akdNTEVpOUZsY3BJcVdMQUJieXEzMjBvczVNcDVycnZmUUxhWHBPczB3YVRxVWVLR0twMDVZWDFNM25wR25PWFVadmJsbl9tbjFHYVpyU256NDEybnBDNDY4eVBUR1RXVmdlaEgxN3ZRbDBhVGFqaWNJVW4tQzdqZnFuMHRDeUU5OE9DV2dMOTdrWW4zMDR1MGZPZ1JwU2F3TTVtUE9pSTBGcHFRUDN2ZFZvbTRTeXpWSU5JN2plSFgyMGZCZTV4b2lwanJqeGx0UDFnVE5sRnk4VlliNWM?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 11.1,
+   "summary": "US Senators working to protect Georgians from traumatic brain injuries."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Savannah River draws water-thirsty AI data centers on GA-SC border",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lTXd5RjVyM1pLZUF3RWZXbkRvYS1VVHJyYmo0T3pmZGxhQlV2S1ViaVhMd3hfX2JkZ2dLc0hmbm9mdFg1NlkwVk9kbjI0RnA5bGN2aVktWmZicHg2ZThxZHBIUzZMZ1VUX2ZFWFEtanBfSXJTaHVXenFB?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 17.3,
+   "summary": "Savannah River draws water-thirsty AI data centers on GA-SC border."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Jensen Huang’s Return Won’t Solve China’s A.I. Problems",
+   "link": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 7.4,
+   "summary": "Nvidia's CEO return won't solve China's AI problems due to new US chip restrictions, hindering AI supremacy goals."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "İstanbul'da binlerce kişi \"Adalet, ekmek ve özgürlük\" mitinginde buluştu: Ekonomik krize, fon vurgununa, iş cinayetlerine, basına yönelik baskılara hep bir ağızdan tepki",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNU9oVjVuYXd4VlQxbjlvZXdPc3J0bWJ5dlozWGZqcE5QMUhjV1ZBT1hvT19TZWpJaTBuM3hQUU1BVDNtaGN5T0RRT1FaSUNISExxSHVHWE1oZl9vZ1F2dl8wdVczeWZlWUJoVnpRSkg4OXQ2Nk5OM2E0X3NLc2JKVHhrTHotU2kzZGVqcXFlemhwTmV3eDQ1YTBYUmRndFl6QTBkcXYzbV9xNFRCVkduSXJhSVdIS1UzVFYyZFRNLW53aFhOMklsQkd3bEE4Q1FtQ1lTZw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 69.9,
+   "summary": "Thousands in Istanbul protested economic crisis, fund fraud, work accidents, and press oppression, demanding justice, bread, and freedom."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Kemp says incoming ag commissioner’s behavior is ‘almost disqualifying’",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFByUUZpa2VvSEw4U3FpZU0xOVRocDlEVGlXWmd5NVlmQ3pYS0VQVVFIYTA1NV9VeWhYRXlGZTZhRldBTkpBME1ZcWF0azFEN1RIbTdIZ3pxbTY4ejNnc21oWmdqcGJQdjZRYW1ZN09QYXRIakVZcGQ5Z2lPd1JXTVdkZmt0R3dJMm9rTEVEYURIQQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 21.2,
+   "summary": "Governor Kemp stated the incoming agriculture commissioner's behavior is 'almost disqualifying'."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Former Philippine President Rodrigo Duterte faces trial at The Hague",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkNQNlVrRkJMMnp4cUM3allJb0FRQVRhOUlMbnpKTEdzbjRMMXhqck81VXg0dXZROHd3U19ZaEpDX1dRbzI4R0dNOEthVk9vWkRROFZDUXQ5TDR2RG82dmI5Zm5sa0tOMEVHT1cwNXR6R3FwQldrZlU3bW9sMTZOVnpsR0ZpZDhEOFQ1RkhDMXVOejhxMS1HVmt1bmtMUlZxRVZmRGlEV00yUGQzaXQxRTAxcw?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 33.0,
+   "summary": "Former Philippine President Rodrigo Duterte is facing trial at The Hague."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Quebec lawmakers refuse to take oath to King Charles after court allows it",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9scWlLYUJ5SWxzQi1oTGxYb0tBQ0ZCVU9pY0NZSnlSTjc5NjBSTzE4emNoT1RDeUxOMnVDMjc1M1BCTnZ2TUNrZWtRQU4wekk0RVkwUXNmVnFFM2M?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 11.8,
+   "summary": "Quebec lawmakers are refusing to take an oath to King Charles after a court allowed it."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-02T08:13:53.289003+00:00",
+ "seconds": 29.6
+}

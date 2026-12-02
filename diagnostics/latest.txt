@@ -1,201 +1,182 @@
-DIGEST RUN 2026-12-02T03:54:46.034053+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.3s
-note: candidates_after_dedupe = 438
+DIGEST RUN 2026-12-02T08:13:23.676945+00:00  status=ok  model=google/gemini-2.5-flash-lite  29.6s
+note: candidates_after_dedupe = 436
 
-USAGE: 6 calls, 41,405 tokens in, 3,344 out, cost $0.0055
-   cluster                     1 calls     5,008 in     285 out
-   selection:atlanta           1 calls     5,354 in     614 out
-   selection:global            1 calls     7,830 in     663 out
-   selection:opinion           1 calls     5,313 in     562 out
-   selection:turkey            1 calls     9,907 in     596 out
-   selection:us-politics       1 calls     7,993 in     624 out
+USAGE: 6 calls, 41,184 tokens in, 6,563 out, cost $0.0067
+   cluster                     1 calls     5,293 in     305 out
+   selection:atlanta           1 calls     5,128 in     616 out
+   selection:global            1 calls     7,884 in     519 out
+   selection:opinion           1 calls     5,080 in     708 out
+   selection:turkey            1 calls     9,723 in     634 out
+   selection:us-politics       1 calls     8,076 in   3,781 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     96    15      4        4/6  ran out of events
-  global          90    15     10        6/6  quota reached
-  turkey         101    14      5        1/4  ran out of events (1 events already taken by an earlier section)
-  atlanta         75    15     10        4/4  quota reached (1 events already taken by an earlier section)
-  opinion         76    15     11        5/5  quota reached
+  us-politics     98    94      4        4/6  ran out of events
+  global          90    13     16        6/6  quota reached
+  turkey         100    14      8        3/4  ran out of events
+  atlanta         72    15     12        4/4  quota reached (1 events already taken by an earlier section)
+  opinion         76    15     13        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   20%  13%  13%  40%  13%
-  global        47%  13%  27%  13%   0%   <- front-loaded: possible position bias
-  turkey        64%  29%   0%   7%   0%   <- front-loaded: possible position bias
-  atlanta       20%  27%  13%  13%  27%
-  opinion       40%  33%  13%   0%  13%   <- front-loaded: possible position bias
+  us-politics   19%  20%  20%  21%  19%
+  global        54%  31%   8%   0%   8%   <- front-loaded: possible position bias
+  turkey        86%  14%   0%   0%   0%   <- front-loaded: possible position bias
+  atlanta       20%  27%  20%  13%  20%
+  opinion       47%  20%  13%   0%  20%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
   atlanta      AJC             25 ->   6 ->   2
-  atlanta      GPB             25 ->   5 ->   1
-  atlanta      WSB-TV          25 ->   4 ->   1
-  global       AP              25 ->   3 ->   0
-  global       BBC             20 ->   4 ->   0
-  global       BBC Türkçe       0 ->   0 ->   1
-  global       Guardian        20 ->   1 ->   0
+  atlanta      GPB             25 ->   4 ->   1
+  atlanta      WSB-TV          25 ->   5 ->   1
+  global       AP              25 ->   0 ->   1   <- zero picks
+  global       BBC             20 ->   3 ->   1
+  global       Guardian        20 ->   3 ->   0
   global       HDN              0 ->   0 ->   1
-  global       NYT             15 ->   7 ->   4
-  global       Reuters         25 ->   0 ->   0   <- zero picks
-  opinion      AJC             25 ->   0 ->   0   <- zero picks
+  global       NYT             15 ->   6 ->   2
+  global       Reuters         25 ->   1 ->   1
+  opinion      AJC             25 ->   1 ->   1
   opinion      BBC             25 ->   1 ->   1
-  opinion      NPR             13 ->   5 ->   1
-  opinion      NYT             20 ->   7 ->   2
+  opinion      NPR             15 ->   2 ->   1
+  opinion      NYT             20 ->   9 ->   1
   opinion      Sözcü            3 ->   0 ->   0
-  opinion      T24             12 ->   2 ->   1
-  turkey       BBC Türkçe      12 ->   4 ->   1
+  opinion      T24             10 ->   2 ->   1
+  turkey       BBC Türkçe      12 ->   3 ->   3
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->   9 ->   0
+  turkey       HDN             19 ->  11 ->   0
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   1 ->   0
-  us-politics  AP              25 ->   2 ->   0
-  us-politics  BBC             16 ->   2 ->   1
-  us-politics  NPR             10 ->   2 ->   0
-  us-politics  NYT             25 ->   3 ->   3
-  us-politics  PBS NewsHour    20 ->   6 ->   0
-  us-politics  ProPublica       5 ->   0 ->   0
+  turkey       T24             25 ->   0 ->   0   <- zero picks
+  us-politics  AP              25 ->  24 ->   0
+  us-politics  BBC             18 ->  18 ->   1
+  us-politics  NPR             10 ->   9 ->   0
+  us-politics  NYT             25 ->  18 ->   3
+  us-politics  PBS NewsHour    20 ->  20 ->   0
+  us-politics  ProPublica       5 ->   5 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  us-politics | ProPublica
-      Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus S
-      New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Secur
-      Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.
-  global | Reuters
-      Bannon says Stephen Miller's rise signals return to MAGA roots, tougher immigration push
-      John Wayne's name stripped from California airport over racist remarks
-      Then and now: Warren Buffett's America in 1956
+  global | AP
+      Florida carries out 21st execution in a record-setting year for the state
+      Alabama tumbles out of playoff position in the CFP rankings, while Iowa nudges into the to
+      Colorado State fires football coach Jim Mora for cause, citing 'intimidating, demeaning' b
   turkey | Cumhuriyet
-      Ticaret Bakanı Bolat’tan fon krizi önergesine yanıt: ‘Açıklanmasını istediğiniz bilgiler s
-      YENİ Parti kurmayları, diploma hamlesinin seçmeni olumlu etkilediğini söylüyor: ‘Çaresiz d
-      İmamoğlu’nun ikinci diplomasının ardından iktidar kulisleri hareketlendi: Cumhur İttifakı’
+      Ankara-Çankırı yolunda 3 araçlık zincirleme kaza: Uzun araç kuyrukları oluştu
+      Sakallı ejder, tarantula, makak... İstanbul’da egzotik hayvan operasyonlarında bin 286 hay
+      90'lı yılların ünlü oyuncusu Lucinda Weist'e 18 ay hapis cezası
   turkey | Sözcü
-      WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi
-      ABD, Azerbaycan'a 34 yıllık yardım kısıtlamasını kaldırdı
-      Başkentte kar etkisini artırdı
+      İstanbul’da milyonluk dolandırıcılık operasyonları: 9 tutuklama
+      5 bin liradan 35 bin liraya emekli maaşı promosyonu: Hangi banka ne kadar veriyor?
+      İkinci evi olanların ceplerinden servet çıkacak: Yeni vergi ülkeyi karıştırdı
+  turkey | T24
+      #Harcanan
+      Geniş Aile'nin senaristi Cüneyt İnay: Önce yanlarına çekmeye çalıştılar, kabul etmeyince s
+      Ünlü oyuncu Cengiz Bozkurt'tan "Türkiye Sineması" tartışmasına yanıt: Kim ne demek istiyor
   turkey | Now TV
+      Anne Yarısı - 8. Bölüm 2. Fragmanı
+      Ömür Usta Dizisi 9 Bölüm
       Yeraltı Dizisi 24 Bölüm
-      Dizi, Film, Haber, TV
-      Ömür Usta Dizisi 10 Bölüm
-  opinion | AJC
-      In Atlanta, Warren Buffett made his mark with his love of Coca-Cola and more
-      Douglas County flag football used 'confidence and focus' in playoff upsets
-      NFC South rundown: Division slipping away from Falcons as Panthers take control
   opinion | Sözcü
       WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi
       İnsan düşünmüyor - İpek Özbey
       Bir diziyle gönüllerin "İdris Baba"sı oldu: Habersiz görüntülenince verdiği tepki dikkat ç
 
 CLUSTERING
-  AI clustering: ok   73 candidates -> 38 groups   sizes {1: 21, 2: 5, 3: 8, 4: 2, 5: 2}
-  response repairs: {'mixed_news_opinion': 1}
+  AI clustering: ok   77 candidates -> 51 groups   sizes {1: 38, 2: 7, 3: 2, 4: 2, 5: 1, 6: 1}
+  response repairs: {'mixed_news_opinion': 3, 'bad_or_repeated_index': 1}
   auto-merged by similarity: 0
-  WEAK LINKS (2): cluster members barely similar to the rest; review for false merges
-      0.06 cluster-58 (size 4) NYT: Trump Can’t Veto Blue State Governors
-      0.09 cluster-58 (size 4) NYT: Trump and His Team Have Sided With the Enemy
+  WEAK LINKS (3): cluster members barely similar to the rest; review for false merges
+      0.08 cluster-24 (size 3) Guardian: NHS patients in England to be offered AI test that can predict heart attacks a decade in a
+      0.10 cluster-21 (size 2) BBC: Mass trial of more than 560 alleged gang members begins in El Salvador
+      0.10 cluster-21 (size 2) NYT: The Bukeleization of the Americas
   CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-3 ['atlanta', 'us-politics']
-      cluster-33 ['global', 'turkey']
+      cluster-0 ['atlanta', 'us-politics']
+      cluster-18 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-0 (3)
-          NYT: Is the AR-15 Too Common to Ban? This Gun Company Says Yes.
-          PBS NewsHour: LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional
-          PBS NewsHour: Supreme Court to weigh whether AR-15 bans violate Second Amendment
+      cluster-0 (6)
+          NYT: Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen
+          NPR: Chuck Schumer elected Senate majority leader
+          BBC: Democrats select Chuck Schumer as US Senate majority leader
+          PBS NewsHour: Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen
+          NPR: Senate Democrats go with Schumer over Van Hollen for majority leader
+          GPB: Senate Democrats pick Chuck Schumer to serve as majority leader
       cluster-3 (5)
-          NPR: Bill allowing Epstein survivors to sue the Justice Department passes in the House
-          NYT: House Passes Another Epstein Files Bill, Defying G.O.P. Leaders
-          PBS NewsHour: House overwhelmingly passes bill to compel the release of more Epstein records
-          AP: House passes bill to compel the release of more Epstein records
-          GPB: Bill allowing Epstein survivors to sue the Justice Department passes in the House
-      cluster-7 (5)
           PBS NewsHour: Huang tells Congress he didn't believe affair partner was Chinese spy
-          BBC: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
           PBS NewsHour: Nvidia's Huang tells lawmakers he did not believe woman with whom he had affair was a spy
+          AP: Nvidia’s Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated
           PBS NewsHour: Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers
-          BBC: Nvidia's Huang dodges crowds before facing questions from lawmakers
-      cluster-11 (3)
-          NYT: Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?
-          NPR: Supreme Court justices seem split over fine for a beer-carrying plane in Alaska
-          AP: Supreme Court weighs seizure of Alaska pilot's plane for illegal attempt to fly beer to dry village
-      cluster-16 (3)
-          AP: India’s lower house passes bill to expand Parliament and reserve a third of seats for women
-          BBC: Modi government's bills to expand parliament clear first hurdle
-          NYT: Plan to Transform India’s Parliament Passes Its First Test
-      cluster-19 (3)
-          AP: 2 churches and a monastery attacked in the West Bank as Israeli settler violence surges
-          NYT: Israeli Extremists Attack 2 Churches in West Bank
-          BBC: Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'
-      cluster-20 (3)
-          NYT: Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says
-          BBC: UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict
-          HDN: UN slams likely Israeli ‘crimes against humanity’ in Lebanon
-      cluster-25 (2)
-          HDN: End of Sanchez’s tenure thrills Trump and Europe’s right
-          BBC Türkçe: Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi
-      cluster-27 (3)
-          NYT: Israel’s Eisenkot Poised to Form New Government Without Netanyahu
-          Guardian: Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal
-          AP: Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran
+          BBC: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scanda
+      cluster-4 (4)
+          PBS NewsHour: LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional
+          NYT: Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban
+          PBS NewsHour: Supreme Court to weigh whether AR-15 bans violate Second Amendment
+          AP: Supreme Court weighs assault weapons bans in a major Second Amendment showdown
+      cluster-18 (2)
+          AP: Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties
+          HDN: North Korea's Kim tells Xi ties with China are 'first strategic task'
+      cluster-21 (2)
+          BBC: Mass trial of more than 560 alleged gang members begins in El Salvador
+          NYT: The Bukeleization of the Americas
+      cluster-24 (3)
+          NYT: Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack
+          Guardian: NHS patients in England to be offered AI test that can predict heart attacks a decade in advance
+          Guardian: ‘A line in the sand’: how Andy Burnham woke up to AI risks
       cluster-28 (2)
-          NYT: Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100
-          BBC: More than 220 migrants die after boat capsizes off Mauritania, official says
-      cluster-33 (2)
-          HDN: Xi welcomes North Korea’s Kim in Beijing
-          BBC Türkçe: Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti neden önemli?
-      cluster-35 (4)
-          HDN: Trump says US will supply F-35 jets to Türkiye
-          BBC Türkçe: Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'
-          T24: Millî Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth'le görüştü: S-400'lerin sahipliğinden çıkmaya h
+          Reuters: Papua New Guinea parliament votes against Bougainville region's independence bid
+          Guardian: Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation
+      cluster-36 (3)
+          HDN: Poland identifies Türkiye as key southern security partner in NATO defense strategy
+          HDN: Turkish FM to attend NATO meeting in Brussels
           HDN: Türkiye says return to F-35 program among top strategic priorities
-      cluster-44 (3)
-          AJC: GOP runoff victory narrows Democrats’ new majority in the Georgia House
-          GPB: Georgia Today: Southwest Georgia runoff election; Gas tax suspension; McCaysville SBA loans
-          AJC: Southwest Georgia contest carries significant Capitol implications
-      cluster-48 (3)
+      cluster-39 (2)
+          BBC Türkçe: Meclis'te kurulacak İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak
+          HDN: New parliamentary panel on anti-terror bid set for 1st meeting
+      cluster-42 (2)
+          BBC Türkçe: Belçika'daki üniversiteden diploma açıklaması: 'İmamoğlu cezaevinden ilk öğrencimiz değil'
+          HDN: New Party leader criticizes probe into İmamoğlu’s new diploma
+      cluster-51 (4)
           WSB-TV: 18-year-old accused in 2 shootings hours before being shot by MARTA police, investigators say
           AJC: Alleged MARTA shooter accused in other crimes in metro Atlanta, warrants show
           WSB-TV: MARTA officers shot 18-year-old after he pointed gun at them: GBI
-      cluster-51 (2)
-          AJC: Brian Kemp keeps 2028 options open, declines to rule out Senate or presidential run
-          AJC: Brian Kemp's advice to Republicans: 'Say less and do more'
-      cluster-58 (4)
-          NYT: I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.
-          NYT: Trump and His Team Have Sided With the Enemy
-          NYT: America’s Power Is Eroding, One Bad Decision at a Time
-          NYT: Trump Can’t Veto Blue State Governors
-      cluster-65 (2)
-          NPR: Democrats won big in Texas. Could they loosen the state's strict bans on abortion?
-          NPR: The future of abortion policy in Texas
+          WSB-TV: ‘Someone just shot me’: Grandmother hurt in shooting spree that ended with suspect shot by police
+      cluster-66 (2)
+          T24: İstanbul'da binlerce kişi "Adalet, ekmek ve özgürlük" mitinginde buluştu: Ekonomik krize, fon vurgun
+          T24: “Adalet, ekmek ve özgürlük” mitingine katılan Yeni Parti İstanbul İl Başkanı Özgür Çelik: Türkiye'de
+      cluster-68 (2)
+          NYT: Ishiguro on Sam Altman’s Vision of the Future
+          NYT: My Favorite Novel About A.I. Isn’t Really About A.I.
   LEXICAL AUDIT (similar but not merged): 1 shown
-      0.37  GPB: Georgia Today: Southwest Georgia runoff election; Gas tax suspension; McCaysvill  |  GPB: Kemp extends gas tax suspension another month
+      0.25  AP: India’s lower house passes bill to expand Parliament and reserve a third of seat  |  GPB: Bill allowing Epstein survivors to sue the Justice Department passes in the Hous
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 8 / 9        published 8 / 8.0 / 9
-  global        picks 7 / 8 / 9        published 7 / 8.0 / 9
-  turkey        picks 7 / 7.0 / 9      published 9 / 9 / 9
-  atlanta       picks 6 / 6 / 8        published 6 / 7.0 / 8
+  us-politics   picks 7 / 7.0 / 9      published 7 / 7.0 / 7
+  global        picks 6 / 7 / 9        published 7 / 8.0 / 9
+  turkey        picks 6 / 7.0 / 9      published 6 / 6 / 7
+  atlanta       picks 5 / 6 / 8        published 6 / 7.0 / 8
   opinion       picks 6 / 7 / 9        published 6 / 7 / 9
 
-PUBLISHED (20) section | score | age | source | title
- * us-politics    9    8.1h  NYT: Is the AR-15 Too Common to Ban? This Gun Company Says Yes.
-   us-politics    8    6.7h  BBC: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
-   us-politics    8    4.0h  NYT: House Passes Another Epstein Files Bill, Defying G.O.P. Leaders
-   us-politics    8    8.0h  NYT: Supreme Court Asks: Should a Pilot Lose His Plane Over Illegal Beer?
- * global         9    3.9h  NYT: Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.
-   global         7   20.3h  BBC Türkçe: Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi
-   global         7   17.8h  HDN: Xi welcomes North Korea’s Kim in Beijing
-   global         9    0.8h  NYT: Plan to Transform India’s Parliament Passes Its First Test
-   global         8    0.3h  NYT: Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says
-   global         8    0.3h  NYT: Israeli Extremists Attack 2 Churches in West Bank
- * turkey         9   11.0h  BBC Türkçe: Trump: 'Türkiye S-400'leri elden çıkarmayı kabul etti, F-35'leri vereceğiz'
- * atlanta        8    6.4h  AJC: Report: Medicaid expansion could cover nearly half of Georgia’s uninsured poor
-   atlanta        7   11.1h  GPB: Kemp extends gas tax suspension another month
-   atlanta        6    1.6h  WSB-TV: Newly-elected state leader faces ethics complaint before being sworn in
-   atlanta        7    1.8h  AJC: GOP runoff victory narrows Democrats’ new majority in the Georgia House
- * opinion        9    7.0h  NYT: I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.
-   opinion        7   54.9h  T24: Cansu Çamlıbel | Yazar Ahmet Taşgetiren: İslami camia devreye girmiyor, 'Benim oylarımla iktidara geldin, değerlerime bedel ödetiyorsun' demeleri lazım; 'Tutukluluk istisnadır' diyen Adalet Bakanı Türkiye'yi aptal mı sanıyor?
-   opinion        7   41.9h  NPR: Democrats won big in Texas. Could they loosen the state's strict bans on abortion?
-   opinion        6    6.7h  BBC: Senedd backs calls for more powers over justice, rail and Crown Estate
-   opinion        8    7.3h  NYT: Is the Supreme Court Really About to Say Assault Weapons Can’t Be Banned?
+PUBLISHED (22) section | score | age | source | title
+ * us-politics    7   10.5h  NYT: Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen
+   us-politics    7    3.5h  BBC: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal
+   us-politics    7   14.0h  NYT: Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban
+   us-politics    7   12.6h  NYT: U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?
+ * global         9    3.2h  NYT: As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets
+   global         9    7.9h  AP: Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots
+   global         7   20.2h  HDN: Greece weighs asylum freeze amid Crete migrant surge
+   global         7    6.0h  Reuters: Papua New Guinea parliament votes against Bougainville region's independence bid
+   global         7   11.8h  BBC: Quebec lawmakers refuse to take oath to King Charles after court allows it
+   global         9    3.0h  NYT: Israel’s Eisenkot Poised to Form New Government Without Netanyahu
+ * turkey         7    0.2h  BBC Türkçe: Meclis'te kurulacak İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak
+   turkey         6   39.3h  BBC Türkçe: Belçika'daki üniversiteden diploma açıklaması: 'İmamoğlu cezaevinden ilk öğrencimiz değil'
+   turkey         6   20.2h  BBC Türkçe: Oxford tarafından 2026'nın kelimesi seçilen 'slopaganda' ne demek?
+ * atlanta        8   15.1h  AJC: Georgia Gov. Brian Kemp says he's keeping options open for a 2028 Senate or presidential campaign
+   atlanta        7   14.0h  GPB: Supreme Court weighs whether employees can sue under Title IX in fired Georgia Tech coach's case
+   atlanta        6   11.1h  WSB-TV: US Senators working to protect Georgians, Americans from traumatic brain injuries
+   atlanta        7   17.3h  AJC: Savannah River draws water-thirsty AI data centers on GA-SC border
+ * opinion        9    7.4h  NYT: Jensen Huang’s Return Won’t Solve China’s A.I. Problems
+   opinion        8   69.9h  T24: İstanbul'da binlerce kişi "Adalet, ekmek ve özgürlük" mitinginde buluştu: Ekonomik krize, fon vurgununa, iş cinayetlerine, basına yönelik baskılara hep bir ağızdan tepki
+   opinion        7   21.2h  AJC: Kemp says incoming ag commissioner’s behavior is ‘almost disqualifying’
+   opinion        6   33.0h  NPR: Former Philippine President Rodrigo Duterte faces trial at The Hague
+   opinion        6   11.8h  BBC: Quebec lawmakers refuse to take oath to King Charles after court allows it
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
