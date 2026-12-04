@@ -1,0 +1,1150 @@
+{
+ "started": "2026-12-04T07:14:05.303159+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 454
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 26,
+   "in_window": 26,
+   "unseen": 26,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 36,
+   "in_window": 35,
+   "unseen": 35,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 27,
+   "in_window": 27,
+   "unseen": 27,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 7,
+   "unseen": 7,
+   "sent": 7,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 57,
+   "in_window": 57,
+   "unseen": 50,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 43,
+   "unseen": 43,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 38,
+   "in_window": 38,
+   "unseen": 38,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 62,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 71,
+   "unseen": 71,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 95,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 74,
+   "unseen": 72,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 41,
+   "unseen": 38,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 13,
+   "in_window": 12,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 100,
+   "in_window": 98,
+   "unseen": 96,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 5,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 86,
+   "in_window": 84,
+   "unseen": 80,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 5,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 41678,
+  "completion_tokens": 3459,
+  "cost": 0.0055514,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8624,
+    "completion_tokens": 734
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 8028,
+    "completion_tokens": 577
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9459,
+    "completion_tokens": 569
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5136,
+    "completion_tokens": 618
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5544,
+    "completion_tokens": 671
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4887,
+    "completion_tokens": 290
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 107,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    3,
+    2,
+    4,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 25,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 7
+   },
+   "by_source_picks": {
+    "NYT": 3,
+    "AP": 4,
+    "BBC": 2,
+    "PBS NewsHour": 4,
+    "NPR": 2
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
+     "ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappe",
+     "Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know."
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 91,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    2,
+    4,
+    2,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 13,
+    "AP": 18,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "Guardian": 1,
+    "BBC": 4,
+    "AP": 2,
+    "Reuters": 1
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 100,
+   "picks": 14,
+   "position_quintiles": [
+    11,
+    2,
+    0,
+    1,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 19,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 20
+   },
+   "by_source_picks": {
+    "HDN": 11,
+    "BBC Türkçe": 2,
+    "T24": 1
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Mansur Yavaş'tan 'Madenciler Günü' mesajı",
+     "TOKİ kiralık sosyal konutlarında şartlar belli oldu: İşte tüm kurallar...",
+     "Fransız basını gizli görüşmeyi duyurdu: Fenerbahçe, yıldız futbolcu için harekete geçti"
+    ],
+    "Sözcü": [
+     "İki komşu borçlarından kurtulmak istedi, 2.5 milyon lira daha borçlandı",
+     "Mimarlığı bırakıp köyüne döndü: Tarlasında ekip kilosunu 1 milyon 450 bin TL'ye satıyor",
+     "Parlamenter sisteme dönüş mümkün mü?"
+    ],
+    "Now TV": [
+     "Yeraltı Dizisi 24 Bölüm",
+     "Anne Yarısı - 8. Bölüm 2. Fragmanı",
+     "Dizi, Film, Haber, TV"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    2,
+    3,
+    4,
+    2
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 3,
+    "GPB": 6
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 82,
+   "picks": 15,
+   "position_quintiles": [
+    9,
+    3,
+    0,
+    0,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 12,
+    "BBC": 25,
+    "T24": 5,
+    "AJC": 15,
+    "Sözcü": 5
+   },
+   "by_source_picks": {
+    "NYT": 11,
+    "NPR": 1,
+    "AJC": 2,
+    "Sözcü": 1
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Newspaper headlines: David Jason says he is 'not a sexual predator' and Trump on 'Netflix ",
+     "New York City to ban fast e-bikes after fatal crashes",
+     "Why people see totally different social media comments"
+    ],
+    "T24": [
+     "Aslı Atasoy | Esnaf Nuri Akça Peşaver'den Kapalıçarşı'ya uzanan hikâyesini anlattı: Barış ",
+     "Yasemin Giritli İnceoğlu | Slopaganda ve human bize ne söylüyor?",
+     "Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 6,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 8,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 3,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 74,
+  "groups": 46,
+  "size_histogram": {
+   "1": 28,
+   "2": 12,
+   "3": 5,
+   "7": 1
+  },
+  "auto_merged": [],
+  "weak_links": [],
+  "cross_section": [
+   {
+    "cluster": "cluster-15",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   },
+   {
+    "cluster": "cluster-19",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Nvidia CEO Jensen Huang testifies to Senate committee"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "What we learned from Jensen Huang's tense Senate hearing"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-9",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-10",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Washington judge halts new ban on transgender girls from girls school sports"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Just How Hot Could It Get?"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Rekor kıran El Nino, küresel sıcaklıkları yeni zirvelere taşıyor"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-17",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-19",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Russia attacks Kiev as diplomatic hostilities intensify"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-22",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-24",
+    "members": [
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Hong Kong court finds three guilty of model's gruesome murder"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-44",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Google says it will spend $17B on its Columbia County data center"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Google’s data center plan near Augusta isn’t just big. It’s $17B."
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "2 election lawsuits could affect Georgia House’s balance of power"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "The fight over Georgia’s political maps isn’t over"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-47",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Lawsuit challenges 2024 bill requiring local police cooperation with ICE"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Southern Poverty Law Center, others sue Kemp over law requiring law enforcement to work with ICE"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-50",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Atlanta Police Chief Darin Schierbaum retiring"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Atlanta police Chief Darin Schierbaum set to retire later this month"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-54",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Atlanta Dream purchase Atlantic Station property for new Midtown training center"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Atlanta Dream to open and operate large Midtown WNBA basketball facility"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-56",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Medicaid expansion would save Georgia money while increasing coverage, study finds"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Thousands would be newly insured under Georgia Medicaid expansion. But state plans remains unclear"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-59",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "How Terrorists Are Weaponizing A.I."
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her."
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-61",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "opinion",
+      "title": "Flock Safety to lay off 28% of workforce as company faces public backlash"
+     },
+     {
+      "source": "AJC",
+      "section": "opinion",
+      "title": "What to know about Flock Safety, the surveillance tool police tout and critics fear"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-68",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "I’m Warren Buffett’s Son. How Much Does One Person Need?"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Warren Buffett’s Idea of Investing"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-69",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Supreme Court Views on an Assault Weapons Ban"
+     },
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.25,
+    "a": "PBS NewsHour: Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+    "b": "PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks"
+   },
+   {
+    "similarity": 0.25,
+    "a": "BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "b": "PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks"
+   },
+   {
+    "similarity": 0.22,
+    "a": "PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+    "b": "NPR: Nvidia CEO Jensen Huang testifies to Senate committee"
+   },
+   {
+    "similarity": 0.22,
+    "a": "PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+    "b": "BBC: What we learned from Jensen Huang's tense Senate hearing"
+   },
+   {
+    "similarity": 0.22,
+    "a": "NPR: What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+    "b": "PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 8.2,
+   "summary": "Nvidia CEO Jensen Huang faced a bruising Senate hearing over AI chip smuggling, his affair with an alleged Chinese spy, and national security."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 9.8,
+   "summary": "The AI arms race with China has heightened urgency in balancing national security, innovation, and business opportunity."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+   "link": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.4,
+   "summary": "GOP Sen. Banks accused Nvidia CEO Jensen Huang of dismissing national security warnings about chip sales to China."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDJreVRuQTdBRXcyMWlyMWtTNjVud0lrUFlCTjZ0ekVPOVBQc0xjbXVPOU1DNVhReE5DT2VJM1NtblVjWmdzQzhwakM1VmFZbzV5R0dVUUdGaXN6MHNFZmRYWjRmUUloaGV1S1EyRlhWaTFmSlZOS1FnWWY5QnB4UEc4VDFtV0cwa05vWVY2X2ZYUXN4bllqempuMG00TDZGRGNzaFhrSTBPOFZ6S1ZR?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 0.2,
+   "summary": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.2,
+   "summary": "Moscow warns of payback after the US arrested a Russian journalist, whom Homeland Security called a 'criminal illegal alien'."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
+   "link": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.4,
+   "summary": "A judge has temporarily blocked Washington State's ban on transgender girls participating in high school sports."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Just How Hot Could It Get?",
+   "link": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 12.4,
+   "summary": "Global temperatures broke records for two weeks, with potential for continued heat over the next year."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.6,
+   "summary": "Hong Kong court convicts ex-husband and in-laws of influencer Abby Choi's gruesome murder."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+   "link": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 15.6,
+   "summary": "Prime Minister Narendra Modi reasserted his grip on power in India, securing a larger Parliament despite opposition momentum."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 13.7,
+   "summary": "Russian strikes, including on an opera house, killed civilians in Kyiv amidst relentless attacks on the capital."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+   "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 0.8,
+   "summary": "Syrian military officers, including the navy chief, died in a Saudi training exercise amid Syria's consideration of troop deployment."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+   "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.2,
+   "summary": "Turkey seeks return of looted antiquities, putting officials at odds with museums and collectors."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Armenia to take over border security from Russia by 2029",
+   "link": "https://www.hurriyetdailynews.com/armenia-to-take-over-border-security-from-russia-by-2029-230125",
+   "score": 8,
+   "star": true,
+   "age_hours": 18.1,
+   "summary": "Armenia and Russia agreed to transfer border security responsibility to Armenia by 2029."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
+   "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 20.1,
+   "summary": "Turkey's official November inflation was 30.08%, while an independent group reported 44.57%."
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "title": "MİT ve Suriye istihbaratından ortak operasyon: Organize suç örgütü lideri Mehmet Ali Bahçeci Türkiye’ye getirildi",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWTBCNmFWM0Z1TkFPTWMwNjhNOWRsazBaMF9vZ1ZLTGdBdWppaWV1MlFaVmtsWDljN01BY2pGXy1vWTVaY2FwX254eXFBbFJkM1JPQXU1eFhzeWxfLVRESHUxbE5VdWZKdkoyWFFHLU5SR1N4NHVlU2NmTktzTmw2TzU0VnZkYUhGQ3V5V0JFQTFPSTBYZHhabXZ5eFdlMkYtWGt3SXVUbmN6SEp1UE03Ql9UMUMwZGg1WEw2ZWVBdWZab0htb2psVGZWZE5mZ3dZRUV6U3JrMUlnaUpJekE?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 11.2,
+   "summary": "Turkish and Syrian intelligence jointly operated to bring an organized crime leader to Turkey."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Google’s data center plan near Augusta isn’t just big. It’s $17B.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGtOWUZCbGs1MTNzRjdtMFhFaWRiaW8tdnNxdXUzakM5Yy1ZeUh2anppdkNCaEZ3YXgyLWJOTVc5YVdTSHEyZWxxODkzanVLVXBRcEwwTGxUSlVQNGtxMnVWcFRjZWVZMTZFUXBhV3lrdlBxcDdKRjIzUXZmamdjczJLZU51SWtiNEt3Q3NOd0Q?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 17.1,
+   "summary": "Google plans a $17 billion data center in Columbia County, Georgia."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Standing on 100 years of shoulders: Spelman, Morehouse choirs celebrate centennial Christmas concert",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM21GX1RhTmUwdVFyaDRFVWppZENFbWpaamd2NDZCam56YjU4ZHNuMXdCQXlHME5YT19ZQkVnUnZRVHpuMW1ybF80anNEYjVqZ2hsbHVMdm1ydHUzOW55cFpUYU10WE55Q3llVEFQb2IxQXV2ekY3blBJWWx6MkRPZy1zWkNXdEJWNnNCRzFOR0JOeWp2Q0RmWUhHTktpYTQ4Y3VuMndZYXN6aUdpdktXNVIxQWpPWlU?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 9.4,
+   "summary": "Spelman and Morehouse choirs celebrate their centennial Christmas concert."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Lawsuit challenges 2024 bill requiring local police cooperation with ICE",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlUwN2F0c2ltanEwY2NaMGVoRHBKNlRPd3NNeVlWbmlFNHNNc19ON2sxdEdwSjQwNVNqMVFyM1QtZW9QVE5WQVhPZmZvRzYwWVZKT2l3bGhPY0xPdUdKcm1lMmUySVhrMHBLNW9nMTJzcjBlVTMxU01kTzVERTZKdFM4eVlUaE5KTHo2a0NRQVJydFhhbWFoVWpFc21TZFJibmNGSDBwZHlvQQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 16.4,
+   "summary": "Lawsuit challenges a Georgia bill requiring local police cooperation with ICE."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Medicaid expansion would save Georgia money while increasing coverage, study finds",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHJUQmtLVnhQdEZiU3B5NDlpcWpKUHRsbk0xUm5vS3otbnBFNHJ0ZmQxcW5WMUM0S1JxSk9JTFZOampIZ3ZRWlBLUGJ2Z3E5R2djOTNKMF9hdnRNSnduR19na3RONG1DVEFRbmFYNHVYMjNNc1Z3WlhOdC16TWk1aHQwSmtERzVMQlVuYlphcDJ3eTYxbEJaVTVUc3g5ajVjN01HVTFnMExiTFhsY3o1OGJGSGhVajZQ?oc=5",
+   "score": 5,
+   "star": false,
+   "age_hours": 15.1,
+   "summary": "A study suggests Georgia Medicaid expansion would save money and increase coverage."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "How Terrorists Are Weaponizing A.I.",
+   "link": "https://www.nytimes.com/video/opinion/100000011323292/how-terrorists-are-weaponizing-ai.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 12.2,
+   "summary": "Terrorists are weaponizing AI for explosives and attacks; AI labs cannot be trusted to self-regulate."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Flock Safety to lay off 28% of workforce as company faces public backlash",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZ3JiSXY4SGgzUVNTX0ljOFZQZ0I2b2tDeGVnZnhOYlJIcjB2VGRZWWlMQ3VRUmg1RGU2NHI0MGZqRlM1bkdpb2RLQWl4TFVheTJOWVNJdDlRZDdxRnhRd2pFNmRjSHhpX2c?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 32.9,
+   "summary": "Flock Safety will lay off 28% of its workforce amid public backlash over its surveillance tools."
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "title": "Rusya'yı ayağa kaldıran 'görüşme' iddiası: 'Fransa ve İngiltere nükleer savaşa hazırlanıyor'",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXJDSGtLOUNKR2VYVVVEWnRmUEw5b2hiTTZNQXNBc2lYNkxsV0QzSDlMM1pxN3NrVThSaEREWkVHdmhTRFJvdXJPNFJvUWdPLS0xRWplSThybUxUS25kUVdDaXVvVkhiZm1uNWVJQzE5SzJKR1VJUUlMZjBYV1c1aGtoa0lnY3VwVXQtUHRDT21QOGdsUFVQeERfWXV4OFM4cmhCaFVTUVh3d2dTSEhfWWwycElfY3BLMFRPTg?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.7,
+   "summary": "Russia is alarmed by claims that France and Britain are preparing for nuclear war."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Most Democrats Whiffed on a Near-Miraculous Bill. That Is Ominous.",
+   "link": "https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "Most Democrats failed on a near-miraculous bill, revealing a remarkable intraparty divide."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "We Can’t Let This Person Run the U.N.",
+   "link": "https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 10.4,
+   "summary": "The Trump administration's indifference to Sudan's crisis means a potential leader for the UN cannot be trusted."
+  }
+ ],
+ "repeats": [
+  {
+   "similarity": 0.39,
+   "today": "Medicaid expansion would save Georgia money while increasing coverage, study finds",
+   "earlier": "Report: Medicaid expansion could cover nearly half of Georgia’s uninsured poor",
+   "earlier_date": "2026-12-02"
+  },
+  {
+   "similarity": 0.34,
+   "today": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "earlier": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged",
+   "earlier_date": "2026-12-02"
+  },
+  {
+   "similarity": 0.33,
+   "today": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "earlier": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese ",
+   "earlier_date": "2026-12-02"
+  }
+ ],
+ "finished": "2026-12-04T07:14:26.351543+00:00",
+ "seconds": 21.0
+}

@@ -1,184 +1,200 @@
-DIGEST RUN 2026-12-02T08:13:23.676945+00:00  status=ok  model=google/gemini-2.5-flash-lite  29.6s
-note: candidates_after_dedupe = 436
+DIGEST RUN 2026-12-04T07:14:05.303159+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.0s
+note: candidates_after_dedupe = 454
 
-USAGE: 6 calls, 41,184 tokens in, 6,563 out, cost $0.0067
-   cluster                     1 calls     5,293 in     305 out
-   selection:atlanta           1 calls     5,128 in     616 out
-   selection:global            1 calls     7,884 in     519 out
-   selection:opinion           1 calls     5,080 in     708 out
-   selection:turkey            1 calls     9,723 in     634 out
-   selection:us-politics       1 calls     8,076 in   3,781 out
+USAGE: 6 calls, 41,678 tokens in, 3,459 out, cost $0.0056
+   cluster                     1 calls     4,887 in     290 out
+   selection:atlanta           1 calls     5,136 in     618 out
+   selection:global            1 calls     8,028 in     577 out
+   selection:opinion           1 calls     5,544 in     671 out
+   selection:turkey            1 calls     9,459 in     569 out
+   selection:us-politics       1 calls     8,624 in     734 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     98    94      4        4/6  ran out of events
-  global          90    13     16        6/6  quota reached
-  turkey         100    14      8        3/4  ran out of events
-  atlanta         72    15     12        4/4  quota reached (1 events already taken by an earlier section)
-  opinion         76    15     13        5/5  quota reached
+  us-politics    107    15      6        6/6  quota reached
+  global          91    15      8        6/6  quota reached
+  turkey         100    14     14        3/4  ran out of events (2 events already taken by an earlier section)
+  atlanta         74    15      9        4/4  quota reached
+  opinion         82    15     11        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   19%  20%  20%  21%  19%
-  global        54%  31%   8%   0%   8%   <- front-loaded: possible position bias
-  turkey        86%  14%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta       20%  27%  20%  13%  20%
-  opinion       47%  20%  13%   0%  20%   <- front-loaded: possible position bias
+  us-politics   27%  20%  13%  27%  13%
+  global        47%  13%  27%  13%   0%   <- front-loaded: possible position bias
+  turkey        79%  14%   0%   7%   0%   <- front-loaded: possible position bias
+  atlanta       27%  13%  20%  27%  13%
+  opinion       60%  20%   0%   0%  20%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
   atlanta      AJC             25 ->   6 ->   2
-  atlanta      GPB             25 ->   4 ->   1
-  atlanta      WSB-TV          25 ->   5 ->   1
-  global       AP              25 ->   0 ->   1   <- zero picks
-  global       BBC             20 ->   3 ->   1
-  global       Guardian        20 ->   3 ->   0
-  global       HDN              0 ->   0 ->   1
-  global       NYT             15 ->   6 ->   2
-  global       Reuters         25 ->   1 ->   1
-  opinion      AJC             25 ->   1 ->   1
-  opinion      BBC             25 ->   1 ->   1
-  opinion      NPR             15 ->   2 ->   1
-  opinion      NYT             20 ->   9 ->   1
-  opinion      Sözcü            3 ->   0 ->   0
-  opinion      T24             10 ->   2 ->   1
-  turkey       BBC Türkçe      12 ->   3 ->   3
+  atlanta      GPB             25 ->   6 ->   2
+  atlanta      WSB-TV          25 ->   3 ->   0
+  global       AP              25 ->   2 ->   0
+  global       BBC             20 ->   4 ->   1
+  global       Guardian        20 ->   1 ->   0
+  global       NYT             15 ->   7 ->   5
+  global       Reuters         25 ->   1 ->   0
+  opinion      AJC             25 ->   2 ->   1
+  opinion      BBC             25 ->   0 ->   0   <- zero picks
+  opinion      NPR             12 ->   1 ->   0
+  opinion      NYT             20 ->  11 ->   3
+  opinion      Sözcü            5 ->   1 ->   1
+  opinion      T24              5 ->   0 ->   0
+  turkey       BBC Türkçe      12 ->   2 ->   1
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             19 ->  11 ->   0
+  turkey       HDN             20 ->  11 ->   1
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP              25 ->  24 ->   0
-  us-politics  BBC             18 ->  18 ->   1
-  us-politics  NPR             10 ->   9 ->   0
-  us-politics  NYT             25 ->  18 ->   3
-  us-politics  PBS NewsHour    20 ->  20 ->   0
-  us-politics  ProPublica       5 ->   5 ->   0
+  turkey       T24             25 ->   1 ->   1
+  us-politics  AP              25 ->   4 ->   1
+  us-politics  BBC             25 ->   2 ->   1
+  us-politics  NPR             10 ->   2 ->   0
+  us-politics  NYT             25 ->   3 ->   3
+  us-politics  PBS NewsHour    20 ->   4 ->   1
+  us-politics  ProPublica       7 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  global | AP
-      Florida carries out 21st execution in a record-setting year for the state
-      Alabama tumbles out of playoff position in the CFP rankings, while Iowa nudges into the to
-      Colorado State fires football coach Jim Mora for cause, citing 'intimidating, demeaning' b
+  us-politics | ProPublica
+      He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings
+      ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappe
+      Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.
   turkey | Cumhuriyet
-      Ankara-Çankırı yolunda 3 araçlık zincirleme kaza: Uzun araç kuyrukları oluştu
-      Sakallı ejder, tarantula, makak... İstanbul’da egzotik hayvan operasyonlarında bin 286 hay
-      90'lı yılların ünlü oyuncusu Lucinda Weist'e 18 ay hapis cezası
+      Mansur Yavaş'tan 'Madenciler Günü' mesajı
+      TOKİ kiralık sosyal konutlarında şartlar belli oldu: İşte tüm kurallar...
+      Fransız basını gizli görüşmeyi duyurdu: Fenerbahçe, yıldız futbolcu için harekete geçti
   turkey | Sözcü
-      İstanbul’da milyonluk dolandırıcılık operasyonları: 9 tutuklama
-      5 bin liradan 35 bin liraya emekli maaşı promosyonu: Hangi banka ne kadar veriyor?
-      İkinci evi olanların ceplerinden servet çıkacak: Yeni vergi ülkeyi karıştırdı
-  turkey | T24
-      #Harcanan
-      Geniş Aile'nin senaristi Cüneyt İnay: Önce yanlarına çekmeye çalıştılar, kabul etmeyince s
-      Ünlü oyuncu Cengiz Bozkurt'tan "Türkiye Sineması" tartışmasına yanıt: Kim ne demek istiyor
+      İki komşu borçlarından kurtulmak istedi, 2.5 milyon lira daha borçlandı
+      Mimarlığı bırakıp köyüne döndü: Tarlasında ekip kilosunu 1 milyon 450 bin TL'ye satıyor
+      Parlamenter sisteme dönüş mümkün mü?
   turkey | Now TV
-      Anne Yarısı - 8. Bölüm 2. Fragmanı
-      Ömür Usta Dizisi 9 Bölüm
       Yeraltı Dizisi 24 Bölüm
-  opinion | Sözcü
-      WhatsApp dolandırıcılığı arttı, valilikten halka uyarı geldi
-      İnsan düşünmüyor - İpek Özbey
-      Bir diziyle gönüllerin "İdris Baba"sı oldu: Habersiz görüntülenince verdiği tepki dikkat ç
+      Anne Yarısı - 8. Bölüm 2. Fragmanı
+      Dizi, Film, Haber, TV
+  opinion | BBC
+      Newspaper headlines: David Jason says he is 'not a sexual predator' and Trump on 'Netflix 
+      New York City to ban fast e-bikes after fatal crashes
+      Why people see totally different social media comments
+  opinion | T24
+      Aslı Atasoy | Esnaf Nuri Akça Peşaver'den Kapalıçarşı'ya uzanan hikâyesini anlattı: Barış 
+      Yasemin Giritli İnceoğlu | Slopaganda ve human bize ne söylüyor?
+      Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?
 
 CLUSTERING
-  AI clustering: ok   77 candidates -> 51 groups   sizes {1: 38, 2: 7, 3: 2, 4: 2, 5: 1, 6: 1}
-  response repairs: {'mixed_news_opinion': 3, 'bad_or_repeated_index': 1}
+  AI clustering: ok   74 candidates -> 46 groups   sizes {1: 28, 2: 12, 3: 5, 7: 1}
+  response repairs: none
   auto-merged by similarity: 0
-  WEAK LINKS (3): cluster members barely similar to the rest; review for false merges
-      0.08 cluster-24 (size 3) Guardian: NHS patients in England to be offered AI test that can predict heart attacks a decade in a
-      0.10 cluster-21 (size 2) BBC: Mass trial of more than 560 alleged gang members begins in El Salvador
-      0.10 cluster-21 (size 2) NYT: The Bukeleization of the Americas
+  WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
   CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-0 ['atlanta', 'us-politics']
-      cluster-18 ['global', 'turkey']
+      cluster-15 ['global', 'turkey']
+      cluster-19 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-0 (6)
-          NYT: Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen
-          NPR: Chuck Schumer elected Senate majority leader
-          BBC: Democrats select Chuck Schumer as US Senate majority leader
-          PBS NewsHour: Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen
-          NPR: Senate Democrats go with Schumer over Van Hollen for majority leader
-          GPB: Senate Democrats pick Chuck Schumer to serve as majority leader
-      cluster-3 (5)
-          PBS NewsHour: Huang tells Congress he didn't believe affair partner was Chinese spy
-          PBS NewsHour: Nvidia's Huang tells lawmakers he did not believe woman with whom he had affair was a spy
-          AP: Nvidia’s Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated
-          PBS NewsHour: Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers
-          BBC: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scanda
-      cluster-4 (4)
-          PBS NewsHour: LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional
-          NYT: Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban
-          PBS NewsHour: Supreme Court to weigh whether AR-15 bans violate Second Amendment
-          AP: Supreme Court weighs assault weapons bans in a major Second Amendment showdown
-      cluster-18 (2)
-          AP: Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties
-          HDN: North Korea's Kim tells Xi ties with China are 'first strategic task'
-      cluster-21 (2)
-          BBC: Mass trial of more than 560 alleged gang members begins in El Salvador
-          NYT: The Bukeleization of the Americas
+      cluster-0 (7)
+          BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
+          PBS NewsHour: Nvidia CEO grilled over chip smuggling, alleged spy ties and national security
+          NPR: What we learned from Nvidia CEO Jensen Huang's Senate testimony
+          AP: Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing
+          NPR: Nvidia CEO Jensen Huang testifies to Senate committee
+          PBS NewsHour: WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair
+          BBC: What we learned from Jensen Huang's tense Senate hearing
+      cluster-9 (2)
+          NYT: After U.S. Arrests Russian Journalist, Moscow Warns of Payback
+          AP: Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US
+      cluster-10 (3)
+          NYT: Judge Blocks Washington State’s Transgender Sports Ban for Now
+          PBS NewsHour: Washington judge halts new ban on transgender girls from girls school sports
+          AP: Washington state judge halts voter-approved ban on transgender girls in girls school sports
+      cluster-15 (2)
+          NYT: Just How Hot Could It Get?
+          BBC Türkçe: Rekor kıran El Nino, küresel sıcaklıkları yeni zirvelere taşıyor
+      cluster-17 (3)
+          BBC: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack
+          AP: Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say
+          NYT: Syrian Military Officers Killed in Incident in Saudi Arabia
+      cluster-19 (3)
+          BBC: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
+          NYT: Russian Strikes, Including on Opera House, Kill Civilians in Kyiv
+          HDN: Russia attacks Kiev as diplomatic hostilities intensify
+      cluster-22 (3)
+          AP: Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile
+          BBC: Exiled opposition leader Edmundo González returns to Venezuela
+          NYT: Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home
       cluster-24 (3)
-          NYT: Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack
-          Guardian: NHS patients in England to be offered AI test that can predict heart attacks a decade in advance
-          Guardian: ‘A line in the sand’: how Andy Burnham woke up to AI risks
-      cluster-28 (2)
-          Reuters: Papua New Guinea parliament votes against Bougainville region's independence bid
-          Guardian: Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation
-      cluster-36 (3)
-          HDN: Poland identifies Türkiye as key southern security partner in NATO defense strategy
-          HDN: Turkish FM to attend NATO meeting in Brussels
-          HDN: Türkiye says return to F-35 program among top strategic priorities
-      cluster-39 (2)
-          BBC Türkçe: Meclis'te kurulacak İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak
-          HDN: New parliamentary panel on anti-terror bid set for 1st meeting
-      cluster-42 (2)
-          BBC Türkçe: Belçika'daki üniversiteden diploma açıklaması: 'İmamoğlu cezaevinden ilk öğrencimiz değil'
-          HDN: New Party leader criticizes probe into İmamoğlu’s new diploma
-      cluster-51 (4)
-          WSB-TV: 18-year-old accused in 2 shootings hours before being shot by MARTA police, investigators say
-          AJC: Alleged MARTA shooter accused in other crimes in metro Atlanta, warrants show
-          WSB-TV: MARTA officers shot 18-year-old after he pointed gun at them: GBI
-          WSB-TV: ‘Someone just shot me’: Grandmother hurt in shooting spree that ended with suspect shot by police
-      cluster-66 (2)
-          T24: İstanbul'da binlerce kişi "Adalet, ekmek ve özgürlük" mitinginde buluştu: Ekonomik krize, fon vurgun
-          T24: “Adalet, ekmek ve özgürlük” mitingine katılan Yeni Parti İstanbul İl Başkanı Özgür Çelik: Türkiye'de
+          Guardian: Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder
+          Reuters: Hong Kong court finds three guilty of model's gruesome murder
+          BBC: Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder
+      cluster-44 (2)
+          GPB: Google says it will spend $17B on its Columbia County data center
+          AJC: Google’s data center plan near Augusta isn’t just big. It’s $17B.
+      cluster-46 (2)
+          WSB-TV: 2 election lawsuits could affect Georgia House’s balance of power
+          AJC: The fight over Georgia’s political maps isn’t over
+      cluster-47 (2)
+          AJC: Lawsuit challenges 2024 bill requiring local police cooperation with ICE
+          GPB: Southern Poverty Law Center, others sue Kemp over law requiring law enforcement to work with ICE
+      cluster-50 (2)
+          WSB-TV: Atlanta Police Chief Darin Schierbaum retiring
+          AJC: Atlanta police Chief Darin Schierbaum set to retire later this month
+      cluster-54 (2)
+          WSB-TV: Atlanta Dream purchase Atlantic Station property for new Midtown training center
+          AJC: Atlanta Dream to open and operate large Midtown WNBA basketball facility
+      cluster-56 (2)
+          GPB: Medicaid expansion would save Georgia money while increasing coverage, study finds
+          GPB: Thousands would be newly insured under Georgia Medicaid expansion. But state plans remains unclear
+      cluster-59 (2)
+          NYT: How Terrorists Are Weaponizing A.I.
+          NYT: She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.
+      cluster-61 (2)
+          AJC: Flock Safety to lay off 28% of workforce as company faces public backlash
+          AJC: What to know about Flock Safety, the surveillance tool police tout and critics fear
       cluster-68 (2)
-          NYT: Ishiguro on Sam Altman’s Vision of the Future
-          NYT: My Favorite Novel About A.I. Isn’t Really About A.I.
-  LEXICAL AUDIT (similar but not merged): 1 shown
-      0.25  AP: India’s lower house passes bill to expand Parliament and reserve a third of seat  |  GPB: Bill allowing Epstein survivors to sue the Justice Department passes in the Hous
+          NYT: I’m Warren Buffett’s Son. How Much Does One Person Need?
+          NYT: Warren Buffett’s Idea of Investing
+      cluster-69 (2)
+          NYT: Supreme Court Views on an Assault Weapons Ban
+          NPR: Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans
+  LEXICAL AUDIT (similar but not merged): 5 shown
+      0.25  PBS NewsHour: Nvidia CEO grilled over chip smuggling, alleged spy ties and national security  |  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
+      0.25  BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing  |  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
+      0.22  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks  |  NPR: Nvidia CEO Jensen Huang testifies to Senate committee
+      0.22  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks  |  BBC: What we learned from Jensen Huang's tense Senate hearing
+      0.22  NPR: What we learned from Nvidia CEO Jensen Huang's Senate testimony  |  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 7.0 / 9      published 7 / 7.0 / 7
-  global        picks 6 / 7 / 9        published 7 / 8.0 / 9
-  turkey        picks 6 / 7.0 / 9      published 6 / 6 / 7
-  atlanta       picks 5 / 6 / 8        published 6 / 7.0 / 8
-  opinion       picks 6 / 7 / 9        published 6 / 7 / 9
+  us-politics   picks 7 / 8 / 9        published 7 / 7.5 / 9
+  global        picks 7 / 8 / 9        published 8 / 9.0 / 9
+  turkey        picks 5 / 6 / 8        published 6 / 7 / 8
+  atlanta       picks 5 / 6 / 8        published 5 / 6.5 / 8
+  opinion       picks 7 / 7 / 9        published 8 / 8 / 9
 
-PUBLISHED (22) section | score | age | source | title
- * us-politics    7   10.5h  NYT: Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen
-   us-politics    7    3.5h  BBC: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal
-   us-politics    7   14.0h  NYT: Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban
-   us-politics    7   12.6h  NYT: U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?
- * global         9    3.2h  NYT: As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets
-   global         9    7.9h  AP: Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots
-   global         7   20.2h  HDN: Greece weighs asylum freeze amid Crete migrant surge
-   global         7    6.0h  Reuters: Papua New Guinea parliament votes against Bougainville region's independence bid
-   global         7   11.8h  BBC: Quebec lawmakers refuse to take oath to King Charles after court allows it
-   global         9    3.0h  NYT: Israel’s Eisenkot Poised to Form New Government Without Netanyahu
- * turkey         7    0.2h  BBC Türkçe: Meclis'te kurulacak İzleme Komisyonu ilk toplantısını 4 Aralık'ta yapacak
-   turkey         6   39.3h  BBC Türkçe: Belçika'daki üniversiteden diploma açıklaması: 'İmamoğlu cezaevinden ilk öğrencimiz değil'
-   turkey         6   20.2h  BBC Türkçe: Oxford tarafından 2026'nın kelimesi seçilen 'slopaganda' ne demek?
- * atlanta        8   15.1h  AJC: Georgia Gov. Brian Kemp says he's keeping options open for a 2028 Senate or presidential campaign
-   atlanta        7   14.0h  GPB: Supreme Court weighs whether employees can sue under Title IX in fired Georgia Tech coach's case
-   atlanta        6   11.1h  WSB-TV: US Senators working to protect Georgians, Americans from traumatic brain injuries
-   atlanta        7   17.3h  AJC: Savannah River draws water-thirsty AI data centers on GA-SC border
- * opinion        9    7.4h  NYT: Jensen Huang’s Return Won’t Solve China’s A.I. Problems
-   opinion        8   69.9h  T24: İstanbul'da binlerce kişi "Adalet, ekmek ve özgürlük" mitinginde buluştu: Ekonomik krize, fon vurgununa, iş cinayetlerine, basına yönelik baskılara hep bir ağızdan tepki
-   opinion        7   21.2h  AJC: Kemp says incoming ag commissioner’s behavior is ‘almost disqualifying’
-   opinion        6   33.0h  NPR: Former Philippine President Rodrigo Duterte faces trial at The Hague
-   opinion        6   11.8h  BBC: Quebec lawmakers refuse to take oath to King Charles after court allows it
+PUBLISHED (24) section | score | age | source | title
+ * us-politics    9    8.2h  BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
+   us-politics    8    9.8h  NYT: How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time
+   us-politics    8    7.4h  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
+   us-politics    7    0.2h  AP: Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations
+   us-politics    7    6.2h  NYT: After U.S. Arrests Russian Journalist, Moscow Warns of Payback
+   us-politics    7    6.4h  NYT: Judge Blocks Washington State’s Transgender Sports Ban for Now
+ * global         9   12.4h  NYT: Just How Hot Could It Get?
+   global         8    2.6h  BBC: Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder
+   global         9   15.6h  NYT: Modi Reasserts Grip on Power in India After Months of Struggle
+   global         9   13.7h  NYT: Russian Strikes, Including on Opera House, Kill Civilians in Kyiv
+   global         9    0.8h  NYT: Syrian Military Officers Killed in Incident in Saudi Arabia
+   global         8    2.2h  NYT: Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.
+ * turkey         8   18.1h  HDN: Armenia to take over border security from Russia by 2029
+   turkey         7   20.1h  BBC Türkçe: Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57
+   turkey         6   11.2h  T24: MİT ve Suriye istihbaratından ortak operasyon: Organize suç örgütü lideri Mehmet Ali Bahçeci Türkiye’ye getirildi
+ * atlanta        8   17.1h  AJC: Google’s data center plan near Augusta isn’t just big. It’s $17B.
+   atlanta        6    9.4h  GPB: Standing on 100 years of shoulders: Spelman, Morehouse choirs celebrate centennial Christmas concert
+   atlanta        7   16.4h  AJC: Lawsuit challenges 2024 bill requiring local police cooperation with ICE
+   atlanta        5   15.1h  GPB: Medicaid expansion would save Georgia money while increasing coverage, study finds
+ * opinion        9   12.2h  NYT: How Terrorists Are Weaponizing A.I.
+   opinion        8   32.9h  AJC: Flock Safety to lay off 28% of workforce as company faces public backlash
+   opinion        8    0.7h  Sözcü: Rusya'yı ayağa kaldıran 'görüşme' iddiası: 'Fransa ve İngiltere nükleer savaşa hazırlanıyor'
+   opinion        8    6.9h  NYT: Most Democrats Whiffed on a Near-Miraculous Bill. That Is Ominous.
+   opinion        8   10.4h  NYT: We Can’t Let This Person Run the U.N.
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
-  (none found, or no earlier runs on file)
+  0.39  Medicaid expansion would save Georgia money while increasing coverage, study finds  |  2026-12-02: Report: Medicaid expansion could cover nearly half of Georgia’s uninsured poor
+  0.34  Jensen Huang says AI chips were smuggled into China in bruising Senate hearing  |  2026-12-02: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged
+  0.33  Jensen Huang says AI chips were smuggled into China in bruising Senate hearing  |  2026-12-02: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese 
 
 FEED PROBLEMS (0)
