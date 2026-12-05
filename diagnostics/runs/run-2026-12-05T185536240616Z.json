@@ -1,0 +1,1148 @@
+{
+ "started": "2026-12-05T18:55:36.240616+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 437
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 21,
+   "in_window": 21,
+   "unseen": 21,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 30,
+   "in_window": 29,
+   "unseen": 29,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 29,
+   "in_window": 25,
+   "unseen": 25,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 58,
+   "in_window": 49,
+   "unseen": 44,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 40,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 25,
+   "in_window": 25,
+   "unseen": 25,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 88,
+   "in_window": 57,
+   "unseen": 57,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 97,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 98,
+   "unseen": 96,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 46,
+   "unseen": 43,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 15,
+   "in_window": 14,
+   "unseen": 14,
+   "sent": 14,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 94,
+   "in_window": 94,
+   "unseen": 94,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 17,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 73,
+   "in_window": 72,
+   "unseen": 69,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 4,
+   "in_window": 4,
+   "unseen": 3,
+   "sent": 3,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 40871,
+  "completion_tokens": 3513,
+  "cost": 0.0054923,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8220,
+    "completion_tokens": 638
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7275,
+    "completion_tokens": 627
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9345,
+    "completion_tokens": 620
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5347,
+    "completion_tokens": 624
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5472,
+    "completion_tokens": 719
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5212,
+    "completion_tokens": 285
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 102,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    4,
+    5,
+    0,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 17,
+    "AP": 25,
+    "BBC": 25,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 4,
+    "AP": 5,
+    "BBC": 5,
+    "NPR": 1
+   },
+   "zero_pick_sources": {
+    "PBS NewsHour": [
+     "Trump renames California national forest after John Wayne days after airport removal",
+     "Judge strikes down Trump administration policy that allows detention of refugees in countr",
+     "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private i"
+    ],
+    "ProPublica": [
+     "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
+     "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Sho",
+     "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Pa"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 80,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    3,
+    2,
+    1,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 9,
+    "AP": 11,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 4,
+    "BBC": 1,
+    "Reuters": 4
+   },
+   "zero_pick_sources": {
+    "AP": [
+     "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died",
+     "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to",
+     "Chip Kelly returns to Oregon as offensive coordinator"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 102,
+   "picks": 14,
+   "position_quintiles": [
+    14,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 21
+   },
+   "by_source_picks": {
+    "HDN": 14
+   },
+   "zero_pick_sources": {
+    "BBC Türkçe": [
+     "Manchester United taraftarları maç öncesi takım otobüsünün önünü kesti",
+     "'Akışta kalmak' nedir ve neden mutluluğun anahtarı olarak görülüyor?",
+     "İngiltere'ye botla geçmeye çalışırken ölen kız çocuğunun Türk olduğu açıklandı"
+    ],
+    "Cumhuriyet": [
+     "Adalet Bakanlığı 2026-İCRA sınav sonuçları ne zaman açıklanacak? Adalet Bakanlığı 2026-İCR",
+     "Protestolar nedeniyle geç başlamıştı: Manchester United, Coventry karşısında galibiyet has",
+     "Fenerbahçeli taraftarlardan futbolculara tepki: Emre Belözoğlu destek istedi"
+    ],
+    "Sözcü": [
+     "Beyrut'ta tansiyon yükseliyor! Hizbullah destekçilerinin protestolarında 5'inci gün gergin",
+     "2 gündür haber alınamayan yaşlı çift ölü olarak bulundu",
+     "Elon Musk’ın babası Errol Musk yoğun bakımda"
+    ],
+    "T24": [
+     "Ekrem İmamoğlu'ndan iktidara: Bu millet size hak ettiğiniz cezayı sandıkta verecek",
+     "#diatom testi",
+     "Rize'de belediye çalışanı bıçaklanarak öldürüldü: Cezaevinden izinli çıkan katilin kimliği"
+    ],
+    "Now TV": [
+     "Yeraltı Dizisi 25 Bölüm",
+     "Anne Yarısı - 8. Bölüm 2. Fragmanı",
+     "Ömür Usta Dizisi 9 Bölüm"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7.0,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 14,
+   "position_quintiles": [
+    3,
+    4,
+    2,
+    3,
+    2
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 7,
+    "WSB-TV": 3,
+    "GPB": 4
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6.0,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 79,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    4,
+    0,
+    2,
+    5
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 14,
+    "BBC": 25,
+    "T24": 15,
+    "AJC": 2,
+    "Sözcü": 3
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "NPR": 2,
+    "T24": 6,
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Huge A83 Rest and Be Thankful boulder may need to be blasted apart",
+     "Chelsea 3-0 Liverpool: What Iraola and Van Dijk said",
+     "Chris Wilder: Sheffield United boss queries Japhet Tanganga red"
+    ],
+    "Sözcü": [
+     "Cumhurbaşkanı Erdoğan, Yusuf Ziya Kavakçı'nın cenaze törenine katıldı",
+     "13 yaşındaki çocuğu istismar eden tiyatro yönetmenine 11 yıl 5 ay 15 gün hapis cezası",
+     "Ece Üner’e siyah poşette 850 bin TL soruşturma dosyasında: Muhasebeci her şeyi anlattı"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 4,
+   "distinct_events": 4,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 1,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 73,
+  "groups": 43,
+  "size_histogram": {
+   "1": 31,
+   "2": 5,
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "8": 1
+  },
+  "auto_merged": [
+   {
+    "similarity": 0.48,
+    "a": "BBC: Fort Hood attacker's execution set to go ahead after Supreme Court refused to gr",
+    "b": "NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad"
+   },
+   {
+    "similarity": 0.48,
+    "a": "BBC: 'There's no way to prepare': The Americans who have witnessed firing squad execu",
+    "b": "NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad"
+   }
+  ],
+  "weak_links": [
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 4,
+    "similarity": 0.02,
+    "source": "T24",
+    "section": "opinion",
+    "title": "Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 4,
+    "similarity": 0.03,
+    "source": "T24",
+    "section": "opinion",
+    "title": "Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken bir"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 4,
+    "similarity": 0.03,
+    "source": "T24",
+    "section": "opinion",
+    "title": "Yeni Şafak yazarı YÖK'e seslendi: İmamoğlu'nun şaibeli diploması, bundan böyle Türkiye’dek"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 4,
+    "similarity": 0.03,
+    "source": "T24",
+    "section": "opinion",
+    "title": "Mehmet Y. Yılmaz | Sırada “Grand Theft Türkiye” var!"
+   },
+   {
+    "cluster": "cluster-22",
+    "cluster_size": 3,
+    "similarity": 0.06,
+    "source": "NYT",
+    "section": "global",
+    "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous"
+   },
+   {
+    "cluster": "cluster-66",
+    "cluster_size": 2,
+    "similarity": 0.06,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "The Real Way A.I. Is Going to Ruin Our Lives"
+   },
+   {
+    "cluster": "cluster-66",
+    "cluster_size": 2,
+    "similarity": 0.06,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "The Fake A.I. Freakout We Fall for Every Time"
+   },
+   {
+    "cluster": "cluster-22",
+    "cluster_size": 3,
+    "similarity": 0.07,
+    "source": "Reuters",
+    "section": "global",
+    "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports"
+   },
+   {
+    "cluster": "cluster-22",
+    "cluster_size": 3,
+    "similarity": 0.07,
+    "source": "HDN",
+    "section": "turkey",
+    "title": "Nvidia chief acknowledges chip smuggling to China"
+   },
+   {
+    "cluster": "cluster-52",
+    "cluster_size": 2,
+    "similarity": 0.07,
+    "source": "WSB-TV",
+    "section": "atlanta",
+    "title": "Former DeKalb attorney used stolen crash reports to drum up injury cases"
+   },
+   {
+    "cluster": "cluster-52",
+    "cluster_size": 2,
+    "similarity": 0.07,
+    "source": "AJC",
+    "section": "atlanta",
+    "title": "Lithonia ex-judge jailed in police data theft, illegal client solicitation case"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-3",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-7",
+    "sections": [
+     "global",
+     "turkey",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-22",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-3",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-7",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "global",
+      "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "US F-16 crashes near Hormuz, pilot rescued"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-10",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Chooses Michael Waltz to Be White House Press Secretary"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescue"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "At least two Australians among miners taken hostage in Pakistan"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-22",
+    "members": [
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Nvidia chief acknowledges chip smuggling to China"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-23",
+    "members": [
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Google buys nearly 800 acres for a data center in Rincon, near OpenAI's. The mayor says he just lear"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Google plans data center near controversial OpenAI facility on Georgia coast"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-47",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Forgotten suspect, the DNA and the Georgia church murders that haunted a detective"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Man found guilty in 1985 Georgia church murders after wrong person imprisoned"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-52",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Former DeKalb attorney used stolen crash reports to drum up injury cases"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Lithonia ex-judge jailed in police data theft, illegal client solicitation case"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-58",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken birden muhale"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Yeni Şafak yazarı YÖK'e seslendi: İmamoğlu'nun şaibeli diploması, bundan böyle Türkiye’deki VUB mezu"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Mehmet Y. Yılmaz | Sırada “Grand Theft Türkiye” var!"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-66",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "The Real Way A.I. Is Going to Ruin Our Lives"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "The Fake A.I. Freakout We Fall for Every Time"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.2,
+    "a": "WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases",
+    "b": "AJC: Former Georgia Attorney General Mike Bowers dies at 85"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 1.9,
+   "summary": "Army set to execute Fort Hood shooter Nidal Malik Hasan by firing squad on Saturday at Fort Hood, Texas."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmFPc05NZUVHenkySjk1SVpMRjZ4Z2xkQktjZlZHTVk0WTgyc3VlWXhHQVRaQ054THhrYko2RTl4WjI5X3l4WU43MkNzN1JCbzRzZTdIMlM3enZ6Sk5tWFZBLTdRTjI1Ukt2NEZKQy1vVEpGQlA0NFpra002eWlRMFN1TE14V2xpMjhUSVRnYzZ6M2t5YVNZY0pB?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.6,
+   "summary": "Military execution of Nidal Hasan for killing 13 people is a media event, even without a livestream."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 8.1,
+   "summary": "Air Force pilot rescued after F-16 jet crashes into Strait of Hormuz; cause unclear."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+   "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.6,
+   "summary": "Trump chooses U.S. Ambassador to the UN Michael Waltz to be White House Press Secretary."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 0.1,
+   "summary": "Militants killed eight hostages, including three foreigners, in an attack on a vast mining project in Pakistan."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.1,
+   "summary": "An 11-year-old Turkish girl has died after an incident on a small boat attempting to cross the English Channel."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+   "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.7,
+   "summary": "The head of MI6 warned that global conflicts are merging, making them harder to end, citing Russia and Iran as major threats."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+   "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+   "score": 6,
+   "star": false,
+   "age_hours": 3.0,
+   "summary": "Russian drones targeted people near a Christmas tree in Zaporizhzhia, injuring five, including two children."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+   "link": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.7,
+   "summary": "Hezbollah's chief framed the confrontation with the Lebanese government as a fight for survival amid escalating protests."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+   "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 13.9,
+   "summary": "The US-China AI race is making the rest of the world nervous as two superpowers remake the economic order, dividing nations."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Erdoğan vows to strengthen Türkiye’s role in global economy",
+   "link": "https://www.hurriyetdailynews.com/erdogan-vows-to-strengthen-turkiyes-role-in-global-economy-230190",
+   "score": 9,
+   "star": true,
+   "age_hours": 9.0,
+   "summary": "President Erdoğan vows to strengthen Türkiye's global economic role through production, investment, employment, and exports."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Forgotten suspect, the DNA and the Georgia church murders that haunted a detective",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12dlVnd0hBemdTeXVYQ0JuTUpFaU9RdGJINE96YmhzQjRlNVoxX1gzenRKcVdIVUlVVG1zTVgtT3VTRExIek5yaDRMNnN0MDlHQlZ5STFuWDRBR2lJclFkRDNSdUtySDNMXzh0cm8zUkVIZU92UnNvSQ?oc=5",
+   "score": 7,
+   "star": true,
+   "age_hours": 20.7,
+   "summary": "A forgotten suspect, DNA evidence, and Georgia church murders that haunted a detective are revisited."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Flu, COVID-19 and RSV cases rising in Georgia ahead of Christmas",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmlTN2poc0gxNnlfSG1EX1lJS1h3bF9oRDhkZGprVXBRX01Va3Y5ZFBHRmppNlNpYlkxSkRieFJfSEVQVDc3YnFZLXVscFFjTkZZeGZLbFo1ZFIxM0R6VU13M3k0MUE2T0ZpTXNXUUdTalczc2pOU3loY1pieHh1ZGZQNUl4VEd1RE9oTkl5QnZocEYweGc3bTZCMWdEZzFtT2FGSHJ1NGFuS2xzQUJEOFdXVTh2Rm5SaEt5NXVnd9IB0wFBVV95cUxNcUM0cWRvZUZTLV9hUU9HbUNGc1hxWXNxVVJtVUQ4SXZRaFNqQ0oyVkdMak1HX3JEQ1B6S0pYWmJJYWI5eGZsd2NIQl81WTdORVJRR056dVBvQWZWX3hsdmtJenZERHJ2XzZLUE5fc3FVQ1IyRFlpVEpsMWJKcFJ4VXNmV1hkbkJfOFdBb3FaNDdMMnZhejZUSHN6U1h4RDg4NmdhM2ZYYVNjbEExcjRZaEIzNUJMLWFvSm9VcVlON2Z4V2p6YUNtcWJsdmdDVnhieWVR?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 19.0,
+   "summary": "Flu, COVID-19, and RSV cases are increasing in Georgia as the Christmas holiday approaches."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZUQ3FWMENiX3gzaU1tLUFKTklMMnNyT0xFWklseTFHdlZXUzVpSF9YYVQ3UmxRZGlkdlp4bVd6QWkxWGUyXzNnc3NRU3lGbWdYN3JxWGMtZTdMTFlXbVdHM2xxVXU0NFE0YnE1UGhrTVE2aU0xVWVZQjVISkV1TTVUNVROV3YwR0oxb1UzbkxJb0dfY1ljak1ETXJGVUVFS2stcDVZdnN6ZktsLUpB?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 22.6,
+   "summary": "John Bolton was sentenced to six months in prison for sharing classified materials."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Georgia’s economy expected to keep growing, but slower, in 2027",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82SnBoMmd6MF9QZUNRSVZYWDRTbnZTYnZ1X1B2QnFEZXhuV01tRHZOVHhHMWc0cW1YRDhJclZjX2VwZ1dBbGhqTXRxUDgyWHdJb1RKeEdlYmZJdkFaeVBRVFJSeVBfM0FIcEtHbllEcFBpdw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 21.2,
+   "summary": "Georgia's economy is projected to continue growing in 2027, but at a slower pace."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken birden muhalefete diploma vesilesiyle ahlâk dersleri vermeye başladı",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOUWtfT2l6Z0hGTzdMWldnaU0xNzN5WjFfTE85Y2xudjd3akMxT2taLW1FWVpDdDkwWFB1Wnd0WHdReTA3V3N1WHY4UWt3NXR6Mk9pSTFMVUN3UFdPU05MSVlGVlE0TUJ5TG9tcUNIeGl0cmticXJ0VDNZalhOUzg5MDQwOFBSUl9jQkI4dG5oOTJyWTdIYkpBMHh4RU1GUm5vcWxBNHNqSVhwNjFDbHRreG5hclI1U09uT2lxcjB6cHc5c25WUXJRTE1Vb2ctZWhUV2FKV1A4WGkzNEFQejJJclFuOFdYeFc2RnFja01nVDFpZTlOeEdNdzQ4ZXRDaXI2WXlaZ3haTm1rVi15NzBZLS1oNmg?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 31.3,
+   "summary": "Murat Yetkin criticizes the government for lecturing the opposition on ethics while facing its own transparency issues."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.",
+   "link": "https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "The CIA's actions abroad, including sabotaging foreign governments, could also lead to subverting democracy at home."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "A new law promises speedy construction — but will it harm endangered species?",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sYWR4bG9OUGJVRDJDMVRyMmp1dFRDLXpvckMzaEtOc2xjYk1tU2hCcU5MR0t5ajB2ckZOLWF2Q3hxSFJ6REpYalN3XzZraDJKSHpOX051NEI?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 19.3,
+   "summary": "A new law aims for speedy construction, but concerns are raised about potential harm to endangered species."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Guest Column: Colorectal cancer screening test can’t save lives if people cannot access it",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EdEQ5ZS1VTFZjN2xMWGdORFM5RTJESVc0enZnWUd0Ui14eUh3WURVc3h4aDVfVUswb1dzT2d0RDZobjJsblR6T2F5VlpWR0prNGRKRzh2dGZFRFQ2V3FkTERjT1g0aTdPaTFwbVNKZEJpdw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.9,
+   "summary": "A guest column argues that colorectal cancer screening tests cannot save lives if people lack access to them."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Hakan Okçal | Kuzey Kore diktatörü Kim Jong Un uluslararası sahnede artık birinci lig oyuncusu",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQlk2cXVEMUZPbzlENWRYaVFERmprYTZ2dVYwUUk3ai11NGNfSnZlZjY4azdBUlk5Zjg3bmdQZ1VhLUl5RFhVdjkwam1FQ09TUTJ1UGNkVTNJcUJWckVSTWVxd0c3MDZQcEp2b3dlTTgyZUtjdDBpMWE1X1BJeVZJbWF0dnV1bDN0U1ZISXZOWGE1clhhTWlJalJQeGs0SFoxUU9HSE1OcGFLYVlmN3RSYWNQaDJYUElPWTRpQnBHS085UGlx?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 21.9,
+   "summary": "Hakan Okçal argues that North Korean dictator Kim Jong Un is now a top-tier player on the international stage."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-05T18:56:00.648718+00:00",
+ "seconds": 24.4
+}

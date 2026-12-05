@@ -1,200 +1,210 @@
-DIGEST RUN 2026-12-04T07:14:05.303159+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.0s
-note: candidates_after_dedupe = 454
+DIGEST RUN 2026-12-05T18:55:36.240616+00:00  status=ok  model=google/gemini-2.5-flash-lite  24.4s
+note: candidates_after_dedupe = 437
 
-USAGE: 6 calls, 41,678 tokens in, 3,459 out, cost $0.0056
-   cluster                     1 calls     4,887 in     290 out
-   selection:atlanta           1 calls     5,136 in     618 out
-   selection:global            1 calls     8,028 in     577 out
-   selection:opinion           1 calls     5,544 in     671 out
-   selection:turkey            1 calls     9,459 in     569 out
-   selection:us-politics       1 calls     8,624 in     734 out
+USAGE: 6 calls, 40,871 tokens in, 3,513 out, cost $0.0055
+   cluster                     1 calls     5,212 in     285 out
+   selection:atlanta           1 calls     5,347 in     624 out
+   selection:global            1 calls     7,275 in     627 out
+   selection:opinion           1 calls     5,472 in     719 out
+   selection:turkey            1 calls     9,345 in     620 out
+   selection:us-politics       1 calls     8,220 in     638 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics    107    15      6        6/6  quota reached
-  global          91    15      8        6/6  quota reached
-  turkey         100    14     14        3/4  ran out of events (2 events already taken by an earlier section)
-  atlanta         74    15      9        4/4  quota reached
-  opinion         82    15     11        5/5  quota reached
+  us-politics    102    15      4        4/6  ran out of events
+  global          80    15      9        6/6  quota reached (1 events already taken by an earlier section)
+  turkey         102    14     14        1/4  ran out of events (2 events already taken by an earlier section)
+  atlanta         74    14      9        4/4  quota reached (1 events already taken by an earlier section)
+  opinion         79    15     11        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   27%  20%  13%  27%  13%
-  global        47%  13%  27%  13%   0%   <- front-loaded: possible position bias
-  turkey        79%  14%   0%   7%   0%   <- front-loaded: possible position bias
-  atlanta       27%  13%  20%  27%  13%
-  opinion       60%  20%   0%   0%  20%   <- front-loaded: possible position bias
+  us-politics   33%  27%  33%   0%   7%   <- front-loaded: possible position bias
+  global        40%  20%  13%   7%  20%   <- front-loaded: possible position bias
+  turkey       100%   0%   0%   0%   0%   <- front-loaded: possible position bias
+  atlanta       21%  29%  14%  21%  14%
+  opinion       27%  27%   0%  13%  33%
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   6 ->   2
-  atlanta      GPB             25 ->   6 ->   2
-  atlanta      WSB-TV          25 ->   3 ->   0
-  global       AP              25 ->   2 ->   0
-  global       BBC             20 ->   4 ->   1
-  global       Guardian        20 ->   1 ->   0
-  global       NYT             15 ->   7 ->   5
-  global       Reuters         25 ->   1 ->   0
-  opinion      AJC             25 ->   2 ->   1
+  atlanta      AJC             25 ->   7 ->   2
+  atlanta      GPB             25 ->   4 ->   1
+  atlanta      WSB-TV          25 ->   3 ->   1
+  global       AP              25 ->   0 ->   0   <- zero picks
+  global       BBC             20 ->   1 ->   0
+  global       Guardian        20 ->   4 ->   2
+  global       NYT             15 ->   6 ->   4
+  global       Reuters         25 ->   4 ->   0
+  opinion      AJC             25 ->   1 ->   1
   opinion      BBC             25 ->   0 ->   0   <- zero picks
-  opinion      NPR             12 ->   1 ->   0
-  opinion      NYT             20 ->  11 ->   3
-  opinion      Sözcü            5 ->   1 ->   1
-  opinion      T24              5 ->   0 ->   0
-  turkey       BBC Türkçe      12 ->   2 ->   1
+  opinion      NPR             14 ->   2 ->   1
+  opinion      NYT             20 ->   6 ->   1
+  opinion      Sözcü            3 ->   0 ->   0
+  opinion      T24             15 ->   6 ->   2
+  turkey       BBC Türkçe      12 ->   0 ->   0   <- zero picks
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->  11 ->   1
+  turkey       HDN             20 ->  14 ->   1
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   1 ->   1
-  us-politics  AP              25 ->   4 ->   1
-  us-politics  BBC             25 ->   2 ->   1
-  us-politics  NPR             10 ->   2 ->   0
-  us-politics  NYT             25 ->   3 ->   3
-  us-politics  PBS NewsHour    20 ->   4 ->   1
-  us-politics  ProPublica       7 ->   0 ->   0
+  turkey       T24             25 ->   0 ->   0   <- zero picks
+  us-politics  AP              25 ->   5 ->   1
+  us-politics  BBC             25 ->   5 ->   0
+  us-politics  NPR             10 ->   1 ->   0
+  us-politics  NYT             25 ->   4 ->   3
+  us-politics  PBS NewsHour    20 ->   0 ->   0   <- zero picks
+  us-politics  ProPublica       5 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
+  us-politics | PBS NewsHour
+      Trump renames California national forest after John Wayne days after airport removal
+      Judge strikes down Trump administration policy that allows detention of refugees in countr
+      Nvidia CEO Huang said he did not know or could not recall more than 200 times in private i
   us-politics | ProPublica
-      He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings
-      ICE Sent Thousands of Minnesota Immigrants to Out-of-State Detention Centers. Many Disappe
-      Private Schools That Collect Taxpayer Dollars Are Booming. Here’s What to Know.
+      A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.
+      Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Sho
+      A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Pa
+  global | AP
+      Pakistan says all attackers are dead in mining camp attack in which 8 hostages died
+      A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to
+      Chip Kelly returns to Oregon as offensive coordinator
+  turkey | BBC Türkçe
+      Manchester United taraftarları maç öncesi takım otobüsünün önünü kesti
+      'Akışta kalmak' nedir ve neden mutluluğun anahtarı olarak görülüyor?
+      İngiltere'ye botla geçmeye çalışırken ölen kız çocuğunun Türk olduğu açıklandı
   turkey | Cumhuriyet
-      Mansur Yavaş'tan 'Madenciler Günü' mesajı
-      TOKİ kiralık sosyal konutlarında şartlar belli oldu: İşte tüm kurallar...
-      Fransız basını gizli görüşmeyi duyurdu: Fenerbahçe, yıldız futbolcu için harekete geçti
+      Adalet Bakanlığı 2026-İCRA sınav sonuçları ne zaman açıklanacak? Adalet Bakanlığı 2026-İCR
+      Protestolar nedeniyle geç başlamıştı: Manchester United, Coventry karşısında galibiyet has
+      Fenerbahçeli taraftarlardan futbolculara tepki: Emre Belözoğlu destek istedi
   turkey | Sözcü
-      İki komşu borçlarından kurtulmak istedi, 2.5 milyon lira daha borçlandı
-      Mimarlığı bırakıp köyüne döndü: Tarlasında ekip kilosunu 1 milyon 450 bin TL'ye satıyor
-      Parlamenter sisteme dönüş mümkün mü?
+      Beyrut'ta tansiyon yükseliyor! Hizbullah destekçilerinin protestolarında 5'inci gün gergin
+      2 gündür haber alınamayan yaşlı çift ölü olarak bulundu
+      Elon Musk’ın babası Errol Musk yoğun bakımda
+  turkey | T24
+      Ekrem İmamoğlu'ndan iktidara: Bu millet size hak ettiğiniz cezayı sandıkta verecek
+      #diatom testi
+      Rize'de belediye çalışanı bıçaklanarak öldürüldü: Cezaevinden izinli çıkan katilin kimliği
   turkey | Now TV
-      Yeraltı Dizisi 24 Bölüm
+      Yeraltı Dizisi 25 Bölüm
       Anne Yarısı - 8. Bölüm 2. Fragmanı
-      Dizi, Film, Haber, TV
+      Ömür Usta Dizisi 9 Bölüm
   opinion | BBC
-      Newspaper headlines: David Jason says he is 'not a sexual predator' and Trump on 'Netflix 
-      New York City to ban fast e-bikes after fatal crashes
-      Why people see totally different social media comments
-  opinion | T24
-      Aslı Atasoy | Esnaf Nuri Akça Peşaver'den Kapalıçarşı'ya uzanan hikâyesini anlattı: Barış 
-      Yasemin Giritli İnceoğlu | Slopaganda ve human bize ne söylüyor?
-      Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?
+      Huge A83 Rest and Be Thankful boulder may need to be blasted apart
+      Chelsea 3-0 Liverpool: What Iraola and Van Dijk said
+      Chris Wilder: Sheffield United boss queries Japhet Tanganga red
+  opinion | Sözcü
+      Cumhurbaşkanı Erdoğan, Yusuf Ziya Kavakçı'nın cenaze törenine katıldı
+      13 yaşındaki çocuğu istismar eden tiyatro yönetmenine 11 yıl 5 ay 15 gün hapis cezası
+      Ece Üner’e siyah poşette 850 bin TL soruşturma dosyasında: Muhasebeci her şeyi anlattı
 
 CLUSTERING
-  AI clustering: ok   74 candidates -> 46 groups   sizes {1: 28, 2: 12, 3: 5, 7: 1}
+  AI clustering: ok   73 candidates -> 43 groups   sizes {1: 31, 2: 5, 3: 2, 4: 2, 5: 2, 8: 1}
   response repairs: none
-  auto-merged by similarity: 0
-  WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
-  CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-15 ['global', 'turkey']
-      cluster-19 ['global', 'turkey']
+  auto-merged by similarity: 2
+      0.48  BBC: Fort Hood attacker's execution set to go ahead after Supreme Court refused to gr  |  NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
+      0.48  BBC: 'There's no way to prepare': The Americans who have witnessed firing squad execu  |  NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
+  WEAK LINKS (11): cluster members barely similar to the rest; review for false merges
+      0.02 cluster-58 (size 4) T24: Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?
+      0.03 cluster-58 (size 4) T24: Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken bir
+      0.03 cluster-58 (size 4) T24: Yeni Şafak yazarı YÖK'e seslendi: İmamoğlu'nun şaibeli diploması, bundan böyle Türkiye’dek
+      0.03 cluster-58 (size 4) T24: Mehmet Y. Yılmaz | Sırada “Grand Theft Türkiye” var!
+      0.06 cluster-22 (size 3) NYT: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
+      0.06 cluster-66 (size 2) NYT: The Real Way A.I. Is Going to Ruin Our Lives
+      0.06 cluster-66 (size 2) NYT: The Fake A.I. Freakout We Fall for Every Time
+      0.07 cluster-22 (size 3) Reuters: China-linked hackers behind AI-powered breaches at US agencies, NYT reports
+      0.07 cluster-22 (size 3) HDN: Nvidia chief acknowledges chip smuggling to China
+      0.07 cluster-52 (size 2) WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases
+      0.07 cluster-52 (size 2) AJC: Lithonia ex-judge jailed in police data theft, illegal client solicitation case
+  CROSS-SECTION clusters (3): one event seen in several sections; one copy is kept
+      cluster-3 ['atlanta', 'us-politics']
+      cluster-7 ['global', 'turkey', 'us-politics']
+      cluster-22 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-0 (7)
-          BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
-          PBS NewsHour: Nvidia CEO grilled over chip smuggling, alleged spy ties and national security
-          NPR: What we learned from Nvidia CEO Jensen Huang's Senate testimony
-          AP: Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing
-          NPR: Nvidia CEO Jensen Huang testifies to Senate committee
-          PBS NewsHour: WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair
-          BBC: What we learned from Jensen Huang's tense Senate hearing
-      cluster-9 (2)
-          NYT: After U.S. Arrests Russian Journalist, Moscow Warns of Payback
-          AP: Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US
-      cluster-10 (3)
-          NYT: Judge Blocks Washington State’s Transgender Sports Ban for Now
-          PBS NewsHour: Washington judge halts new ban on transgender girls from girls school sports
-          AP: Washington state judge halts voter-approved ban on transgender girls in girls school sports
-      cluster-15 (2)
-          NYT: Just How Hot Could It Get?
-          BBC Türkçe: Rekor kıran El Nino, küresel sıcaklıkları yeni zirvelere taşıyor
-      cluster-17 (3)
-          BBC: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack
-          AP: Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say
-          NYT: Syrian Military Officers Killed in Incident in Saudi Arabia
-      cluster-19 (3)
-          BBC: Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
-          NYT: Russian Strikes, Including on Opera House, Kill Civilians in Kyiv
-          HDN: Russia attacks Kiev as diplomatic hostilities intensify
+      cluster-3 (8)
+          BBC: Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay
+          NPR: Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter
+          AP: Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood
+          BBC: 'There's no way to prepare': The Americans who have witnessed firing squad executions
+          AP: An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood
+          NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
+          NYT: Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan
+          GPB: Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter
+      cluster-7 (5)
+          NYT: Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz
+          AP: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot
+          BBC: Pilot rescued after US fighter jet downed in Strait of Hormuz
+          WSB-TV: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot
+          HDN: US F-16 crashes near Hormuz, pilot rescued
+      cluster-10 (4)
+          BBC: From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
+          NYT: Trump Chooses Michael Waltz to Be White House Press Secretary
+          AP: Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary
+          BBC: US Ambassador to UN Mike Waltz named as new White House press secretary
+      cluster-15 (5)
+          NYT: Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan
+          Reuters: Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescue
+          BBC: Three foreigners among eight killed in militant attack on Pakistan mine
+          Guardian: At least two Australians among miners taken hostage in Pakistan
+          GPB: Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage
+      cluster-18 (3)
+          NYT: Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says
+          Guardian: MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
+          Reuters: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'
       cluster-22 (3)
-          AP: Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile
-          BBC: Exiled opposition leader Edmundo González returns to Venezuela
+          Reuters: China-linked hackers behind AI-powered breaches at US agencies, NYT reports
+          NYT: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
+          HDN: Nvidia chief acknowledges chip smuggling to China
+      cluster-23 (2)
+          Reuters: Convoy of Venezuelan opposition leader Machado targeted with stones, bottles
           NYT: Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home
-      cluster-24 (3)
-          Guardian: Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder
-          Reuters: Hong Kong court finds three guilty of model's gruesome murder
-          BBC: Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder
-      cluster-44 (2)
-          GPB: Google says it will spend $17B on its Columbia County data center
-          AJC: Google’s data center plan near Augusta isn’t just big. It’s $17B.
       cluster-46 (2)
-          WSB-TV: 2 election lawsuits could affect Georgia House’s balance of power
-          AJC: The fight over Georgia’s political maps isn’t over
+          GPB: Google buys nearly 800 acres for a data center in Rincon, near OpenAI's. The mayor says he just lear
+          AJC: Google plans data center near controversial OpenAI facility on Georgia coast
       cluster-47 (2)
-          AJC: Lawsuit challenges 2024 bill requiring local police cooperation with ICE
-          GPB: Southern Poverty Law Center, others sue Kemp over law requiring law enforcement to work with ICE
-      cluster-50 (2)
-          WSB-TV: Atlanta Police Chief Darin Schierbaum retiring
-          AJC: Atlanta police Chief Darin Schierbaum set to retire later this month
-      cluster-54 (2)
-          WSB-TV: Atlanta Dream purchase Atlantic Station property for new Midtown training center
-          AJC: Atlanta Dream to open and operate large Midtown WNBA basketball facility
-      cluster-56 (2)
-          GPB: Medicaid expansion would save Georgia money while increasing coverage, study finds
-          GPB: Thousands would be newly insured under Georgia Medicaid expansion. But state plans remains unclear
-      cluster-59 (2)
-          NYT: How Terrorists Are Weaponizing A.I.
-          NYT: She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.
-      cluster-61 (2)
-          AJC: Flock Safety to lay off 28% of workforce as company faces public backlash
-          AJC: What to know about Flock Safety, the surveillance tool police tout and critics fear
-      cluster-68 (2)
-          NYT: I’m Warren Buffett’s Son. How Much Does One Person Need?
-          NYT: Warren Buffett’s Idea of Investing
-      cluster-69 (2)
-          NYT: Supreme Court Views on an Assault Weapons Ban
-          NPR: Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans
-  LEXICAL AUDIT (similar but not merged): 5 shown
-      0.25  PBS NewsHour: Nvidia CEO grilled over chip smuggling, alleged spy ties and national security  |  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
-      0.25  BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing  |  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
-      0.22  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks  |  NPR: Nvidia CEO Jensen Huang testifies to Senate committee
-      0.22  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks  |  BBC: What we learned from Jensen Huang's tense Senate hearing
-      0.22  NPR: What we learned from Nvidia CEO Jensen Huang's Senate testimony  |  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
+          AJC: Forgotten suspect, the DNA and the Georgia church murders that haunted a detective
+          AJC: Man found guilty in 1985 Georgia church murders after wrong person imprisoned
+      cluster-52 (2)
+          WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases
+          AJC: Lithonia ex-judge jailed in police data theft, illegal client solicitation case
+      cluster-58 (4)
+          T24: Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken birden muhale
+          T24: Yeni Şafak yazarı YÖK'e seslendi: İmamoğlu'nun şaibeli diploması, bundan böyle Türkiye’deki VUB mezu
+          T24: Mehmet Y. Yılmaz | Sırada “Grand Theft Türkiye” var!
+          T24: Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?
+      cluster-66 (2)
+          NYT: The Real Way A.I. Is Going to Ruin Our Lives
+          NYT: The Fake A.I. Freakout We Fall for Every Time
+  LEXICAL AUDIT (similar but not merged): 1 shown
+      0.20  WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases  |  AJC: Former Georgia Attorney General Mike Bowers dies at 85
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 8 / 9        published 7 / 7.5 / 9
-  global        picks 7 / 8 / 9        published 8 / 9.0 / 9
-  turkey        picks 5 / 6 / 8        published 6 / 7 / 8
-  atlanta       picks 5 / 6 / 8        published 5 / 6.5 / 8
-  opinion       picks 7 / 7 / 9        published 8 / 8 / 9
+  us-politics   picks 7 / 7 / 9        published 7 / 7.0 / 8
+  global        picks 6 / 7 / 9        published 6 / 7.0 / 9
+  turkey        picks 5 / 7.0 / 9      published 9 / 9 / 9
+  atlanta       picks 5 / 6.0 / 8      published 6 / 6.5 / 7
+  opinion       picks 7 / 8 / 9        published 8 / 8 / 9
 
-PUBLISHED (24) section | score | age | source | title
- * us-politics    9    8.2h  BBC: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
-   us-politics    8    9.8h  NYT: How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time
-   us-politics    8    7.4h  PBS NewsHour: Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks
-   us-politics    7    0.2h  AP: Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations
-   us-politics    7    6.2h  NYT: After U.S. Arrests Russian Journalist, Moscow Warns of Payback
-   us-politics    7    6.4h  NYT: Judge Blocks Washington State’s Transgender Sports Ban for Now
- * global         9   12.4h  NYT: Just How Hot Could It Get?
-   global         8    2.6h  BBC: Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder
-   global         9   15.6h  NYT: Modi Reasserts Grip on Power in India After Months of Struggle
-   global         9   13.7h  NYT: Russian Strikes, Including on Opera House, Kill Civilians in Kyiv
-   global         9    0.8h  NYT: Syrian Military Officers Killed in Incident in Saudi Arabia
-   global         8    2.2h  NYT: Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.
- * turkey         8   18.1h  HDN: Armenia to take over border security from Russia by 2029
-   turkey         7   20.1h  BBC Türkçe: Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57
-   turkey         6   11.2h  T24: MİT ve Suriye istihbaratından ortak operasyon: Organize suç örgütü lideri Mehmet Ali Bahçeci Türkiye’ye getirildi
- * atlanta        8   17.1h  AJC: Google’s data center plan near Augusta isn’t just big. It’s $17B.
-   atlanta        6    9.4h  GPB: Standing on 100 years of shoulders: Spelman, Morehouse choirs celebrate centennial Christmas concert
-   atlanta        7   16.4h  AJC: Lawsuit challenges 2024 bill requiring local police cooperation with ICE
-   atlanta        5   15.1h  GPB: Medicaid expansion would save Georgia money while increasing coverage, study finds
- * opinion        9   12.2h  NYT: How Terrorists Are Weaponizing A.I.
-   opinion        8   32.9h  AJC: Flock Safety to lay off 28% of workforce as company faces public backlash
-   opinion        8    0.7h  Sözcü: Rusya'yı ayağa kaldıran 'görüşme' iddiası: 'Fransa ve İngiltere nükleer savaşa hazırlanıyor'
-   opinion        8    6.9h  NYT: Most Democrats Whiffed on a Near-Miraculous Bill. That Is Ominous.
-   opinion        8   10.4h  NYT: We Can’t Let This Person Run the U.N.
+PUBLISHED (20) section | score | age | source | title
+ * us-politics    8    1.9h  NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
+   us-politics    7    3.6h  AP: Even without a livestream, military execution of Hasan for killing 13 people is a media event
+   us-politics    7    8.1h  NYT: Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz
+   us-politics    7    4.6h  NYT: Trump Chooses Michael Waltz to Be White House Press Secretary
+ * global         9    0.1h  NYT: Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan
+   global         7    2.1h  Guardian: Girl, 11, dies after incident on small boat trying to cross Channel
+   global         8    1.7h  NYT: Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says
+   global         6    3.0h  Guardian: Russian drones target people gathering round Christmas tree in Zaporizhzhia
+   global         7    3.7h  NYT: Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival
+   global         7   13.9h  NYT: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
+ * turkey         9    9.0h  HDN: Erdoğan vows to strengthen Türkiye’s role in global economy
+ * atlanta        7   20.7h  AJC: Forgotten suspect, the DNA and the Georgia church murders that haunted a detective
+   atlanta        6   19.0h  WSB-TV: Flu, COVID-19 and RSV cases rising in Georgia ahead of Christmas
+   atlanta        6   22.6h  GPB: John Bolton sentenced to 6 months in prison over sharing classified materials
+   atlanta        7   21.2h  AJC: Georgia’s economy expected to keep growing, but slower, in 2027
+ * opinion        9   31.3h  T24: Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken birden muhalefete diploma vesilesiyle ahlâk dersleri vermeye başladı
+   opinion        9    6.9h  NYT: The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.
+   opinion        8   19.3h  NPR: A new law promises speedy construction — but will it harm endangered species?
+   opinion        8    7.9h  AJC: Guest Column: Colorectal cancer screening test can’t save lives if people cannot access it
+   opinion        8   21.9h  T24: Hakan Okçal | Kuzey Kore diktatörü Kim Jong Un uluslararası sahnede artık birinci lig oyuncusu
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
-  0.39  Medicaid expansion would save Georgia money while increasing coverage, study finds  |  2026-12-02: Report: Medicaid expansion could cover nearly half of Georgia’s uninsured poor
-  0.34  Jensen Huang says AI chips were smuggled into China in bruising Senate hearing  |  2026-12-02: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged
-  0.33  Jensen Huang says AI chips were smuggled into China in bruising Senate hearing  |  2026-12-02: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese 
+  (none found, or no earlier runs on file)
 
 FEED PROBLEMS (0)
