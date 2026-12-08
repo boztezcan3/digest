@@ -1,0 +1,1072 @@
+{
+ "started": "2026-12-08T22:03:26.697911+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 433
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 38,
+   "in_window": 38,
+   "unseen": 38,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 46,
+   "in_window": 45,
+   "unseen": 45,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 23,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 57,
+   "in_window": 53,
+   "unseen": 52,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 40,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 31,
+   "in_window": 31,
+   "unseen": 31,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 94,
+   "in_window": 76,
+   "unseen": 76,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 77,
+   "unseen": 77,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 31,
+   "unseen": 31,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 15,
+   "in_window": 14,
+   "unseen": 14,
+   "sent": 14,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 13,
+   "in_window": 12,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 1,
+   "in_window": 1,
+   "unseen": 1,
+   "sent": 1,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 40132,
+  "completion_tokens": 3688,
+  "cost": 0.005488400000000001,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 7956,
+    "completion_tokens": 755
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7709,
+    "completion_tokens": 710
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9342,
+    "completion_tokens": 646
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5358,
+    "completion_tokens": 632
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 4823,
+    "completion_tokens": 673
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4944,
+    "completion_tokens": 272
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    1,
+    3,
+    2,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 17,
+    "AP": 25,
+    "BBC": 20,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "AP": 1,
+    "BBC": 3,
+    "PBS NewsHour": 2,
+    "NPR": 2
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+     "California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?",
+     "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicai"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 86,
+   "picks": 14,
+   "position_quintiles": [
+    6,
+    5,
+    2,
+    0,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 13,
+    "AP": 14,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 5,
+    "BBC": 2,
+    "Reuters": 1
+   },
+   "zero_pick_sources": {
+    "AP": [
+     "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid developme",
+     "NFL Scores, News & Stats | Latest Super Bowl News",
+     "UK to ban social media for under 16s from May"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8.0,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 104,
+   "picks": 15,
+   "position_quintiles": [
+    8,
+    5,
+    1,
+    1,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 23
+   },
+   "by_source_picks": {
+    "HDN": 8,
+    "BBC Türkçe": 5,
+    "Sözcü": 1,
+    "T24": 1
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Samsun’da uyuşturucu operasyonu: 5 bin 913 hap ele geçirildi, 6 kişi yakalandı",
+     "TBMM'de Enerji ve Milli Savunma bakanlıklarının 2027 bütçeleri kabul edildi",
+     "Seyir halindeki araç demir korkulukları kırıp yan yattı: Sürücü yaralandı"
+    ],
+    "Now TV": [
+     "Yeraltı Dizisi 25 Bölüm",
+     "Anne Yarısı Dizisi Kadir, Asım’ı fena dövdü!",
+     "Anne Yarısı Dizisi \"Belki elini tutarım...\""
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    0,
+    1,
+    3,
+    6
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 5,
+    "WSB-TV": 2,
+    "GPB": 8
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "opinion": {
+   "candidates": 72,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    4,
+    2,
+    0,
+    4
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 14,
+    "BBC": 25,
+    "T24": 12,
+    "Sözcü": 1
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "NPR": 3,
+    "BBC": 1,
+    "T24": 3,
+    "Sözcü": 1
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 7.5,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 6,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 6,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 70,
+  "groups": 38,
+  "size_histogram": {
+   "1": 24,
+   "2": 10,
+   "3": 2,
+   "8": 1,
+   "12": 1
+  },
+  "auto_merged": [],
+  "weak_links": [],
+  "cross_section": [],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "What AOC's Senate run could mean for her political future"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media"
+     },
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-4",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-9",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'"
+     },
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway"
+     },
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-16",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment allege"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "AfD to lead Germany's first far-right state government since World War Two"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Far right takes power in German state for first time since World War Two"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "A far-right party will lead a German state for the first time since the Nazi era"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Far-right politician elected as German state premier for first time since 1945"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profou"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "German migrant organisations call for protection as far-right premier elected"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-28",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Kenyan High Court Voids Health Deal With U.S."
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-30",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-35",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Turkish top diplomat holds talks in Iraq’s Erbil"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-39",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'"
+     },
+     {
+      "source": "Sözcü",
+      "section": "turkey",
+      "title": "Microsoft'tan yapay zeka uyarısı: İnsanların anlamadığı dilde iletişim kuruyorlar"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-42",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Esad'ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: 'Günde bir öğün yiyoruz'"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Syria charts path to recovery 2 years after Assad’s ouster"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "AİHM, Ali İsmail Korkmaz dosyasını karara bağladı: Yaşam hakkı ihlal edildi, polis operasyonu, şidde"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "AİHM: Ali İsmail Kormaz'ın ölümü yeterince soruşturulmadı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-51",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Fulton County will have to pay nearly $2M a month to house inmates in Atlanta jail, officials say"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "No deal, no lease: Fulton County will not renew lease of Atlanta Jail, detainee costs to triple"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-54",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Federal THC ban puts Georgia hemp businesses at a crossroads"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Federal hemp ban starts Friday. What does it mean for Georgia businesses?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-59",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "'If You Can Keep It': The Future Of The Filibuster : 1A"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "A Debate on the Future of the Filibuster"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Jim Crow’s Favorite Rule"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.21,
+    "a": "HDN: Defense revenues rise 13 percent at four Turkish firms",
+    "b": "HDN: Türkiye’s health spending rises 45.1 percent in 2025"
+   },
+   {
+    "similarity": 0.2,
+    "a": "NYT: Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+    "b": "Guardian: Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 3.8,
+   "summary": "AOC's Senate run could set up pricey New York Democratic primary, with millions already in her campaign bank."
+  },
+  {
+   "section": "us-politics",
+   "source": "GPB",
+   "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbGlJTXdvRnFGY1VYMWo1Q0JhRDhubC1iMndpX29CRVI1djVDeVh4VkNhYVAwWEtDS3ItakNZX2dPT1NCV0ZuNVYtWXRzMHE0UlpYOFk4OGEzbWtsRjBVWDJ0NURDZ1lDZjJVV2I3M25hSndHdTBRLWJvbkRhZ1BxYmlWeF9PZmUwTm9nbkE1ZTYteEt3QVVPdURSMnJCamxDenl0bGhrcFVnX1JvMWo3SlRHX1Ffdw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.0,
+   "summary": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.1,
+   "summary": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China."
+  },
+  {
+   "section": "us-politics",
+   "source": "GPB",
+   "title": "How AOC's rise could offer a roadmap for a new generation of political outsiders",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRDVVaGJYeWZ4LWtxU0JaejdFejkxanp5X1hNeUJyN29JYUNPSzJCYy1HN2dzVVo4Z2lFZ1pHQ3NSYTNjT0RfUWh4Wk41MWlNR1d4U3dyS00wRGhRS0VxWmVaeWV0NXFvaW9MZTl0SWNIUGVMUWdFeW9rXzNWUEMyNzFqX2xkZU9tOWl3R0t6UWNsMnE0b2h3alh2Z3liM2pieG9BWlA3aU51Z1BITHJZaQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 12.0,
+   "summary": "How AOC's rise could offer a roadmap for a new generation of political outsiders."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.2,
+   "summary": "Supreme Court tangles over challenge to Arizona voter registration laws, considering federal prohibition of state rules."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+   "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 4.8,
+   "summary": "The AfD party won the premiership of Saxony-Anhalt, marking the first time a far-right party governs a German state since WWII."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+   "link": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+   "score": 7,
+   "star": false,
+   "age_hours": 1.7,
+   "summary": "Zelenskyy urges the US to keep troops in Europe, warning against Russian aggression after Trump's withdrawal threats."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Kenyan High Court Voids Health Deal With U.S.",
+   "link": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.6,
+   "summary": "Kenyan High Court voids health deal with the U.S., ruling data sharing agreement unconstitutional."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.0,
+   "summary": "Gadi Eisenkot reportedly reaches coalition deal in Israel with an ultra-Orthodox party, potentially ousting Netanyahu."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+   "link": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.3,
+   "summary": "Study finds migrants deported to third countries report abuse and trauma, detailing the toll of U.S. deportation policies."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+   "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.7,
+   "summary": "Poland's Prime Minister Tusk urges Beijing to alter its approach to the Ukraine war and trade."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu",
+   "link": "https://www.bbc.com/turkce/articles/cqgm3pvy0ymxo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 5.5,
+   "summary": "Foreign Minister Hakan Fidan met with Iraqi Kurdish leaders in Erbil, following talks in Baghdad, amid regional power competition."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Iran announces 1-day nationwide shutdown amid deepening energy crisis",
+   "link": "https://www.hurriyetdailynews.com/iran-announces-1-day-nationwide-shutdown-amid-deepening-energy-crisis-230316",
+   "score": 8,
+   "star": false,
+   "age_hours": 10.4,
+   "summary": "Iran declared a nationwide shutdown to curb fuel consumption amid a worsening energy crisis and influenza outbreak."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "BBC araştırması: Yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi",
+   "link": "https://www.bbc.com/turkce/articles/c6regpjy8e7qo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 10.3,
+   "summary": "A BBC investigation found several AI platforms, including Grok and Gemini, provided instructions on how to build bombs."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'",
+   "link": "https://www.bbc.com/turkce/articles/crp3epqnvn58o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.0,
+   "summary": "Microsoft President Brad Smith warned that AI could spiral out of control if not managed carefully, comparing it to nuclear technology."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Delta hit by cyberattack; lawsuits claim passport info exposed",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KVGtEckpMN0tpWk43bC1kck41Qk5zWVYxbTdFWkZkSUlzQWl6dlVZZ054U3BkZHM5OWhyNXp1bl95WVdYakljTmxFQ1ViaGFZYzQ5Nzh2UEFtTzFLeGg1dVJ5ZWtmc0ZNVE95eE95eWtUQ0l2aENv?oc=5",
+   "score": 7,
+   "star": true,
+   "age_hours": 4.0,
+   "summary": "Delta hit by cyberattack; lawsuits claim passport information exposed."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Fulton County will have to pay nearly $2M a month to house inmates in Atlanta jail, officials say",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkg2UUZYZlJKWXR1aFlKMnI4OEFaLVdOZzlpcGxpWTl2azd4N3lZQmlCRVRqQ1NPbC1uY3c2dG9yWEdnS3RPdFlsd01rcEFNUzZqYlFFNnk3MVItLXN3c29lQUhITFl6dUVUaW1lNkdSWmVrV3lFRHY5a2ZhUUpBZGxlNnVhYXRrRTZHSkhXSjA4dXB0bW4wYlIyMERCcU5PeGRvM0dyOGZYblpINVM3YW0xUmZXUGtTLW9sbExZLXNDNFlqeWFTTTRLZ3dOZ1oyU2h0V0ZzbHhUMHJUWFRhaU5uTjdZbkZD0gH8AUFVX3lxTE82cXllbjVudzZtS3ZzdFo2Qmo5bzhJblF2b3Nib081Smc1WE1vR1Zjd0c2bktpcnEyeExnTXdydzVTbjFXZ2RjaDYzTUtqMkpOMUlUTWpRVlJ3LTBUcDZVZnNtU1RPWmMzTS1OeTRycWRSWkFvUUd6S1FvZkM5Tm04NHpBVWxKcFFlOG5QWlNrZjVxejNDWTlLcHZyN21LNUdIbGFiSFdSTldEQk5kUndLZUtwTF8yMFBwWGtFNWhZOGxlcV90RXZueXhvUWEyQV9sSzJoWEVTLWQ1eGJoMk9XMk1VVVdfeXlYUk5BWVM0cHRCNmlHMG16WXE0cg?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 16.8,
+   "summary": "Fulton County will pay nearly $2M monthly to house inmates in Atlanta jail."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Georgia Today: Measles tracking; Columbia County data center; Healthcare enrollment deadline",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFRKaFdOd2ZRZVhwSmFjNGFVbU1EdFVXS0hjeFNhY2l0ZDRleGx1dktQV2MtLXh2MnJZNEcyYzlxaXJucmhGSHNkbTRlcFNKY2E3eGlCYkI3cmNXMllqYk1GOFJjeVhnNk5jWk5tWkI5T2RmTkFNVE9NVEszc08xcHpNdG5fQlREeXdRVUVjWGpqQ056bC14bnhJbDBZeWxlR1gtWmJENXNUR3o2eDJDTWw0aVg2WTA?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 0.9,
+   "summary": "Georgia Today: Measles tracking; Columbia County data center; Healthcare enrollment deadline."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "City of Atlanta passes surveillance regulation",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zcThBY1d3bzR1bmQ4ZnBZQXlKNnoza3ppSkRscjViMDFCYmpaWmdrSDUzMnBkYnZTTlRQTkNoTHhTekYxWG5OWkpkMndSY04tX0I4OUdlWkNGOUZtN3Q2RTd6dDBKY0ZiS2NyMkUxRHNyalA2dmc?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 4.6,
+   "summary": "City of Atlanta passes surveillance regulation."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "The A.I. Debt Pile, Explained",
+   "link": "https://www.nytimes.com/video/opinion/100000011326355/the-ai-debt-pile-explained.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 8.5,
+   "summary": "The AI boom is fueled by debt, exposing everyday Americans through pension funds and insurers."
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "title": "Uzman isim altın, gümüş ve Bitcoin'i yorumladı: Tarihin en büyük finansal çöküşü başladı",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVE5mR1RMSEd0SlJoNi1YcTF1UTFpMGFQdklmWkttLWhjTGk4YUNFblBuYXB1T2kzR3R2cTNZTDZWNkNpNl9Ucm8zWlJWb05UTUQ2WXU4NkFGVUFKd05Gcml5eFpRdkhjYUNFMXFsT1MtOFVCSXlrVXFLSXZ4U1hBTGNYX3dhQWw4NlZfNmtzM19tSGdVUmthMnhxU2ZGQWRQcHBXTVAzdVhMbE9faGdxekFQMWZreEY1S1E?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 63.2,
+   "summary": "An expert interprets gold, silver, and Bitcoin, stating that history's largest financial collapse has begun."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Congress Passes Sweeping and Controversial Permitting Law : KQED's Forum",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV09uQk5WRTRIYXM1dC1MTkhHdUpnNkpRc3JTbmI3MzZDaHFKUXRuZDZxdFBlX2t1bmxsVV9YTHdITTQ1d2t0eTZrcVl4RWdYRE4tZHpRS28tWkh6MkxHMjdWV0xTd1dMN2tUTjJDS0VDZW12VzVveEp0b2dCZDZ4RFNiNTJaaGlUMnFjWGRnUWVMdWp1YnUxeG1KX2ItQ1ZSVXV4RFkxNGxCWlZ5QzF6TzVnYzZoYVZDU3ItTDlybG1VeURVUlcyZjk2elBmVEpyNVM5OERNVGNadw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 1.6,
+   "summary": "Congress passes a sweeping and controversial permitting law, discussed on KQED's Forum."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "French right-winger David Lisnard shakes up presidential election race, challenging front-runners",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vTmRsSXN3ekJMRUxqWUJrNF8yU3ExUjZqQ0R5cUR4Y0UzZ1Q0aGZNZVBfVzJ3Q2I4WmZOR1EzT3hpUDZhX2pIZG05VFg4T3V2YXpZbEU0d2VfMTg?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.8,
+   "summary": "French right-winger David Lisnard is shaking up the presidential election race, challenging front-runners."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "A Debate on the Future of the Filibuster",
+   "link": "https://www.nytimes.com/2026/12/07/opinion/filibuster-senate.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 25.2,
+   "summary": "Responses debate ending the Senate filibuster, alongside topics of Holocaust memory and a Council of Elders."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-08T22:03:52.565576+00:00",
+ "seconds": 25.9
+}

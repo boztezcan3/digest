@@ -1,208 +1,180 @@
-DIGEST RUN 2026-12-05T18:55:36.240616+00:00  status=ok  model=google/gemini-2.5-flash-lite  24.4s
-note: candidates_after_dedupe = 437
+DIGEST RUN 2026-12-08T22:03:26.697911+00:00  status=ok  model=google/gemini-2.5-flash-lite  25.9s
+note: candidates_after_dedupe = 433
 
-USAGE: 6 calls, 40,871 tokens in, 3,513 out, cost $0.0055
-   cluster                     1 calls     5,212 in     285 out
-   selection:atlanta           1 calls     5,347 in     624 out
-   selection:global            1 calls     7,275 in     627 out
-   selection:opinion           1 calls     5,472 in     719 out
-   selection:turkey            1 calls     9,345 in     620 out
-   selection:us-politics       1 calls     8,220 in     638 out
+USAGE: 6 calls, 40,132 tokens in, 3,688 out, cost $0.0055
+   cluster                     1 calls     4,944 in     272 out
+   selection:atlanta           1 calls     5,358 in     632 out
+   selection:global            1 calls     7,709 in     710 out
+   selection:opinion           1 calls     4,823 in     673 out
+   selection:turkey            1 calls     9,342 in     646 out
+   selection:us-politics       1 calls     7,956 in     755 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics    102    15      4        4/6  ran out of events
-  global          80    15      9        6/6  quota reached (1 events already taken by an earlier section)
-  turkey         102    14     14        1/4  ran out of events (2 events already taken by an earlier section)
-  atlanta         74    14      9        4/4  quota reached (1 events already taken by an earlier section)
-  opinion         79    15     11        5/5  quota reached
+  us-politics     97    15      5        5/6  ran out of events
+  global          86    14      6        6/6  quota reached
+  turkey         104    15     11        4/4  quota reached
+  atlanta         74    15      6        4/4  quota reached
+  opinion         72    15     10        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   33%  27%  33%   0%   7%   <- front-loaded: possible position bias
-  global        40%  20%  13%   7%  20%   <- front-loaded: possible position bias
-  turkey       100%   0%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta       21%  29%  14%  21%  14%
-  opinion       27%  27%   0%  13%  33%
+  us-politics   47%   7%  20%  13%  13%
+  global        43%  36%  14%   0%   7%   <- front-loaded: possible position bias
+  turkey        53%  33%   7%   7%   0%   <- front-loaded: possible position bias
+  atlanta       33%   0%   7%  20%  40%
+  opinion       33%  27%  13%   0%  27%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   7 ->   2
-  atlanta      GPB             25 ->   4 ->   1
-  atlanta      WSB-TV          25 ->   3 ->   1
+  atlanta      AJC             25 ->   5 ->   2
+  atlanta      GPB             25 ->   8 ->   1
+  atlanta      WSB-TV          25 ->   2 ->   1
   global       AP              25 ->   0 ->   0   <- zero picks
-  global       BBC             20 ->   1 ->   0
-  global       Guardian        20 ->   4 ->   2
-  global       NYT             15 ->   6 ->   4
-  global       Reuters         25 ->   4 ->   0
-  opinion      AJC             25 ->   1 ->   1
-  opinion      BBC             25 ->   0 ->   0   <- zero picks
-  opinion      NPR             14 ->   2 ->   1
-  opinion      NYT             20 ->   6 ->   1
-  opinion      Sözcü            3 ->   0 ->   0
-  opinion      T24             15 ->   6 ->   2
-  turkey       BBC Türkçe      12 ->   0 ->   0   <- zero picks
+  global       BBC             20 ->   2 ->   0
+  global       Guardian        20 ->   5 ->   1
+  global       NYT             15 ->   6 ->   5
+  global       Reuters         25 ->   1 ->   0
+  opinion      AJC             25 ->   0 ->   0   <- zero picks
+  opinion      BBC             25 ->   1 ->   1
+  opinion      NPR             14 ->   3 ->   1
+  opinion      NYT             20 ->   7 ->   2
+  opinion      Sözcü            1 ->   1 ->   1
+  opinion      T24             12 ->   3 ->   0
+  turkey       BBC Türkçe      12 ->   5 ->   3
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->  14 ->   1
+  turkey       HDN             20 ->   8 ->   1
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
-  turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP              25 ->   5 ->   1
-  us-politics  BBC             25 ->   5 ->   0
-  us-politics  NPR             10 ->   1 ->   0
-  us-politics  NYT             25 ->   4 ->   3
-  us-politics  PBS NewsHour    20 ->   0 ->   0   <- zero picks
+  turkey       Sözcü           12 ->   1 ->   0
+  turkey       T24             25 ->   1 ->   0
+  us-politics  AP              25 ->   1 ->   0
+  us-politics  BBC             20 ->   3 ->   1
+  us-politics  GPB              0 ->   0 ->   2
+  us-politics  NPR             10 ->   2 ->   0
+  us-politics  NYT             25 ->   7 ->   2
+  us-politics  PBS NewsHour    20 ->   2 ->   0
   us-politics  ProPublica       5 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  us-politics | PBS NewsHour
-      Trump renames California national forest after John Wayne days after airport removal
-      Judge strikes down Trump administration policy that allows detention of refugees in countr
-      Nvidia CEO Huang said he did not know or could not recall more than 200 times in private i
   us-politics | ProPublica
-      A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.
-      Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Sho
-      A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Pa
+      The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.
+      California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?
+      Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicai
   global | AP
-      Pakistan says all attackers are dead in mining camp attack in which 8 hostages died
-      A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to
-      Chip Kelly returns to Oregon as offensive coordinator
-  turkey | BBC Türkçe
-      Manchester United taraftarları maç öncesi takım otobüsünün önünü kesti
-      'Akışta kalmak' nedir ve neden mutluluğun anahtarı olarak görülüyor?
-      İngiltere'ye botla geçmeye çalışırken ölen kız çocuğunun Türk olduğu açıklandı
+      Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid developme
+      NFL Scores, News & Stats | Latest Super Bowl News
+      UK to ban social media for under 16s from May
   turkey | Cumhuriyet
-      Adalet Bakanlığı 2026-İCRA sınav sonuçları ne zaman açıklanacak? Adalet Bakanlığı 2026-İCR
-      Protestolar nedeniyle geç başlamıştı: Manchester United, Coventry karşısında galibiyet has
-      Fenerbahçeli taraftarlardan futbolculara tepki: Emre Belözoğlu destek istedi
-  turkey | Sözcü
-      Beyrut'ta tansiyon yükseliyor! Hizbullah destekçilerinin protestolarında 5'inci gün gergin
-      2 gündür haber alınamayan yaşlı çift ölü olarak bulundu
-      Elon Musk’ın babası Errol Musk yoğun bakımda
-  turkey | T24
-      Ekrem İmamoğlu'ndan iktidara: Bu millet size hak ettiğiniz cezayı sandıkta verecek
-      #diatom testi
-      Rize'de belediye çalışanı bıçaklanarak öldürüldü: Cezaevinden izinli çıkan katilin kimliği
+      Samsun’da uyuşturucu operasyonu: 5 bin 913 hap ele geçirildi, 6 kişi yakalandı
+      TBMM'de Enerji ve Milli Savunma bakanlıklarının 2027 bütçeleri kabul edildi
+      Seyir halindeki araç demir korkulukları kırıp yan yattı: Sürücü yaralandı
   turkey | Now TV
       Yeraltı Dizisi 25 Bölüm
-      Anne Yarısı - 8. Bölüm 2. Fragmanı
-      Ömür Usta Dizisi 9 Bölüm
-  opinion | BBC
-      Huge A83 Rest and Be Thankful boulder may need to be blasted apart
-      Chelsea 3-0 Liverpool: What Iraola and Van Dijk said
-      Chris Wilder: Sheffield United boss queries Japhet Tanganga red
-  opinion | Sözcü
-      Cumhurbaşkanı Erdoğan, Yusuf Ziya Kavakçı'nın cenaze törenine katıldı
-      13 yaşındaki çocuğu istismar eden tiyatro yönetmenine 11 yıl 5 ay 15 gün hapis cezası
-      Ece Üner’e siyah poşette 850 bin TL soruşturma dosyasında: Muhasebeci her şeyi anlattı
+      Anne Yarısı Dizisi Kadir, Asım’ı fena dövdü!
+      Anne Yarısı Dizisi "Belki elini tutarım..."
 
 CLUSTERING
-  AI clustering: ok   73 candidates -> 43 groups   sizes {1: 31, 2: 5, 3: 2, 4: 2, 5: 2, 8: 1}
+  AI clustering: ok   70 candidates -> 38 groups   sizes {1: 24, 2: 10, 3: 2, 8: 1, 12: 1}
   response repairs: none
-  auto-merged by similarity: 2
-      0.48  BBC: Fort Hood attacker's execution set to go ahead after Supreme Court refused to gr  |  NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
-      0.48  BBC: 'There's no way to prepare': The Americans who have witnessed firing squad execu  |  NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
-  WEAK LINKS (11): cluster members barely similar to the rest; review for false merges
-      0.02 cluster-58 (size 4) T24: Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?
-      0.03 cluster-58 (size 4) T24: Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken bir
-      0.03 cluster-58 (size 4) T24: Yeni Şafak yazarı YÖK'e seslendi: İmamoğlu'nun şaibeli diploması, bundan böyle Türkiye’dek
-      0.03 cluster-58 (size 4) T24: Mehmet Y. Yılmaz | Sırada “Grand Theft Türkiye” var!
-      0.06 cluster-22 (size 3) NYT: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
-      0.06 cluster-66 (size 2) NYT: The Real Way A.I. Is Going to Ruin Our Lives
-      0.06 cluster-66 (size 2) NYT: The Fake A.I. Freakout We Fall for Every Time
-      0.07 cluster-22 (size 3) Reuters: China-linked hackers behind AI-powered breaches at US agencies, NYT reports
-      0.07 cluster-22 (size 3) HDN: Nvidia chief acknowledges chip smuggling to China
-      0.07 cluster-52 (size 2) WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases
-      0.07 cluster-52 (size 2) AJC: Lithonia ex-judge jailed in police data theft, illegal client solicitation case
-  CROSS-SECTION clusters (3): one event seen in several sections; one copy is kept
-      cluster-3 ['atlanta', 'us-politics']
-      cluster-7 ['global', 'turkey', 'us-politics']
-      cluster-22 ['global', 'turkey']
+  auto-merged by similarity: 0
+  WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
+  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
   MULTI-MEMBER clusters:
-      cluster-3 (8)
-          BBC: Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay
-          NPR: Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter
-          AP: Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood
-          BBC: 'There's no way to prepare': The Americans who have witnessed firing squad executions
-          AP: An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood
-          NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
-          NYT: Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan
-          GPB: Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter
-      cluster-7 (5)
-          NYT: Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz
-          AP: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot
-          BBC: Pilot rescued after US fighter jet downed in Strait of Hormuz
-          WSB-TV: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot
-          HDN: US F-16 crashes near Hormuz, pilot rescued
-      cluster-10 (4)
-          BBC: From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
-          NYT: Trump Chooses Michael Waltz to Be White House Press Secretary
-          AP: Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary
-          BBC: US Ambassador to UN Mike Waltz named as new White House press secretary
-      cluster-15 (5)
-          NYT: Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan
-          Reuters: Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescue
-          BBC: Three foreigners among eight killed in militant attack on Pakistan mine
-          Guardian: At least two Australians among miners taken hostage in Pakistan
-          GPB: Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage
-      cluster-18 (3)
-          NYT: Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says
-          Guardian: MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
-          Reuters: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'
-      cluster-22 (3)
-          Reuters: China-linked hackers behind AI-powered breaches at US agencies, NYT reports
-          NYT: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
-          HDN: Nvidia chief acknowledges chip smuggling to China
-      cluster-23 (2)
-          Reuters: Convoy of Venezuelan opposition leader Machado targeted with stones, bottles
-          NYT: Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home
+      cluster-0 (12)
+          NPR: Alexandria Ocasio-Cortez announces plans for 2028 Senate bid
+          NPR: Alexandria Ocasio-Cortez says she will run for U.S. Senate
+          PBS NewsHour: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer
+          AP: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run
+          BBC: AOC puts White House ambitions on hold with safer bet on Senate run
+          NYT: AOC’s Senate Run Could Set Up Pricey New York Democratic Primary
+          NYT: New York Democrats Start Clearing the Field for Ocasio-Cortez
+          NYT: Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?
+          BBC: What AOC's Senate run could mean for her political future
+          NYT: AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?
+          NYT: AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media
+          GPB: Alexandria Ocasio-Cortez says she will run for U.S. Senate
+      cluster-4 (2)
+          GPB: SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch
+          NYT: Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws
+      cluster-9 (3)
+          GPB: Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'
+          GPB: Trump cut funding for an Arctic climate report. Scientists produced it anyway
+          GPB: Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex
+      cluster-16 (2)
+          PBS NewsHour: Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment allege
+          BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+      cluster-20 (8)
+          NYT: AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II
+          Reuters: AfD to lead Germany's first far-right state government since World War Two
+          BBC: Far right takes power in German state for first time since World War Two
+          NYT: Far-Right Party to Govern Part of Germany for 1st Time Since 1945
+          GPB: A far-right party will lead a German state for the first time since the Nazi era
+          Guardian: Far-right politician elected as German state premier for first time since 1945
+          Guardian: Far-right takes power in German state for first time since second world war as Merz warns of ‘profou
+          Guardian: German migrant organisations call for protection as far-right premier elected
+      cluster-28 (2)
+          BBC: Kenya court declares $2.5bn US health deal unconstitutional
+          NYT: Kenyan High Court Voids Health Deal With U.S.
+      cluster-30 (2)
+          NYT: Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party
+          Guardian: Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament
+      cluster-35 (2)
+          BBC Türkçe: Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu
+          HDN: Turkish top diplomat holds talks in Iraq’s Erbil
+      cluster-39 (2)
+          BBC Türkçe: Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'
+          Sözcü: Microsoft'tan yapay zeka uyarısı: İnsanların anlamadığı dilde iletişim kuruyorlar
+      cluster-42 (2)
+          BBC Türkçe: Esad'ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: 'Günde bir öğün yiyoruz'
+          HDN: Syria charts path to recovery 2 years after Assad’s ouster
       cluster-46 (2)
-          GPB: Google buys nearly 800 acres for a data center in Rincon, near OpenAI's. The mayor says he just lear
-          AJC: Google plans data center near controversial OpenAI facility on Georgia coast
-      cluster-47 (2)
-          AJC: Forgotten suspect, the DNA and the Georgia church murders that haunted a detective
-          AJC: Man found guilty in 1985 Georgia church murders after wrong person imprisoned
-      cluster-52 (2)
-          WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases
-          AJC: Lithonia ex-judge jailed in police data theft, illegal client solicitation case
-      cluster-58 (4)
-          T24: Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken birden muhale
-          T24: Yeni Şafak yazarı YÖK'e seslendi: İmamoğlu'nun şaibeli diploması, bundan böyle Türkiye’deki VUB mezu
-          T24: Mehmet Y. Yılmaz | Sırada “Grand Theft Türkiye” var!
-          T24: Mine Söğüt | Gazetecilik ne zaman suçtur, ne zaman rant kapısıdır?
-      cluster-66 (2)
-          NYT: The Real Way A.I. Is Going to Ruin Our Lives
-          NYT: The Fake A.I. Freakout We Fall for Every Time
-  LEXICAL AUDIT (similar but not merged): 1 shown
-      0.20  WSB-TV: Former DeKalb attorney used stolen crash reports to drum up injury cases  |  AJC: Former Georgia Attorney General Mike Bowers dies at 85
+          T24: AİHM, Ali İsmail Korkmaz dosyasını karara bağladı: Yaşam hakkı ihlal edildi, polis operasyonu, şidde
+          BBC Türkçe: AİHM: Ali İsmail Kormaz'ın ölümü yeterince soruşturulmadı
+      cluster-51 (2)
+          WSB-TV: Fulton County will have to pay nearly $2M a month to house inmates in Atlanta jail, officials say
+          WSB-TV: No deal, no lease: Fulton County will not renew lease of Atlanta Jail, detainee costs to triple
+      cluster-54 (2)
+          AJC: Federal THC ban puts Georgia hemp businesses at a crossroads
+          AJC: Federal hemp ban starts Friday. What does it mean for Georgia businesses?
+      cluster-59 (3)
+          NPR: 'If You Can Keep It': The Future Of The Filibuster : 1A
+          NYT: A Debate on the Future of the Filibuster
+          NYT: Jim Crow’s Favorite Rule
+  LEXICAL AUDIT (similar but not merged): 2 shown
+      0.21  HDN: Defense revenues rise 13 percent at four Turkish firms  |  HDN: Türkiye’s health spending rises 45.1 percent in 2025
+      0.20  NYT: Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing  |  Guardian: Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 7 / 9        published 7 / 7.0 / 8
-  global        picks 6 / 7 / 9        published 6 / 7.0 / 9
-  turkey        picks 5 / 7.0 / 9      published 9 / 9 / 9
-  atlanta       picks 5 / 6.0 / 8      published 6 / 6.5 / 7
-  opinion       picks 7 / 8 / 9        published 8 / 8 / 9
+  us-politics   picks 7 / 8 / 9        published 7 / 7 / 8
+  global        picks 7 / 8.0 / 9      published 7 / 7.0 / 9
+  turkey        picks 6 / 7 / 9        published 8 / 8.0 / 9
+  atlanta       picks 5 / 7 / 9        published 6 / 6.5 / 7
+  opinion       picks 7 / 7.5 / 9      published 7 / 8 / 9
 
-PUBLISHED (20) section | score | age | source | title
- * us-politics    8    1.9h  NYT: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad
-   us-politics    7    3.6h  AP: Even without a livestream, military execution of Hasan for killing 13 people is a media event
-   us-politics    7    8.1h  NYT: Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz
-   us-politics    7    4.6h  NYT: Trump Chooses Michael Waltz to Be White House Press Secretary
- * global         9    0.1h  NYT: Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan
-   global         7    2.1h  Guardian: Girl, 11, dies after incident on small boat trying to cross Channel
-   global         8    1.7h  NYT: Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says
-   global         6    3.0h  Guardian: Russian drones target people gathering round Christmas tree in Zaporizhzhia
-   global         7    3.7h  NYT: Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival
-   global         7   13.9h  NYT: U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous
- * turkey         9    9.0h  HDN: Erdoğan vows to strengthen Türkiye’s role in global economy
- * atlanta        7   20.7h  AJC: Forgotten suspect, the DNA and the Georgia church murders that haunted a detective
-   atlanta        6   19.0h  WSB-TV: Flu, COVID-19 and RSV cases rising in Georgia ahead of Christmas
-   atlanta        6   22.6h  GPB: John Bolton sentenced to 6 months in prison over sharing classified materials
-   atlanta        7   21.2h  AJC: Georgia’s economy expected to keep growing, but slower, in 2027
- * opinion        9   31.3h  T24: Murat Yetkin: İktidar tribünleri fon kriziyle ortaya saçılan ahlâk zafiyeti ortadayken birden muhalefete diploma vesilesiyle ahlâk dersleri vermeye başladı
-   opinion        9    6.9h  NYT: The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.
-   opinion        8   19.3h  NPR: A new law promises speedy construction — but will it harm endangered species?
-   opinion        8    7.9h  AJC: Guest Column: Colorectal cancer screening test can’t save lives if people cannot access it
-   opinion        8   21.9h  T24: Hakan Okçal | Kuzey Kore diktatörü Kim Jong Un uluslararası sahnede artık birinci lig oyuncusu
+PUBLISHED (24) section | score | age | source | title
+ * us-politics    8    3.8h  NYT: AOC’s Senate Run Could Set Up Pricey New York Democratic Primary
+   us-politics    8    7.0h  GPB: Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'
+   us-politics    7    3.1h  BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+   us-politics    7   12.0h  GPB: How AOC's rise could offer a roadmap for a new generation of political outsiders
+   us-politics    7    2.2h  NYT: Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws
+ * global         9    4.8h  NYT: AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II
+   global         7    1.7h  Guardian: Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat
+   global         8    0.6h  NYT: Kenyan High Court Voids Health Deal With U.S.
+   global         7    3.0h  NYT: Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party
+   global         7    3.3h  NYT: Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds
+   global         7    4.7h  NYT: Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing
+ * turkey         9    5.5h  BBC Türkçe: Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu
+   turkey         8   10.4h  HDN: Iran announces 1-day nationwide shutdown amid deepening energy crisis
+   turkey         8   10.3h  BBC Türkçe: BBC araştırması: Yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi
+   turkey         8    1.0h  BBC Türkçe: Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'
+ * atlanta        7    4.0h  AJC: Delta hit by cyberattack; lawsuits claim passport info exposed
+   atlanta        7   16.8h  WSB-TV: Fulton County will have to pay nearly $2M a month to house inmates in Atlanta jail, officials say
+   atlanta        6    0.9h  GPB: Georgia Today: Measles tracking; Columbia County data center; Healthcare enrollment deadline
+   atlanta        6    4.6h  AJC: City of Atlanta passes surveillance regulation
+ * opinion        9    8.5h  NYT: The A.I. Debt Pile, Explained
+   opinion        8   63.2h  Sözcü: Uzman isim altın, gümüş ve Bitcoin'i yorumladı: Tarihin en büyük finansal çöküşü başladı
+   opinion        7    1.6h  NPR: Congress Passes Sweeping and Controversial Permitting Law : KQED's Forum
+   opinion        7    6.8h  BBC: French right-winger David Lisnard shakes up presidential election race, challenging front-runners
+   opinion        8   25.2h  NYT: A Debate on the Future of the Filibuster
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
