@@ -1,0 +1,1089 @@
+{
+ "started": "2026-12-11T03:48:18.079157+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 459
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 21,
+   "in_window": 21,
+   "unseen": 21,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 30,
+   "in_window": 29,
+   "unseen": 29,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 24,
+   "in_window": 24,
+   "unseen": 24,
+   "sent": 24,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 9,
+   "unseen": 9,
+   "sent": 9,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 54,
+   "in_window": 54,
+   "unseen": 54,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 43,
+   "unseen": 43,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 36,
+   "in_window": 36,
+   "unseen": 36,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 76,
+   "unseen": 76,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 94,
+   "unseen": 91,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 37,
+   "unseen": 37,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 20,
+   "in_window": 19,
+   "unseen": 18,
+   "sent": 18,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 85,
+   "in_window": 85,
+   "unseen": 84,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 16,
+   "in_window": 16,
+   "unseen": 16,
+   "sent": 16,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 2,
+   "in_window": 2,
+   "unseen": 2,
+   "sent": 2,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 42255,
+  "completion_tokens": 3306,
+  "cost": 0.005547900000000001,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8954,
+    "completion_tokens": 575
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7643,
+    "completion_tokens": 662
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9394,
+    "completion_tokens": 717
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5337,
+    "completion_tokens": 505
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 6015,
+    "completion_tokens": 558
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4912,
+    "completion_tokens": 289
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 108,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    2,
+    1,
+    4,
+    4
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 24,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 9
+   },
+   "by_source_picks": {
+    "NYT": 2,
+    "AP": 4,
+    "BBC": 1,
+    "PBS NewsHour": 4,
+    "NPR": 4
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry",
+     "13 Stillbirths: Standard Medical Care Could’ve Saved These Babies. Their Parents Prayed In",
+     "A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn’t "
+    ]
+   },
+   "score_min": 8,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 88,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    4,
+    2,
+    2,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 14,
+    "AP": 15,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 3,
+    "Guardian": 5,
+    "BBC": 2,
+    "AP": 2,
+    "Reuters": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 8.0,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 101,
+   "picks": 15,
+   "position_quintiles": [
+    11,
+    3,
+    1,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 20
+   },
+   "by_source_picks": {
+    "HDN": 11,
+    "BBC Türkçe": 2,
+    "Cumhuriyet": 1,
+    "Sözcü": 1
+   },
+   "zero_pick_sources": {
+    "T24": [
+     "#Bayer Leverkusen-Beşiktaş izle",
+     "Yeni Partili Tanrıkulu'ndan İnsan Hakları Günü'nde T24'e ziyaret: AYM'nin kararında gecikm",
+     "Ankara'da beklenen yoğun kar yağışı nedeniyle yarın okullar tatil edildi"
+    ],
+    "Now TV": [
+     "Anne Yarısı Dizisi 11 Bölüm",
+     "Yeraltı Dizisi 26 Bölüm",
+     "Ömür Usta - 10. Bölüm 2. Fragmanı"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    2,
+    4,
+    3,
+    1
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 5,
+    "WSB-TV": 6,
+    "GPB": 4
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "opinion": {
+   "candidates": 88,
+   "picks": 15,
+   "position_quintiles": [
+    9,
+    4,
+    0,
+    2,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 17,
+    "BBC": 25,
+    "T24": 16,
+    "AJC": 8,
+    "Sözcü": 2
+   },
+   "by_source_picks": {
+    "NYT": 9,
+    "NPR": 4,
+    "T24": 2
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Newspaper headlines:",
+     "Should you always go to work socials?",
+     "China | Latest News & Updates"
+    ],
+    "AJC": [
+     "Georgia linebacker Chris Cole wins Butkus Award",
+     "Atlanta Falcons still adjusting at QB, shaping defensive identity",
+     "Atlanta dining news includes Longhorn Steakhouse cooks honored"
+    ],
+    "Sözcü": [
+     "İsrail'de yeni kabine belli oldu",
+     "Batman, Sin City ve 300'ün yaratıcısı Frank Miller hayatını kaybetti"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 4,
+   "distinct_events": 4,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 4,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 1,
+   "stopped": "ran out of events"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 3,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 1,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 2,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 74,
+  "groups": 40,
+  "size_histogram": {
+   "1": 27,
+   "2": 9,
+   "3": 1,
+   "5": 1,
+   "8": 1,
+   "13": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-2",
+    "cluster_size": 5,
+    "similarity": 0.1,
+    "source": "AJC",
+    "section": "atlanta",
+    "title": "As Washington wrangles, Atlanta prepares for potential shutdown"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "global",
+     "turkey",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-2",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-3",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Israel’s new prime minister promises change after toppling Netanyahu"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "World leaders welcome Eisenkot’s election – as it happened"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Trump congratulates Israel's new PM Eisenkot"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Eisenkot'un başbakanlığı Türkiye-İsrail ilişkilerini nasıl etkileyebilir?"
+     },
+     {
+      "source": "Sözcü",
+      "section": "turkey",
+      "title": "Hamas'tan İsrail'in yeni hükümeti için ateşkes çağrısı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-2",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Congress races to avert government shutdown as Friday deadline looms"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Republicans are on divergent paths as they try to avoid another government shutdown"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "As Washington wrangles, Atlanta prepares for potential shutdown"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-3",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "How Nvidia has tried to influence congressional regulation"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-4",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "members": [
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government –"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-30",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Trump confirms Erdoğan talks, backs S-400 sanctions waiver"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-44",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "ESSENCE Festival officially moving to Atlanta after more than 30 years in New Orleans"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Essence Festival moves to Atlanta next year. What happens now?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-51",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Carter Center plans close look at lessons learned after 2026 midterms"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Georgia Today: The Carter Center election conference; Napier Heights; Georgia national park"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-56",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Measure to create Georgia’s first national park passes House"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Ocmulgee Mounds moves closer to becoming Georgia’s first national park"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-59",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Barack Obama’s Advice to the Incoming Democrats"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Obama’s Case Against the Filibuster"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-60",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Obama on Jensen Huang and the U.S.-China Race"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Obama on Musk, Altman and the Future of A.I."
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-66",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Butlan kararının gerçek anlamı, Kılıçdaroğlu yönetiminin cesaretsizliği ve ilkel siyaset: Yok hükmün"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Özgür Özel, İnsan Hakları Ödül Töreni'ne katıldı: Ülkeyi kurtarabilecek tek umut, birleşik mücadele "
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-67",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?"
+     },
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "Experts say population loss threatens prosperity. Why is the White House celebrating? : Trump's Term"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.32,
+    "a": "NYT: Obama on Jensen Huang and the U.S.-China Race",
+    "b": "NYT: Obama’s Case Against the Filibuster"
+   },
+   {
+    "similarity": 0.28,
+    "a": "NYT: Obama on Musk, Altman and the Future of A.I.",
+    "b": "NYT: Obama’s Case Against the Filibuster"
+   },
+   {
+    "similarity": 0.23,
+    "a": "Guardian: Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and ho",
+    "b": "WSB-TV: AI attacks hit unemployment systems in at least 17 states; some take systems off"
+   },
+   {
+    "similarity": 0.21,
+    "a": "GPB: Georgia Today: The Carter Center election conference; Napier Heights; Georgia na",
+    "b": "WSB-TV: Measure to create Georgia’s first national park passes House"
+   },
+   {
+    "similarity": 0.2,
+    "a": "NYT: Barack Obama’s Advice to the Incoming Democrats",
+    "b": "NYT: Obama on Musk, Altman and the Future of A.I."
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 2.1,
+   "summary": "Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+   "link": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.6,
+   "summary": "Senate plans vote on stopgap spending bill to fund government through March, averting shutdown."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.1,
+   "summary": "Nvidia CEO Jensen Huang says firm will overhaul chip sales model amid smuggling concerns."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+   "link": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.9,
+   "summary": "FBI portal hack compromised data of at least 100,000 people, lawmaker says."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+   "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+   "score": 8,
+   "star": true,
+   "age_hours": 0.3,
+   "summary": "Australia addresses a national cyber-attack crisis impacting government and major retailers like Woolworths."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+   "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 3.6,
+   "summary": "US supporters urge Trump to press Xi Jinping for the release of a US seismologist secretly tried in China."
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "title": "Fate of US Chinese car ban remains in doubt despite House vote",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2g2NGtiZWE5T2VkTkJEaUVUS3I5TGRadUV0Ti1iVFJHdW9qdmVFWXlTY2VESzVrZUlLNlFYekY2N0xqWncyclJZdlUyRi01aTRoTEVmQlFtQkk4eERWakd4b0dQUmJvTW1uY1dhdzJld3pKMWFVS0V0Mkd2Z0w5bHYtODNjZ3VoaXVlSGg3TklCeThua2V6Rmh2UHBkWUE?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.7,
+   "summary": "Fate of US Chinese car ban remains in doubt despite House vote."
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 10.9,
+   "summary": "Trump says US and China will extend a trade truce ahead of his meeting with Xi Jinping."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
+   "link": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 3.5,
+   "summary": "Trump states Iraq is considering Turkey's S-400 purchase and will discuss with Erdoğan."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Court delivers 4 life sentences to FETÖ member in Erdoğan assassination case",
+   "link": "https://www.hurriyetdailynews.com/court-delivers-4-life-sentences-to-feto-member-in-erdogan-assassination-case-230398",
+   "score": 8,
+   "star": false,
+   "age_hours": 16.5,
+   "summary": "A Turkish court sentences a FETÖ member to four life sentences for involvement in an assassination squad targeting President Erdoğan."
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "title": "Yerel Reform Girişimi Derneği, belediyelere yönelik kıskaç politikalarını sıraladı",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/yerel-reform-girisimi-dernegi-belediyelere-yonelik-kiskac-politikalarini-siraladi-2563876",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.8,
+   "summary": "A report details central government's tutelage policies over local administrations, including dismissals and appointments of mayors."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "AI attacks hit unemployment systems in at least 17 states; some take systems offline",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWRSSHBfVk1IaWxRTnpHdGRjdmZaNzhPcUVhR3E3Tjh1LVdGQmtLeHdIbjY4ZGxsZFpYdDhqZGxOeTR4NE5tQXJTRWx6VXBhQmF1Q1lvZ2RzSDJEckhuRmk1OWFYQ0JncFN1ZUtuTTN2TGkyYUlLRXJZazZSWW9leHc1LWtfczJ0N19nUy1Ib1dLa295aS1WS2JHRlJGNkQ0YjNpYmRPb0g2Y0JSb3JVUlA3YVRITTZGQWZ1akZSck9VWnlQSjFWcG9HM3FaaE1PNkp1NUZVeV_SAewBQVVfeXFMTi1Vc280aHF0RkVZZk1Yay04R2Vsa0M3QTdDSTRuWU40NW84Vll3SWIyRzAtUDY4MHVUMk9GUnpLWE1nRE12TDhWUU0tXzFab1UyLWZodE5oczJsMjFPbEtZY0ZBT3NHVGVjdGpuUGszS0RJOEhRM0tMb0ZzcXhMT3JCWGtQNG5nN2NvbWVKaW9RTHhHXzVZRGFKODVDQXNQNEtDbWoybE1xZTBURHNRZzU1bzFJbklONEpVUnl4b3pFQVhRMWZiUDdGLXRJbWZTaUdVV3BJM3Z3LTJrajEyQ3VKTTdKYjVsWmdoVmI?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 15.6,
+   "summary": "AI attacks hit unemployment systems in at least 17 states; some take systems offline."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Essence Festival moves to Atlanta next year. What happens now?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclNFVjIybEpfTVh5NjJONnc1aWVZendLNm9iX3RUeEQ5N1pvbDRiNC1zTF9jbmFsS0lueGpBM0hicTRxYUxCaTdnbVlKREJYcUo3OEFpS0R0TkVHR1YxYVpkR0lFZXh6X25TbmhwNmFzb0dfMXV4dDRKaFBqWTlIYTdCUFpQSElhNUxCSTBUZnRLdw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 3.6,
+   "summary": "Essence Festival moves to Atlanta next year. What happens now?"
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Carter Center plans close look at lessons learned after 2026 midterms",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGZZUHFqLXZfNHBYOC1YX1A1UFNrZklzYk5hRXF6RFQzdmVrTlZQajRFcThuUU1FZWxPWGx6V1EyYjlkUGg5Y0dkdUJhQ01VYXNLMTNXOGJ1VFNXRTVZUVc5alR5WDJrVXVUUGtrYkZfSmk5RVVpdkNNRVZkV3lCMU82UnV6UkRGeHBuaXlhcUFBdUJmcWtWMDVsejlEVkVmZUVucFdaWEE?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 8.2,
+   "summary": "Carter Center plans close look at lessons learned after 2026 midterms."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Audi’s $4B Georgia plant in limbo after delayed Volkswagen board vote",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzVmekUyaWdiWEVLMUdfMzZ4bXVtOWdhOElWckJxVUdkaXN4bUNMckJOYkdKTjVIVndscndJQlFpVFVfNVJlMlpCRUN0Z2RucHF0LV9aSGFNTENCSlpLeVl2ZmktMHJrbHlZNlhZNUs5cm5OTXBkUExwVnFpS25NanM1YTY2eDNXeGc?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.8,
+   "summary": "Audi’s $4B Georgia plant in limbo after delayed Volkswagen board vote."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Barack Obama’s Advice to the Incoming Democrats",
+   "link": "https://www.nytimes.com/video/opinion/100000011322311/barack-obamas-advice-to-the-incoming-democrats.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 29.7,
+   "summary": "Obama advises Democrats on using power, A.I. regulation, and ending the filibuster."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Butlan kararının gerçek anlamı, Kılıçdaroğlu yönetiminin cesaretsizliği ve ilkel siyaset: Yok hükmündeki Özgür Özel!",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZXROb3ZPT0wxOGRhS01JRlMwT1VmcUF4LTAwLW5WclFGMFh0eGx1X2lKWmpuRUtZWm1kRFN2NGVtaWhXZDV1TjhDXzlSRnVZazlMX3RvZFBpVkQ3SGxWc3ZoQXhyNmNuRnZ5TEM2QzNXNDVYMVBBNGhQdk1FeXZUc19qZllYWmJyVFZUUk42eEcxXzlNT05IbGRZaDI3ZnV6ZFRieHJLLUFrcVFTcXUyamhYUS05a3dlNDgwdHl1cXY5bVdKT21YT1ktX2xLR1VqNHhZaEJJVDRYUHNlRjJYSHE5N3dxVEU2MWF4Y2doSHd4V3R5ODc5OURzZU5XNEZ6SFBMWHN3?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 30.8,
+   "summary": "The article criticizes Özgür Özel's leadership, calling it cowardly and primitive."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wQUFpNmZBVWYtNXVYRlNiUFdRWUpnNlFpU0puVkVIa2xUSmlJSGRnS25xMnpIdGdoZnp4TjhlUUlYRjJSQVJsSlEyUmE5TmxEekxieTh4MDQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 65.8,
+   "summary": "Economists believe U.S. population loss threatens prosperity, yet the White House celebrates."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Obama on Jensen Huang and the U.S.-China Race",
+   "link": "https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 0.9,
+   "summary": "Obama discusses US-China chip race, restrictions, and coordinating with China on \"The Ezra Klein Show\"."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5STGQtdk52UWNyZHhwdTJYdElrb1o2cEIzNTJ5WWk0N1puaEVTS201eXRhMW9vWkJkb1FXVTYxMkp2TllZQ0VnN2VmMWtFQU1LdmJ6WlhkbFI?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 32.7,
+   "summary": "The Federal Reserve raised its key interest rate despite pressure from Trump to cut it."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-11T03:48:39.615452+00:00",
+ "seconds": 21.5
+}

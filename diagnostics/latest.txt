@@ -1,180 +1,189 @@
-DIGEST RUN 2026-12-08T22:03:26.697911+00:00  status=ok  model=google/gemini-2.5-flash-lite  25.9s
-note: candidates_after_dedupe = 433
+DIGEST RUN 2026-12-11T03:48:18.079157+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.5s
+note: candidates_after_dedupe = 459
 
-USAGE: 6 calls, 40,132 tokens in, 3,688 out, cost $0.0055
-   cluster                     1 calls     4,944 in     272 out
-   selection:atlanta           1 calls     5,358 in     632 out
-   selection:global            1 calls     7,709 in     710 out
-   selection:opinion           1 calls     4,823 in     673 out
-   selection:turkey            1 calls     9,342 in     646 out
-   selection:us-politics       1 calls     7,956 in     755 out
+USAGE: 6 calls, 42,255 tokens in, 3,306 out, cost $0.0055
+   cluster                     1 calls     4,912 in     289 out
+   selection:atlanta           1 calls     5,337 in     505 out
+   selection:global            1 calls     7,643 in     662 out
+   selection:opinion           1 calls     6,015 in     558 out
+   selection:turkey            1 calls     9,394 in     717 out
+   selection:us-politics       1 calls     8,954 in     575 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     97    15      5        5/6  ran out of events
-  global          86    14      6        6/6  quota reached
-  turkey         104    15     11        4/4  quota reached
-  atlanta         74    15      6        4/4  quota reached
-  opinion         72    15     10        5/5  quota reached
+  us-politics    108    15      4        4/6  ran out of events
+  global          88    15      5        4/6  ran out of events (1 events already taken by an earlier section)
+  turkey         101    15     13        3/4  ran out of events (1 events already taken by an earlier section)
+  atlanta         74    15     11        4/4  quota reached (2 events already taken by an earlier section)
+  opinion         88    15     11        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   47%   7%  20%  13%  13%
-  global        43%  36%  14%   0%   7%   <- front-loaded: possible position bias
-  turkey        53%  33%   7%   7%   0%   <- front-loaded: possible position bias
-  atlanta       33%   0%   7%  20%  40%
-  opinion       33%  27%  13%   0%  27%   <- front-loaded: possible position bias
+  us-politics   27%  13%   7%  27%  27%
+  global        33%  27%  13%  13%  13%   <- front-loaded: possible position bias
+  turkey        73%  20%   7%   0%   0%   <- front-loaded: possible position bias
+  atlanta       33%  13%  27%  20%   7%
+  opinion       60%  27%   0%  13%   0%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
   atlanta      AJC             25 ->   5 ->   2
-  atlanta      GPB             25 ->   8 ->   1
-  atlanta      WSB-TV          25 ->   2 ->   1
-  global       AP              25 ->   0 ->   0   <- zero picks
+  atlanta      GPB             25 ->   4 ->   1
+  atlanta      WSB-TV          25 ->   6 ->   1
+  global       AP              25 ->   2 ->   1
   global       BBC             20 ->   2 ->   0
   global       Guardian        20 ->   5 ->   1
-  global       NYT             15 ->   6 ->   5
-  global       Reuters         25 ->   1 ->   0
+  global       NYT             15 ->   3 ->   1
+  global       Reuters         25 ->   3 ->   1
   opinion      AJC             25 ->   0 ->   0   <- zero picks
-  opinion      BBC             25 ->   1 ->   1
-  opinion      NPR             14 ->   3 ->   1
-  opinion      NYT             20 ->   7 ->   2
-  opinion      Sözcü            1 ->   1 ->   1
-  opinion      T24             12 ->   3 ->   0
-  turkey       BBC Türkçe      12 ->   5 ->   3
-  turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->   8 ->   1
+  opinion      BBC             25 ->   0 ->   0   <- zero picks
+  opinion      NPR             18 ->   4 ->   2
+  opinion      NYT             20 ->   9 ->   2
+  opinion      Sözcü            2 ->   0 ->   0
+  opinion      T24             16 ->   2 ->   1
+  turkey       BBC Türkçe      12 ->   2 ->   1
+  turkey       Cumhuriyet      12 ->   1 ->   1
+  turkey       HDN             20 ->  11 ->   1
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   1 ->   0
-  turkey       T24             25 ->   1 ->   0
-  us-politics  AP              25 ->   1 ->   0
-  us-politics  BBC             20 ->   3 ->   1
-  us-politics  GPB              0 ->   0 ->   2
-  us-politics  NPR             10 ->   2 ->   0
-  us-politics  NYT             25 ->   7 ->   2
-  us-politics  PBS NewsHour    20 ->   2 ->   0
-  us-politics  ProPublica       5 ->   0 ->   0
+  turkey       T24             25 ->   0 ->   0   <- zero picks
+  us-politics  AP              25 ->   4 ->   1
+  us-politics  BBC             24 ->   1 ->   1
+  us-politics  NPR             10 ->   4 ->   0
+  us-politics  NYT             25 ->   2 ->   2
+  us-politics  PBS NewsHour    20 ->   4 ->   0
+  us-politics  ProPublica       9 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
   us-politics | ProPublica
-      The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.
-      California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?
-      Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicai
-  global | AP
-      Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid developme
-      NFL Scores, News & Stats | Latest Super Bowl News
-      UK to ban social media for under 16s from May
-  turkey | Cumhuriyet
-      Samsun’da uyuşturucu operasyonu: 5 bin 913 hap ele geçirildi, 6 kişi yakalandı
-      TBMM'de Enerji ve Milli Savunma bakanlıklarının 2027 bütçeleri kabul edildi
-      Seyir halindeki araç demir korkulukları kırıp yan yattı: Sürücü yaralandı
+      A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry
+      13 Stillbirths: Standard Medical Care Could’ve Saved These Babies. Their Parents Prayed In
+      A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn’t 
+  turkey | T24
+      #Bayer Leverkusen-Beşiktaş izle
+      Yeni Partili Tanrıkulu'ndan İnsan Hakları Günü'nde T24'e ziyaret: AYM'nin kararında gecikm
+      Ankara'da beklenen yoğun kar yağışı nedeniyle yarın okullar tatil edildi
   turkey | Now TV
-      Yeraltı Dizisi 25 Bölüm
-      Anne Yarısı Dizisi Kadir, Asım’ı fena dövdü!
-      Anne Yarısı Dizisi "Belki elini tutarım..."
+      Anne Yarısı Dizisi 11 Bölüm
+      Yeraltı Dizisi 26 Bölüm
+      Ömür Usta - 10. Bölüm 2. Fragmanı
+  opinion | BBC
+      Newspaper headlines:
+      Should you always go to work socials?
+      China | Latest News & Updates
+  opinion | AJC
+      Georgia linebacker Chris Cole wins Butkus Award
+      Atlanta Falcons still adjusting at QB, shaping defensive identity
+      Atlanta dining news includes Longhorn Steakhouse cooks honored
+  opinion | Sözcü
+      İsrail'de yeni kabine belli oldu
+      Batman, Sin City ve 300'ün yaratıcısı Frank Miller hayatını kaybetti
 
 CLUSTERING
-  AI clustering: ok   70 candidates -> 38 groups   sizes {1: 24, 2: 10, 3: 2, 8: 1, 12: 1}
+  AI clustering: ok   74 candidates -> 40 groups   sizes {1: 27, 2: 9, 3: 1, 5: 1, 8: 1, 13: 1}
   response repairs: none
   auto-merged by similarity: 0
-  WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
-  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
+  WEAK LINKS (1): cluster members barely similar to the rest; review for false merges
+      0.10 cluster-2 (size 5) AJC: As Washington wrangles, Atlanta prepares for potential shutdown
+  CROSS-SECTION clusters (3): one event seen in several sections; one copy is kept
+      cluster-0 ['global', 'turkey', 'us-politics']
+      cluster-2 ['atlanta', 'us-politics']
+      cluster-3 ['atlanta', 'us-politics']
   MULTI-MEMBER clusters:
-      cluster-0 (12)
-          NPR: Alexandria Ocasio-Cortez announces plans for 2028 Senate bid
-          NPR: Alexandria Ocasio-Cortez says she will run for U.S. Senate
-          PBS NewsHour: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer
-          AP: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run
-          BBC: AOC puts White House ambitions on hold with safer bet on Senate run
-          NYT: AOC’s Senate Run Could Set Up Pricey New York Democratic Primary
-          NYT: New York Democrats Start Clearing the Field for Ocasio-Cortez
-          NYT: Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?
-          BBC: What AOC's Senate run could mean for her political future
-          NYT: AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?
-          NYT: AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media
-          GPB: Alexandria Ocasio-Cortez says she will run for U.S. Senate
+      cluster-0 (13)
+          AP: Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
+          AP: The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister
+          NPR: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
+          NYT: Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
+          BBC: Gadi Eisenkot is Israel's new PM – how could it change the country?
+          Guardian: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu
+          NYT: Eisenkot Topples Netanyahu in Landmark Israeli Vote
+          AP: Israel’s new prime minister promises change after toppling Netanyahu
+          BBC: Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+          Guardian: World leaders welcome Eisenkot’s election – as it happened
+          Reuters: Trump congratulates Israel's new PM Eisenkot
+          BBC Türkçe: Eisenkot'un başbakanlığı Türkiye-İsrail ilişkilerini nasıl etkileyebilir?
+          Sözcü: Hamas'tan İsrail'in yeni hükümeti için ateşkes çağrısı
+      cluster-2 (5)
+          PBS NewsHour: Congress races to avert government shutdown as Friday deadline looms
+          NYT: Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill
+          NPR: Republicans are on divergent paths as they try to avoid another government shutdown
+          AP: Senate poised to pass bill to avoid shutdown before midnight Friday deadline
+          AJC: As Washington wrangles, Atlanta prepares for potential shutdown
+      cluster-3 (8)
+          PBS NewsHour: Congressman criticizes Trump administration's oversight of Huang and Nvidia
+          BBC: Huang says Nvidia will overhaul chip sales model amid smuggling concerns
+          PBS NewsHour: Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales
+          NPR: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
+          AP: Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill
+          NPR: Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
+          GPB: How Nvidia has tried to influence congressional regulation
+          GPB: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
       cluster-4 (2)
-          GPB: SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch
-          NYT: Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws
-      cluster-9 (3)
-          GPB: Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'
-          GPB: Trump cut funding for an Arctic climate report. Scientists produced it anyway
-          GPB: Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex
-      cluster-16 (2)
-          PBS NewsHour: Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment allege
-          BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-      cluster-20 (8)
-          NYT: AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II
-          Reuters: AfD to lead Germany's first far-right state government since World War Two
-          BBC: Far right takes power in German state for first time since World War Two
-          NYT: Far-Right Party to Govern Part of Germany for 1st Time Since 1945
-          GPB: A far-right party will lead a German state for the first time since the Nazi era
-          Guardian: Far-right politician elected as German state premier for first time since 1945
-          Guardian: Far-right takes power in German state for first time since second world war as Merz warns of ‘profou
-          Guardian: German migrant organisations call for protection as far-right premier elected
-      cluster-28 (2)
-          BBC: Kenya court declares $2.5bn US health deal unconstitutional
-          NYT: Kenyan High Court Voids Health Deal With U.S.
+          PBS NewsHour: FBI portal hack compromised personal data of at least 100,000 people, lawmaker says
+          NYT: ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says
+      cluster-18 (3)
+          Guardian: Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government –
+          Guardian: Australian attorney general’s department hit by cyber-attack as Woolworths remains offline
+          Guardian: Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems
       cluster-30 (2)
-          NYT: Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party
-          Guardian: Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament
-      cluster-35 (2)
-          BBC Türkçe: Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu
-          HDN: Turkish top diplomat holds talks in Iraq’s Erbil
-      cluster-39 (2)
-          BBC Türkçe: Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'
-          Sözcü: Microsoft'tan yapay zeka uyarısı: İnsanların anlamadığı dilde iletişim kuruyorlar
-      cluster-42 (2)
-          BBC Türkçe: Esad'ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: 'Günde bir öğün yiyoruz'
-          HDN: Syria charts path to recovery 2 years after Assad’s ouster
-      cluster-46 (2)
-          T24: AİHM, Ali İsmail Korkmaz dosyasını karara bağladı: Yaşam hakkı ihlal edildi, polis operasyonu, şidde
-          BBC Türkçe: AİHM: Ali İsmail Kormaz'ın ölümü yeterince soruşturulmadı
+          HDN: Trump confirms Erdoğan talks, backs S-400 sanctions waiver
+          BBC Türkçe: Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor
+      cluster-44 (2)
+          WSB-TV: ESSENCE Festival officially moving to Atlanta after more than 30 years in New Orleans
+          AJC: Essence Festival moves to Atlanta next year. What happens now?
       cluster-51 (2)
-          WSB-TV: Fulton County will have to pay nearly $2M a month to house inmates in Atlanta jail, officials say
-          WSB-TV: No deal, no lease: Fulton County will not renew lease of Atlanta Jail, detainee costs to triple
-      cluster-54 (2)
-          AJC: Federal THC ban puts Georgia hemp businesses at a crossroads
-          AJC: Federal hemp ban starts Friday. What does it mean for Georgia businesses?
-      cluster-59 (3)
-          NPR: 'If You Can Keep It': The Future Of The Filibuster : 1A
-          NYT: A Debate on the Future of the Filibuster
-          NYT: Jim Crow’s Favorite Rule
-  LEXICAL AUDIT (similar but not merged): 2 shown
-      0.21  HDN: Defense revenues rise 13 percent at four Turkish firms  |  HDN: Türkiye’s health spending rises 45.1 percent in 2025
-      0.20  NYT: Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing  |  Guardian: Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat
+          GPB: Carter Center plans close look at lessons learned after 2026 midterms
+          GPB: Georgia Today: The Carter Center election conference; Napier Heights; Georgia national park
+      cluster-56 (2)
+          WSB-TV: Measure to create Georgia’s first national park passes House
+          AJC: Ocmulgee Mounds moves closer to becoming Georgia’s first national park
+      cluster-59 (2)
+          NYT: Barack Obama’s Advice to the Incoming Democrats
+          NYT: Obama’s Case Against the Filibuster
+      cluster-60 (2)
+          NYT: Obama on Jensen Huang and the U.S.-China Race
+          NYT: Obama on Musk, Altman and the Future of A.I.
+      cluster-66 (2)
+          T24: Butlan kararının gerçek anlamı, Kılıçdaroğlu yönetiminin cesaretsizliği ve ilkel siyaset: Yok hükmün
+          T24: Özgür Özel, İnsan Hakları Ödül Töreni'ne katıldı: Ülkeyi kurtarabilecek tek umut, birleşik mücadele 
+      cluster-67 (2)
+          NPR: Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?
+          NPR: Experts say population loss threatens prosperity. Why is the White House celebrating? : Trump's Term
+  LEXICAL AUDIT (similar but not merged): 5 shown
+      0.32  NYT: Obama on Jensen Huang and the U.S.-China Race  |  NYT: Obama’s Case Against the Filibuster
+      0.28  NYT: Obama on Musk, Altman and the Future of A.I.  |  NYT: Obama’s Case Against the Filibuster
+      0.23  Guardian: Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and ho  |  WSB-TV: AI attacks hit unemployment systems in at least 17 states; some take systems off
+      0.21  GPB: Georgia Today: The Carter Center election conference; Napier Heights; Georgia na  |  WSB-TV: Measure to create Georgia’s first national park passes House
+      0.20  NYT: Barack Obama’s Advice to the Incoming Democrats  |  NYT: Obama on Musk, Altman and the Future of A.I.
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 8 / 9        published 7 / 7 / 8
-  global        picks 7 / 8.0 / 9      published 7 / 7.0 / 9
-  turkey        picks 6 / 7 / 9        published 8 / 8.0 / 9
-  atlanta       picks 5 / 7 / 9        published 6 / 6.5 / 7
-  opinion       picks 7 / 7.5 / 9      published 7 / 8 / 9
+  us-politics   picks 8 / 8 / 9        published 8 / 8.0 / 9
+  global        picks 7 / 8.0 / 9      published 7 / 7.5 / 8
+  turkey        picks 5 / 7 / 9        published 7 / 8 / 9
+  atlanta       picks 7 / 7 / 9        published 7 / 7.5 / 8
+  opinion       picks 7 / 7 / 9        published 7 / 7 / 9
 
-PUBLISHED (24) section | score | age | source | title
- * us-politics    8    3.8h  NYT: AOC’s Senate Run Could Set Up Pricey New York Democratic Primary
-   us-politics    8    7.0h  GPB: Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'
-   us-politics    7    3.1h  BBC: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
-   us-politics    7   12.0h  GPB: How AOC's rise could offer a roadmap for a new generation of political outsiders
-   us-politics    7    2.2h  NYT: Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws
- * global         9    4.8h  NYT: AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II
-   global         7    1.7h  Guardian: Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat
-   global         8    0.6h  NYT: Kenyan High Court Voids Health Deal With U.S.
-   global         7    3.0h  NYT: Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party
-   global         7    3.3h  NYT: Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds
-   global         7    4.7h  NYT: Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing
- * turkey         9    5.5h  BBC Türkçe: Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu
-   turkey         8   10.4h  HDN: Iran announces 1-day nationwide shutdown amid deepening energy crisis
-   turkey         8   10.3h  BBC Türkçe: BBC araştırması: Yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi
-   turkey         8    1.0h  BBC Türkçe: Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'
- * atlanta        7    4.0h  AJC: Delta hit by cyberattack; lawsuits claim passport info exposed
-   atlanta        7   16.8h  WSB-TV: Fulton County will have to pay nearly $2M a month to house inmates in Atlanta jail, officials say
-   atlanta        6    0.9h  GPB: Georgia Today: Measles tracking; Columbia County data center; Healthcare enrollment deadline
-   atlanta        6    4.6h  AJC: City of Atlanta passes surveillance regulation
- * opinion        9    8.5h  NYT: The A.I. Debt Pile, Explained
-   opinion        8   63.2h  Sözcü: Uzman isim altın, gümüş ve Bitcoin'i yorumladı: Tarihin en büyük finansal çöküşü başladı
-   opinion        7    1.6h  NPR: Congress Passes Sweeping and Controversial Permitting Law : KQED's Forum
-   opinion        7    6.8h  BBC: French right-winger David Lisnard shakes up presidential election race, challenging front-runners
-   opinion        8   25.2h  NYT: A Debate on the Future of the Filibuster
+PUBLISHED (20) section | score | age | source | title
+ * us-politics    9    2.1h  AP: Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
+   us-politics    8    4.6h  NYT: Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill
+   us-politics    8    1.1h  BBC: Huang says Nvidia will overhaul chip sales model amid smuggling concerns
+   us-politics    8    5.9h  NYT: ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says
+ * global         8    0.3h  Guardian: Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news
+   global         8    3.6h  NYT: China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says
+   global         7    4.7h  Reuters: Fate of US Chinese car ban remains in doubt despite House vote
+   global         7   10.9h  AP: Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi
+ * turkey         9    3.5h  BBC Türkçe: Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor
+   turkey         8   16.5h  HDN: Court delivers 4 life sentences to FETÖ member in Erdoğan assassination case
+   turkey         7    2.8h  Cumhuriyet: Yerel Reform Girişimi Derneği, belediyelere yönelik kıskaç politikalarını sıraladı
+ * atlanta        8   15.6h  WSB-TV: AI attacks hit unemployment systems in at least 17 states; some take systems offline
+   atlanta        8    3.6h  AJC: Essence Festival moves to Atlanta next year. What happens now?
+   atlanta        7    8.2h  GPB: Carter Center plans close look at lessons learned after 2026 midterms
+   atlanta        7    6.8h  AJC: Audi’s $4B Georgia plant in limbo after delayed Volkswagen board vote
+ * opinion        9   29.7h  NYT: Barack Obama’s Advice to the Incoming Democrats
+   opinion        7   30.8h  T24: Butlan kararının gerçek anlamı, Kılıçdaroğlu yönetiminin cesaretsizliği ve ilkel siyaset: Yok hükmündeki Özgür Özel!
+   opinion        7   65.8h  NPR: Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?
+   opinion        9    0.9h  NYT: Obama on Jensen Huang and the U.S.-China Race
+   opinion        7   32.7h  NPR: The Federal Reserve raises key interest rate despite pressure from Trump to cut
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
