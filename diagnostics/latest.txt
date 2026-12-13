@@ -1,191 +1,199 @@
-DIGEST RUN 2026-12-11T03:48:18.079157+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.5s
-note: candidates_after_dedupe = 459
+DIGEST RUN 2026-12-13T02:15:26.315878+00:00  status=ok  model=google/gemini-2.5-flash-lite  18.7s
+note: candidates_after_dedupe = 449
 
-USAGE: 6 calls, 42,255 tokens in, 3,306 out, cost $0.0055
-   cluster                     1 calls     4,912 in     289 out
-   selection:atlanta           1 calls     5,337 in     505 out
-   selection:global            1 calls     7,643 in     662 out
-   selection:opinion           1 calls     6,015 in     558 out
-   selection:turkey            1 calls     9,394 in     717 out
-   selection:us-politics       1 calls     8,954 in     575 out
+USAGE: 6 calls, 41,244 tokens in, 2,797 out, cost $0.0052
+   cluster                     1 calls     4,261 in     238 out
+   selection:atlanta           1 calls     5,216 in      40 out
+   selection:global            1 calls     8,129 in     665 out
+   selection:opinion           1 calls     5,371 in     533 out
+   selection:turkey            1 calls    10,110 in     646 out
+   selection:us-politics       1 calls     8,157 in     675 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics    108    15      4        4/6  ran out of events
-  global          88    15      5        4/6  ran out of events (1 events already taken by an earlier section)
-  turkey         101    15     13        3/4  ran out of events (1 events already taken by an earlier section)
-  atlanta         74    15     11        4/4  quota reached (2 events already taken by an earlier section)
-  opinion         88    15     11        5/5  quota reached
+  us-politics    101    15      6        6/6  quota reached
+  global          92    15      8        6/6  quota reached
+  turkey         103    15      9        4/4  quota reached (1 events already taken by an earlier section)
+  atlanta         75     1      1        1/4  ran out of events
+  opinion         78    15     12        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   27%  13%   7%  27%  27%
-  global        33%  27%  13%  13%  13%   <- front-loaded: possible position bias
-  turkey        73%  20%   7%   0%   0%   <- front-loaded: possible position bias
-  atlanta       33%  13%  27%  20%   7%
-  opinion       60%  27%   0%  13%   0%   <- front-loaded: possible position bias
+  us-politics   20%  27%  13%  27%  13%
+  global        53%  13%  13%   0%  20%   <- front-loaded: possible position bias
+  turkey        60%  13%   7%  20%   0%   <- front-loaded: possible position bias
+  atlanta      100%   0%   0%   0%   0%
+  opinion       20%  40%  13%   7%  20%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   5 ->   2
-  atlanta      GPB             25 ->   4 ->   1
-  atlanta      WSB-TV          25 ->   6 ->   1
-  global       AP              25 ->   2 ->   1
+  atlanta      AJC             25 ->   1 ->   1
+  atlanta      GPB             25 ->   0 ->   0   <- zero picks
+  atlanta      WSB-TV          25 ->   0 ->   0   <- zero picks
+  global       AP              25 ->   1 ->   0
   global       BBC             20 ->   2 ->   0
-  global       Guardian        20 ->   5 ->   1
-  global       NYT             15 ->   3 ->   1
-  global       Reuters         25 ->   3 ->   1
-  opinion      AJC             25 ->   0 ->   0   <- zero picks
-  opinion      BBC             25 ->   0 ->   0   <- zero picks
-  opinion      NPR             18 ->   4 ->   2
-  opinion      NYT             20 ->   9 ->   2
-  opinion      Sözcü            2 ->   0 ->   0
-  opinion      T24             16 ->   2 ->   1
+  global       Guardian        20 ->   2 ->   0
+  global       HDN              0 ->   0 ->   1
+  global       NYT             15 ->   7 ->   5
+  global       Reuters         25 ->   3 ->   0
+  opinion      AJC             25 ->   1 ->   1
+  opinion      BBC             25 ->   2 ->   1
+  opinion      NPR             18 ->   4 ->   1
+  opinion      NYT             20 ->   6 ->   1
+  opinion      Sözcü            3 ->   1 ->   0
+  opinion      T24             12 ->   1 ->   1
   turkey       BBC Türkçe      12 ->   2 ->   1
-  turkey       Cumhuriyet      12 ->   1 ->   1
-  turkey       HDN             20 ->  11 ->   1
+  turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
+  turkey       HDN             20 ->   9 ->   0
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
-  turkey       Sözcü           12 ->   1 ->   0
-  turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP              25 ->   4 ->   1
-  us-politics  BBC             24 ->   1 ->   1
-  us-politics  NPR             10 ->   4 ->   0
-  us-politics  NYT             25 ->   2 ->   2
-  us-politics  PBS NewsHour    20 ->   4 ->   0
-  us-politics  ProPublica       9 ->   0 ->   0
+  turkey       Sözcü           12 ->   0 ->   0   <- zero picks
+  turkey       T24             25 ->   4 ->   3
+  us-politics  AP              25 ->   5 ->   2
+  us-politics  BBC             19 ->   1 ->   0
+  us-politics  NPR             10 ->   2 ->   0
+  us-politics  NYT             25 ->   3 ->   3
+  us-politics  PBS NewsHour    20 ->   4 ->   1
+  us-politics  ProPublica       7 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
   us-politics | ProPublica
-      A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry
-      13 Stillbirths: Standard Medical Care Could’ve Saved These Babies. Their Parents Prayed In
-      A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn’t 
-  turkey | T24
-      #Bayer Leverkusen-Beşiktaş izle
-      Yeni Partili Tanrıkulu'ndan İnsan Hakları Günü'nde T24'e ziyaret: AYM'nin kararında gecikm
-      Ankara'da beklenen yoğun kar yağışı nedeniyle yarın okullar tatil edildi
+      She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleedin
+      She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her You
+      They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?
+  turkey | Cumhuriyet
+      TBMM’de Gergerlioğlu’nun açıklamaları AKP ile DEM Parti arasında gerginlik yarattı: AKP’li
+      Butlan yönetimi kurultay için nisan ayını işaret ediyor: CHP’de kurultay tartışmaları
+      Muhalefetten Hazine ve Maliye Bakanı Şimşek’e ‘fon skandalı’ soruları: ‘Yetkiniz yoksa mas
+  turkey | Sözcü
+      Bursa'da 5 katlı binada yangın
+      İsrail'de ortalık karıştı: Yol kapatmayı yasaklayan Ben-Gvir'e, otoyolda tazyikli su
+      Sokakta silahlı saldırı: 18 yaşındaki genç ağır yaralandı
   turkey | Now TV
       Anne Yarısı Dizisi 11 Bölüm
       Yeraltı Dizisi 26 Bölüm
-      Ömür Usta - 10. Bölüm 2. Fragmanı
-  opinion | BBC
-      Newspaper headlines:
-      Should you always go to work socials?
-      China | Latest News & Updates
-  opinion | AJC
-      Georgia linebacker Chris Cole wins Butkus Award
-      Atlanta Falcons still adjusting at QB, shaping defensive identity
-      Atlanta dining news includes Longhorn Steakhouse cooks honored
-  opinion | Sözcü
-      İsrail'de yeni kabine belli oldu
-      Batman, Sin City ve 300'ün yaratıcısı Frank Miller hayatını kaybetti
+      Ali İhsan Varol ile Kumbara Programı 57. Bölüm 1. Fragmanı
+  atlanta | WSB-TV
+      Jeremiah Smith wins Heisman Trophy
+      Homicide investigation underway after man found shot, killed
+      Georgia man sentenced after 7-year-old’s death went unreported for 2 days
+  atlanta | GPB
+      When people with eating disorders turn to AI chatbots, 'sick choices' can happen
+      One of the biggest meteor showers of the year peaks Sunday. Here's how to see it
+      Education Department change means AI will filter families' civil rights complaints
 
 CLUSTERING
-  AI clustering: ok   74 candidates -> 40 groups   sizes {1: 27, 2: 9, 3: 1, 5: 1, 8: 1, 13: 1}
-  response repairs: none
+  AI clustering: ok   61 candidates -> 35 groups   sizes {1: 21, 2: 9, 3: 2, 4: 1, 6: 2}
+  response repairs: {'mixed_news_opinion': 1}
   auto-merged by similarity: 0
-  WEAK LINKS (1): cluster members barely similar to the rest; review for false merges
-      0.10 cluster-2 (size 5) AJC: As Washington wrangles, Atlanta prepares for potential shutdown
-  CROSS-SECTION clusters (3): one event seen in several sections; one copy is kept
-      cluster-0 ['global', 'turkey', 'us-politics']
-      cluster-2 ['atlanta', 'us-politics']
-      cluster-3 ['atlanta', 'us-politics']
+  WEAK LINKS (5): cluster members barely similar to the rest; review for false merges
+      0.06 cluster-52 (size 2) NPR: Israel's future under its new prime minister Gadi Eisenkot
+      0.06 cluster-52 (size 2) Sözcü: İsrail'de yeni kabine belli oldu
+      0.08 cluster-34 (size 3) T24: Middle East Eye: Türkiye, S-400'leri Endonezya'ya satmak üzere anlaştı
+      0.10 cluster-34 (size 3) T24: Iraklı bakandan S-400 açıklaması: Türkiye'den almayı istiyoruz
+      0.10 cluster-34 (size 3) HDN: Iraq emerges as potential buyer for Türkiye’s S-400s
+  CROSS-SECTION clusters (1): one event seen in several sections; one copy is kept
+      cluster-16 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-0 (13)
-          AP: Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
-          AP: The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister
-          NPR: GOP leaders at odds on how to fund government. And, Israel to swear in a new government
-          NYT: Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
-          BBC: Gadi Eisenkot is Israel's new PM – how could it change the country?
-          Guardian: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu
-          NYT: Eisenkot Topples Netanyahu in Landmark Israeli Vote
-          AP: Israel’s new prime minister promises change after toppling Netanyahu
-          BBC: Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
-          Guardian: World leaders welcome Eisenkot’s election – as it happened
-          Reuters: Trump congratulates Israel's new PM Eisenkot
-          BBC Türkçe: Eisenkot'un başbakanlığı Türkiye-İsrail ilişkilerini nasıl etkileyebilir?
-          Sözcü: Hamas'tan İsrail'in yeni hükümeti için ateşkes çağrısı
-      cluster-2 (5)
-          PBS NewsHour: Congress races to avert government shutdown as Friday deadline looms
-          NYT: Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill
-          NPR: Republicans are on divergent paths as they try to avoid another government shutdown
-          AP: Senate poised to pass bill to avoid shutdown before midnight Friday deadline
-          AJC: As Washington wrangles, Atlanta prepares for potential shutdown
-      cluster-3 (8)
-          PBS NewsHour: Congressman criticizes Trump administration's oversight of Huang and Nvidia
-          BBC: Huang says Nvidia will overhaul chip sales model amid smuggling concerns
-          PBS NewsHour: Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales
-          NPR: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
-          AP: Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill
-          NPR: Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker
-          GPB: How Nvidia has tried to influence congressional regulation
-          GPB: Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing
-      cluster-4 (2)
-          PBS NewsHour: FBI portal hack compromised personal data of at least 100,000 people, lawmaker says
-          NYT: ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says
-      cluster-18 (3)
-          Guardian: Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government –
-          Guardian: Australian attorney general’s department hit by cyber-attack as Woolworths remains offline
-          Guardian: Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and hot food systems
-      cluster-30 (2)
-          HDN: Trump confirms Erdoğan talks, backs S-400 sanctions waiver
-          BBC Türkçe: Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor
-      cluster-44 (2)
-          WSB-TV: ESSENCE Festival officially moving to Atlanta after more than 30 years in New Orleans
-          AJC: Essence Festival moves to Atlanta next year. What happens now?
-      cluster-51 (2)
-          GPB: Carter Center plans close look at lessons learned after 2026 midterms
-          GPB: Georgia Today: The Carter Center election conference; Napier Heights; Georgia national park
-      cluster-56 (2)
-          WSB-TV: Measure to create Georgia’s first national park passes House
-          AJC: Ocmulgee Mounds moves closer to becoming Georgia’s first national park
-      cluster-59 (2)
+      cluster-0 (6)
+          NYT: Government Shutdown Is Averted as Senate Votes to Pass Spending Bill
+          BBC: Senate passes funding bill to avert US government shutdown
+          NPR: Senate passes stopgap bill to extend government funding, averting a shutdown
+          AP: Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature
+          NPR: Senate passes stopgap bill, narrowly averting government shutdown
+          PBS NewsHour: WATCH: Senate passes stopgap funding bill, averting a government shutdown
+      cluster-5 (2)
+          PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown
+          AP: Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March
+      cluster-9 (3)
+          AP: Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK
+          PBS NewsHour: Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval
+          NYT: Supreme Court Will Review Trump’s U.S. Attorney Appointments
+      cluster-11 (2)
+          AP: Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+          PBS NewsHour: Maryland is 1st state to declare emergency over cyberattacks targeting government agencies
+      cluster-16 (6)
+          BBC: Blast at Serbia explosives factory kills 11 and injures more than 1,700
+          NYT: Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds
+          Reuters: Blasts at Serbian explosives plant kill 11, injure more than 1,700
+          Guardian: Huge blast at Serbian explosives factory kills at least 11 people
+          AP: Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770
+          BBC Türkçe: Belgrad'da mühimmat fabrikasındaki patlamalardan sonra üç günlük yas
+      cluster-22 (4)
+          NYT: Belgian Prime Minister Resigns as Budget Woes Topple Government
+          Guardian: Belgian prime minister resigns after failure to agree cost-cutting budget
+          Reuters: Belgium in crisis as government collapses amid months-long budget spat
+          BBC: Belgium's prime minister resigns after failed budget negotiations
+      cluster-26 (2)
+          Reuters: Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says
+          NYT: Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says
+      cluster-32 (2)
+          HDN: Erdoğan set for talks with world leaders at Miami G20 summit
+          T24: Erdoğan, ABD'ye gidiyor; Trump ile görüşmesinde kritik gündem
+      cluster-34 (3)
+          T24: Iraklı bakandan S-400 açıklaması: Türkiye'den almayı istiyoruz
+          HDN: Iraq emerges as potential buyer for Türkiye’s S-400s
+          T24: Middle East Eye: Türkiye, S-400'leri Endonezya'ya satmak üzere anlaştı
+      cluster-37 (2)
+          BBC Türkçe: TÜBİTAK'ın geliştirdiği 'Bilge' yapay zeka modeli ile ilgili neler biliniyor?
+          HDN: Türkiye releases BİLGE models for Turkish-language AI
+      cluster-41 (2)
+          T24: Sanayi Bakanı Kacır, Tesla'yı örnek gösterdi: Togg bu yıl kâra geçiyor
+          HDN: Togg set to turn a profit, targets 100,000 vehicles in 2027
+      cluster-46 (2)
           NYT: Barack Obama’s Advice to the Incoming Democrats
-          NYT: Obama’s Case Against the Filibuster
-      cluster-60 (2)
-          NYT: Obama on Jensen Huang and the U.S.-China Race
           NYT: Obama on Musk, Altman and the Future of A.I.
-      cluster-66 (2)
-          T24: Butlan kararının gerçek anlamı, Kılıçdaroğlu yönetiminin cesaretsizliği ve ilkel siyaset: Yok hükmün
-          T24: Özgür Özel, İnsan Hakları Ödül Töreni'ne katıldı: Ülkeyi kurtarabilecek tek umut, birleşik mücadele 
-      cluster-67 (2)
-          NPR: Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?
-          NPR: Experts say population loss threatens prosperity. Why is the White House celebrating? : Trump's Term
-  LEXICAL AUDIT (similar but not merged): 5 shown
-      0.32  NYT: Obama on Jensen Huang and the U.S.-China Race  |  NYT: Obama’s Case Against the Filibuster
-      0.28  NYT: Obama on Musk, Altman and the Future of A.I.  |  NYT: Obama’s Case Against the Filibuster
-      0.23  Guardian: Revealed: Woolworths cyber-attack far greater than reported, hitting CCTV and ho  |  WSB-TV: AI attacks hit unemployment systems in at least 17 states; some take systems off
-      0.21  GPB: Georgia Today: The Carter Center election conference; Napier Heights; Georgia na  |  WSB-TV: Measure to create Georgia’s first national park passes House
-      0.20  NYT: Barack Obama’s Advice to the Incoming Democrats  |  NYT: Obama on Musk, Altman and the Future of A.I.
+      cluster-49 (2)
+          NYT: China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out
+          NYT: How A.I. Is Reshaping the U.S.-China Rivalry
+      cluster-52 (2)
+          NPR: Israel's future under its new prime minister Gadi Eisenkot
+          Sözcü: İsrail'de yeni kabine belli oldu
+  LEXICAL AUDIT (similar but not merged): 10 shown
+      0.36  PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown  |  PBS NewsHour: WATCH: Senate passes stopgap funding bill, averting a government shutdown
+      0.31  AP: Trump signs bill that keeps the government open and averts shutdown. The next de  |  PBS NewsHour: WATCH: Senate passes stopgap funding bill, averting a government shutdown
+      0.29  BBC: Senate passes funding bill to avert US government shutdown  |  AP: Trump signs bill that keeps the government open and averts shutdown. The next de
+      0.27  NYT: Government Shutdown Is Averted as Senate Votes to Pass Spending Bill  |  PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown
+      0.26  BBC: Senate passes funding bill to avert US government shutdown  |  PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown
+      0.26  NPR: Senate passes stopgap bill, narrowly averting government shutdown  |  AP: Trump signs bill that keeps the government open and averts shutdown. The next de
+      0.24  NPR: Senate passes stopgap bill to extend government funding, averting a shutdown  |  PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown
+      0.23  NPR: Senate passes stopgap bill, narrowly averting government shutdown  |  PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown
+      0.21  NPR: Senate passes stopgap bill to extend government funding, averting a shutdown  |  AP: Trump signs bill that keeps the government open and averts shutdown. The next de
+      0.20  AP: Senate passes stopgap bill to keep government open, sends to Trump’s desk for si  |  AP: Trump signs bill that keeps the government open and averts shutdown. The next de
 
 SCORES (min / median / max)
-  us-politics   picks 8 / 8 / 9        published 8 / 8.0 / 9
-  global        picks 7 / 8.0 / 9      published 7 / 7.5 / 8
-  turkey        picks 5 / 7 / 9        published 7 / 8 / 9
-  atlanta       picks 7 / 7 / 9        published 7 / 7.5 / 8
-  opinion       picks 7 / 7 / 9        published 7 / 7 / 9
+  us-politics   picks 6 / 9 / 9        published 6 / 7.5 / 9
+  global        picks 6 / 7 / 9        published 6 / 7.5 / 9
+  turkey        picks 6 / 8 / 9        published 7 / 8.0 / 9
+  atlanta       picks 8 / 8 / 8        published 8 / 8 / 8
+  opinion       picks 6 / 8 / 9        published 6 / 8 / 9
 
-PUBLISHED (20) section | score | age | source | title
- * us-politics    9    2.1h  AP: Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
-   us-politics    8    4.6h  NYT: Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill
-   us-politics    8    1.1h  BBC: Huang says Nvidia will overhaul chip sales model amid smuggling concerns
-   us-politics    8    5.9h  NYT: ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says
- * global         8    0.3h  Guardian: Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news
-   global         8    3.6h  NYT: China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says
-   global         7    4.7h  Reuters: Fate of US Chinese car ban remains in doubt despite House vote
-   global         7   10.9h  AP: Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi
- * turkey         9    3.5h  BBC Türkçe: Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor
-   turkey         8   16.5h  HDN: Court delivers 4 life sentences to FETÖ member in Erdoğan assassination case
-   turkey         7    2.8h  Cumhuriyet: Yerel Reform Girişimi Derneği, belediyelere yönelik kıskaç politikalarını sıraladı
- * atlanta        8   15.6h  WSB-TV: AI attacks hit unemployment systems in at least 17 states; some take systems offline
-   atlanta        8    3.6h  AJC: Essence Festival moves to Atlanta next year. What happens now?
-   atlanta        7    8.2h  GPB: Carter Center plans close look at lessons learned after 2026 midterms
-   atlanta        7    6.8h  AJC: Audi’s $4B Georgia plant in limbo after delayed Volkswagen board vote
- * opinion        9   29.7h  NYT: Barack Obama’s Advice to the Incoming Democrats
-   opinion        7   30.8h  T24: Butlan kararının gerçek anlamı, Kılıçdaroğlu yönetiminin cesaretsizliği ve ilkel siyaset: Yok hükmündeki Özgür Özel!
-   opinion        7   65.8h  NPR: Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?
-   opinion        9    0.9h  NYT: Obama on Jensen Huang and the U.S.-China Race
-   opinion        7   32.7h  NPR: The Federal Reserve raises key interest rate despite pressure from Trump to cut
+PUBLISHED (22) section | score | age | source | title
+ * us-politics    9   23.9h  NYT: Government Shutdown Is Averted as Senate Votes to Pass Spending Bill
+   us-politics    9    7.4h  PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown
+   us-politics    7   26.0h  AP: Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+   us-politics    8    7.9h  NYT: ICE Claims Authority to Investigate Its Own Shootings
+   us-politics    6   28.3h  AP: Trump orders federal cybersecurity review as AI-fueled attacks hit states
+   us-politics    7   27.5h  NYT: Supreme Court Will Review Trump’s U.S. Attorney Appointments
+ * global         9    2.9h  NYT: Canada and India Reach Sweeping Trade Deal
+   global         6   18.5h  HDN: UN warns millions face winter in damaged homes and tents
+   global         8    6.6h  NYT: Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds
+   global         8    3.6h  NYT: He Helped Topple Maduro. A Giant Oil Deal Was His Reward.
+   global         7    8.6h  NYT: Belgian Prime Minister Resigns as Budget Woes Topple Government
+   global         7   12.6h  NYT: How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe
+ * turkey         9   14.0h  T24: Erdoğan, ABD'ye gidiyor; Trump ile görüşmesinde kritik gündem
+   turkey         8   36.5h  BBC Türkçe: TÜBİTAK'ın geliştirdiği 'Bilge' yapay zeka modeli ile ilgili neler biliniyor?
+   turkey         8   17.3h  T24: Iraklı bakandan S-400 açıklaması: Türkiye'den almayı istiyoruz
+   turkey         7   18.1h  T24: Sanayi Bakanı Kacır, Tesla'yı örnek gösterdi: Togg bu yıl kâra geçiyor
+ * atlanta        8    9.4h  AJC: Trump signature final step needed to create Georgia's first national park
+ * opinion        9   25.0h  NYT: Barack Obama’s Advice to the Incoming Democrats
+   opinion        8   29.3h  T24: Hakan Okçal | Eisenkot’un iktidara gelişi Türkiye-İsrail ilişkilerinde fırsat penceresi açabilir
+   opinion        8   40.6h  NPR: Israel's future under its new prime minister Gadi Eisenkot
+   opinion        7   12.3h  BBC: Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile
+   opinion        6   31.2h  AJC: Celebration Bowl: HBCU national championship in Atlanta
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
-  (none found, or no earlier runs on file)
+  0.62  Barack Obama’s Advice to the Incoming Democrats  |  2026-12-11: Barack Obama’s Advice to the Incoming Democrats
+  0.50  Government Shutdown Is Averted as Senate Votes to Pass Spending Bill  |  2026-12-11: Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill
+  0.48  Israel's future under its new prime minister Gadi Eisenkot  |  2026-12-11: Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu
+  0.32  Trump signs bill that keeps the government open and averts shutdown  |  2026-12-11: Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill
 
 FEED PROBLEMS (0)

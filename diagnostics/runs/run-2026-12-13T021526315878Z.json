@@ -1,0 +1,1148 @@
+{
+ "started": "2026-12-13T02:15:26.315878+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 449
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 19,
+   "unseen": 19,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 26,
+   "in_window": 20,
+   "unseen": 19,
+   "sent": 19,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 7,
+   "unseen": 7,
+   "sent": 7,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 56,
+   "in_window": 56,
+   "unseen": 56,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 41,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 31,
+   "in_window": 31,
+   "unseen": 31,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 14,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 67,
+   "in_window": 40,
+   "unseen": 40,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 98,
+   "in_window": 97,
+   "unseen": 95,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 91,
+   "unseen": 90,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 39,
+   "unseen": 38,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 21,
+   "in_window": 18,
+   "unseen": 18,
+   "sent": 18,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 73,
+   "in_window": 73,
+   "unseen": 73,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 14,
+   "in_window": 12,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 89,
+   "in_window": 88,
+   "unseen": 86,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 3,
+   "in_window": 3,
+   "unseen": 3,
+   "sent": 3,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 41244,
+  "completion_tokens": 2797,
+  "cost": 0.005243199999999999,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8157,
+    "completion_tokens": 675
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 8129,
+    "completion_tokens": 665
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 10110,
+    "completion_tokens": 646
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5216,
+    "completion_tokens": 40
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5371,
+    "completion_tokens": 533
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4261,
+    "completion_tokens": 238
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 101,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    4,
+    2,
+    4,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 19,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 7
+   },
+   "by_source_picks": {
+    "NYT": 3,
+    "AP": 5,
+    "BBC": 1,
+    "PBS NewsHour": 4,
+    "NPR": 2
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleedin",
+     "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her You",
+     "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 9,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 92,
+   "picks": 15,
+   "position_quintiles": [
+    8,
+    2,
+    2,
+    0,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 16,
+    "AP": 16,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "Guardian": 2,
+    "BBC": 2,
+    "AP": 1,
+    "Reuters": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 103,
+   "picks": 15,
+   "position_quintiles": [
+    9,
+    2,
+    1,
+    3,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 22
+   },
+   "by_source_picks": {
+    "HDN": 9,
+    "BBC Türkçe": 2,
+    "T24": 4
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "TBMM’de Gergerlioğlu’nun açıklamaları AKP ile DEM Parti arasında gerginlik yarattı: AKP’li",
+     "Butlan yönetimi kurultay için nisan ayını işaret ediyor: CHP’de kurultay tartışmaları",
+     "Muhalefetten Hazine ve Maliye Bakanı Şimşek’e ‘fon skandalı’ soruları: ‘Yetkiniz yoksa mas"
+    ],
+    "Sözcü": [
+     "Bursa'da 5 katlı binada yangın",
+     "İsrail'de ortalık karıştı: Yol kapatmayı yasaklayan Ben-Gvir'e, otoyolda tazyikli su",
+     "Sokakta silahlı saldırı: 18 yaşındaki genç ağır yaralandı"
+    ],
+    "Now TV": [
+     "Anne Yarısı Dizisi 11 Bölüm",
+     "Yeraltı Dizisi 26 Bölüm",
+     "Ali İhsan Varol ile Kumbara Programı 57. Bölüm 1. Fragmanı"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 75,
+   "picks": 1,
+   "position_quintiles": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 25
+   },
+   "by_source_picks": {
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "WSB-TV": [
+     "Jeremiah Smith wins Heisman Trophy",
+     "Homicide investigation underway after man found shot, killed",
+     "Georgia man sentenced after 7-year-old’s death went unreported for 2 days"
+    ],
+    "GPB": [
+     "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+     "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+     "Education Department change means AI will filter families' civil rights complaints"
+    ]
+   },
+   "score_min": 8,
+   "score_median": 8,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 78,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    6,
+    2,
+    1,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 17,
+    "BBC": 25,
+    "T24": 12,
+    "AJC": 1,
+    "Sözcü": 3
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "NPR": 4,
+    "BBC": 2,
+    "T24": 1,
+    "AJC": 1,
+    "Sözcü": 1
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 6,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 8,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 1,
+   "distinct_events": 1,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 61,
+  "groups": 35,
+  "size_histogram": {
+   "1": 21,
+   "2": 9,
+   "3": 2,
+   "4": 1,
+   "6": 2
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-52",
+    "cluster_size": 2,
+    "similarity": 0.06,
+    "source": "NPR",
+    "section": "opinion",
+    "title": "Israel's future under its new prime minister Gadi Eisenkot"
+   },
+   {
+    "cluster": "cluster-52",
+    "cluster_size": 2,
+    "similarity": 0.06,
+    "source": "Sözcü",
+    "section": "opinion",
+    "title": "İsrail'de yeni kabine belli oldu"
+   },
+   {
+    "cluster": "cluster-34",
+    "cluster_size": 3,
+    "similarity": 0.08,
+    "source": "T24",
+    "section": "turkey",
+    "title": "Middle East Eye: Türkiye, S-400'leri Endonezya'ya satmak üzere anlaştı"
+   },
+   {
+    "cluster": "cluster-34",
+    "cluster_size": 3,
+    "similarity": 0.1,
+    "source": "T24",
+    "section": "turkey",
+    "title": "Iraklı bakandan S-400 açıklaması: Türkiye'den almayı istiyoruz"
+   },
+   {
+    "cluster": "cluster-34",
+    "cluster_size": 3,
+    "similarity": 0.1,
+    "source": "HDN",
+    "section": "turkey",
+    "title": "Iraq emerges as potential buyer for Türkiye’s S-400s"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-16",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Senate passes funding bill to avert US government shutdown"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Senate passes stopgap bill to extend government funding, averting a shutdown"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Senate passes stopgap bill, narrowly averting government shutdown"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: Senate passes stopgap funding bill, averting a government shutdown"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-5",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump signs bill that keeps the government open and averts shutdown"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-9",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-11",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-16",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Belgrad'da mühimmat fabrikasındaki patlamalardan sonra üç günlük yas"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-22",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Belgium in crisis as government collapses amid months-long budget spat"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Belgium's prime minister resigns after failed budget negotiations"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-26",
+    "members": [
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-32",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Erdoğan set for talks with world leaders at Miami G20 summit"
+     },
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Erdoğan, ABD'ye gidiyor; Trump ile görüşmesinde kritik gündem"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-34",
+    "members": [
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Iraklı bakandan S-400 açıklaması: Türkiye'den almayı istiyoruz"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Iraq emerges as potential buyer for Türkiye’s S-400s"
+     },
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Middle East Eye: Türkiye, S-400'leri Endonezya'ya satmak üzere anlaştı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-37",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "TÜBİTAK'ın geliştirdiği 'Bilge' yapay zeka modeli ile ilgili neler biliniyor?"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye releases BİLGE models for Turkish-language AI"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-41",
+    "members": [
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Sanayi Bakanı Kacır, Tesla'yı örnek gösterdi: Togg bu yıl kâra geçiyor"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Togg set to turn a profit, targets 100,000 vehicles in 2027"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Barack Obama’s Advice to the Incoming Democrats"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Obama on Musk, Altman and the Future of A.I."
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-49",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "How A.I. Is Reshaping the U.S.-China Rivalry"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-52",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "Israel's future under its new prime minister Gadi Eisenkot"
+     },
+     {
+      "source": "Sözcü",
+      "section": "opinion",
+      "title": "İsrail'de yeni kabine belli oldu"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.36,
+    "a": "PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown",
+    "b": "PBS NewsHour: WATCH: Senate passes stopgap funding bill, averting a government shutdown"
+   },
+   {
+    "similarity": 0.31,
+    "a": "AP: Trump signs bill that keeps the government open and averts shutdown. The next de",
+    "b": "PBS NewsHour: WATCH: Senate passes stopgap funding bill, averting a government shutdown"
+   },
+   {
+    "similarity": 0.29,
+    "a": "BBC: Senate passes funding bill to avert US government shutdown",
+    "b": "AP: Trump signs bill that keeps the government open and averts shutdown. The next de"
+   },
+   {
+    "similarity": 0.27,
+    "a": "NYT: Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+    "b": "PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown"
+   },
+   {
+    "similarity": 0.26,
+    "a": "BBC: Senate passes funding bill to avert US government shutdown",
+    "b": "PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown"
+   },
+   {
+    "similarity": 0.26,
+    "a": "NPR: Senate passes stopgap bill, narrowly averting government shutdown",
+    "b": "AP: Trump signs bill that keeps the government open and averts shutdown. The next de"
+   },
+   {
+    "similarity": 0.24,
+    "a": "NPR: Senate passes stopgap bill to extend government funding, averting a shutdown",
+    "b": "PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown"
+   },
+   {
+    "similarity": 0.23,
+    "a": "NPR: Senate passes stopgap bill, narrowly averting government shutdown",
+    "b": "PBS NewsHour: Trump signs bill that keeps the government open and averts shutdown"
+   },
+   {
+    "similarity": 0.21,
+    "a": "NPR: Senate passes stopgap bill to extend government funding, averting a shutdown",
+    "b": "AP: Trump signs bill that keeps the government open and averts shutdown. The next de"
+   },
+   {
+    "similarity": 0.2,
+    "a": "AP: Senate passes stopgap bill to keep government open, sends to Trump’s desk for si",
+    "b": "AP: Trump signs bill that keeps the government open and averts shutdown. The next de"
+   }
+  ]
+ },
+ "repairs": {
+  "mixed_news_opinion": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 23.9,
+   "summary": "Senate passes spending bill, averting government shutdown. Measure places no restrictions on the war with Iran."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Trump signs bill that keeps the government open and averts shutdown",
+   "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+   "score": 9,
+   "star": false,
+   "age_hours": 7.4,
+   "summary": "Trump signs bill that keeps the government open and averts shutdown. Next debate is in March."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 26.0,
+   "summary": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "ICE Claims Authority to Investigate Its Own Shootings",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.9,
+   "summary": "ICE claims authority to investigate its own shootings amid frustrations from Justice Department and FBI."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXdhaGVFUW0zQmpGSGNqTTFIRUt5ajFyRTY0bWdzd3huTHQ3THQxcXRUVW5OeWF3c3NzRVp1MW41bTdrWTg5TlM2aEc4RkVrOUlnUWFpYUtRNzJwcHV5MnlQdVVCQWNkRVVhR01jWVE2cU1ELVYwMU1sdDlJclFBYTJ0LVVsU2lmMGpRZTF4TXVRelF3WGVYRW4yYm1nOHpEeVE3NWtDNU1ldw?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 28.3,
+   "summary": "Trump orders federal cybersecurity review as AI-fueled attacks hit states, impacting payroll and benefits."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+   "link": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 27.5,
+   "summary": "Supreme Court will review Trump administration's appointments of U.S. Attorneys, questioning legality."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Canada and India Reach Sweeping Trade Deal",
+   "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 2.9,
+   "summary": "Canada and India reached a sweeping trade deal, with Prime Minister Mark Carney calling it \"historic\" and covering 95 percent of mutual trade."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "UN warns millions face winter in damaged homes and tents",
+   "link": "https://www.hurriyetdailynews.com/un-warns-millions-face-winter-in-damaged-homes-and-tents-230461",
+   "score": 6,
+   "star": false,
+   "age_hours": 18.5,
+   "summary": "The UN warns millions face winter in damaged homes and tents due to funding shortages hampering relief efforts for refugees."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 6.6,
+   "summary": "At least 11 people were killed and hundreds injured in multiple explosions at a Serbian TNT plant near Belgrade; sabotage is not ruled out."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+   "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 3.6,
+   "summary": "Billionaire Alejandro Betancourt, who worked with Venezuela's government, is rewarded with a major oil deal after conspiring against it, granting US access to Venezuelan riches."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 8.6,
+   "summary": "Belgian Prime Minister Bart De Wever resigned after his government failed to agree on a cost-cutting budget, plunging the country into political turmoil."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 12.6,
+   "summary": "Russia announced a military buildup in Kaliningrad, accusing Europe of plotting to annex it, while Western officials deny such plans."
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "title": "Erdoğan, ABD'ye gidiyor; Trump ile görüşmesinde kritik gündem",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjdmQXN0b0VNS19TbGN5T2g0am9xWUVZRV9XOGt5TDByODlDSExhbjctQWdnYVZCcGpsc0xTaU5COUVhT0tFV3N1TjZjejFaMU02VW13ODhUUVFOSDhLNWlOdlc5dzVIOVh2WDBvc2JsN0xISm9IbGRsTXFkSFUzVENIR3lZWWRhVUg1QWNlZnNHQ2pUd3c?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 14.0,
+   "summary": "Erdoğan is traveling to the US for a meeting with Trump, with a critical agenda."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "TÜBİTAK'ın geliştirdiği 'Bilge' yapay zeka modeli ile ilgili neler biliniyor?",
+   "link": "https://www.bbc.com/turkce/articles/cmjwjgxwy3j6o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 36.5,
+   "summary": "TÜBİTAK released the 'Bilge' large language model for public access, allowing free use of five basic models."
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "title": "Iraklı bakandan S-400 açıklaması: Türkiye'den almayı istiyoruz",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTThLOVhQUURXR1dSRk9OMEFhRlh3MHcwNXFFd0NLSS12a0paeUpXM2t6Tm8xNkpFRmxENC1Cek1abHFjRzJBSFZoVXlTS2FvMHFKdS1uNlpJakFMWk5QMjN5Rk9DaHk3QWh4WFhqTzJZaERCQWY5TGtGaXNiT2JhSHAtNV9UTXFTRnJLdTVGUUdkX3JmaFViRw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 17.3,
+   "summary": "An Iraqi minister stated that Iraq wants to purchase S-400 systems from Turkey."
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "title": "Sanayi Bakanı Kacır, Tesla'yı örnek gösterdi: Togg bu yıl kâra geçiyor",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SUjRRNGtHZGt0SXlXNVpYM2tNYXNLcXZSSXBHU0kzSkZtY2ZVbWNIS01nSnpyZ2IyaWwyQTZiZkVBRm9meGZTN0paUWxxbmszUEpQR1liRGNTaGdfeWY3aDdiTzRCMllHeDVNTk9HSjROVlk2VkNtMVRtT3lHN3M?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 18.1,
+   "summary": "Industry Minister Kacır, citing Tesla as an example, stated that Togg is expected to be profitable this year."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Trump signature final step needed to create Georgia's first national park",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVnRMWFM5V0tFbEs3V3hxMXFhUzBrWHhMLUppa25lZFNVQ2d1RVRWLWctbmNWdVpuLWdIT1FMd3NfRFNuUTNsTzlramFobFJMVmlNTjFFcTJJWlRKa1h6TVAzTUdlRDM3c1dSVEVHY0UzeGZQSWRXbWE0bTU5X0NOUnhOYmFVdw?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 9.4,
+   "summary": "Trump signature is the final step needed to create Georgia's first national park."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Barack Obama’s Advice to the Incoming Democrats",
+   "link": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 25.0,
+   "summary": "Barack Obama discusses how Democrats should use their power and what AI regulation should look like."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Hakan Okçal | Eisenkot’un iktidara gelişi Türkiye-İsrail ilişkilerinde fırsat penceresi açabilir",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWFyeUo3QzMxa0RTZ1dFdklRN0pnN0dVdmcxcWx6RFBkR0pZd2JzTTN6LUJUanByck5oYlRFbEhtZjFlT3I2Ql9fRDVwWVZ1cUJkOUl2cjc4LW5iYWY3eUQtbjFabk9PdXVxNnQtMEVyZ09kb2l3UjNaOVZpVWluSGR3VWY0MWlFWE9EdWFJVTBia01TS0wyZUVGaFM0VUhTb09Fc25ycGItTHBVQlIyVmdqMzNrR1pxTWlOalpQRjdKUzJEb1E?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 29.3,
+   "summary": "Hakan Okçal suggests Eisenkot's rise in Israel could open opportunities for Turkey-Israel relations."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Israel's future under its new prime minister Gadi Eisenkot",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sWHRuS1VoeGVVVm5waVpram9PcjhCMGRlNG9lOVYyV2xKUExLVkwySDlqdVVIcVFXb3UzRklzdmVXM1NDWUZyLXlkQnlHTkZjZ1NWdHFOTVQ?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 40.6,
+   "summary": "Israel's future under its new prime minister Gadi Eisenkot is discussed."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVVhFM3VZWWpPUlNsbXA3WmVCbkhoVTJHZEhkU01JcDNSU1o1RzhmWldQR2I2ZDBCUVZTN2JjNmw0Sl9xQ3FpUVNreDJBSjJ0Tjg0b19qb0ItNTQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 12.3,
+   "summary": "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Celebration Bowl: HBCU national championship in Atlanta",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2hGb3J1bE80TVpRWEI4R2xORThxRlhwWmhoUDlYUDJvUGJBY3JyMHFNbk1oeXNzWWZxSDY3N0RsM0VpZFF2enJPMGlIYnQ2Z2NMX3V3LWFCTy1tREstZlFYYnRwc1lDa1FqTFZIV0xBRmttSDh1ZFk2blJiN2FNS0d3VlgyZzM1Wkc3eFhrOA?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 31.2,
+   "summary": "The Celebration Bowl, the HBCU national championship, is taking place in Atlanta."
+  }
+ ],
+ "repeats": [
+  {
+   "similarity": 0.62,
+   "today": "Barack Obama’s Advice to the Incoming Democrats",
+   "earlier": "Barack Obama’s Advice to the Incoming Democrats",
+   "earlier_date": "2026-12-11"
+  },
+  {
+   "similarity": 0.5,
+   "today": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+   "earlier": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+   "earlier_date": "2026-12-11"
+  },
+  {
+   "similarity": 0.48,
+   "today": "Israel's future under its new prime minister Gadi Eisenkot",
+   "earlier": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+   "earlier_date": "2026-12-11"
+  },
+  {
+   "similarity": 0.32,
+   "today": "Trump signs bill that keeps the government open and averts shutdown",
+   "earlier": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+   "earlier_date": "2026-12-11"
+  }
+ ],
+ "finished": "2026-12-13T02:15:44.978068+00:00",
+ "seconds": 18.7
+}
