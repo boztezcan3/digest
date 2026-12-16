@@ -1,0 +1,1005 @@
+{
+ "started": "2026-12-16T04:50:50.406291+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 405
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 47,
+   "in_window": 47,
+   "unseen": 47,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 25,
+   "in_window": 18,
+   "unseen": 18,
+   "sent": 18,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 56,
+   "in_window": 51,
+   "unseen": 51,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 41,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 31,
+   "in_window": 31,
+   "unseen": 31,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 88,
+   "in_window": 62,
+   "unseen": 62,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 92,
+   "unseen": 92,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 31,
+   "unseen": 31,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:npr.org+opinion+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 70,
+   "in_window": 70,
+   "unseen": 70,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:t24.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr"
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 7,
+   "in_window": 7,
+   "unseen": 7,
+   "sent": 7,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 38226,
+  "completion_tokens": 3484,
+  "cost": 0.0052162,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 6627,
+    "completion_tokens": 766
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 8354,
+    "completion_tokens": 637
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9284,
+    "completion_tokens": 542
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5382,
+    "completion_tokens": 680
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 3749,
+    "completion_tokens": 590
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4830,
+    "completion_tokens": 269
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 75,
+   "picks": 15,
+   "position_quintiles": [
+    15,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 22,
+    "BBC": 18,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 15
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+     "US immigration agent charged with murder over Alex Pretti shooting"
+    ],
+    "PBS NewsHour": [
+     "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and soc",
+     "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+     "Grand jury refused to indict Comey in classified leak case, prosecutor says"
+    ],
+    "NPR": [
+     "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+     "BBC lawyers to question Trump under oath next month in defamation case",
+     "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stab"
+    ],
+    "ProPublica": [
+     "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’",
+     "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+     "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollu"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 7,
+   "score_max": 8
+  },
+  "global": {
+   "candidates": 98,
+   "picks": 14,
+   "position_quintiles": [
+    6,
+    3,
+    0,
+    3,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 12,
+    "Guardian": 20,
+    "BBC": 16,
+    "AP": 25,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "Guardian": 2,
+    "BBC": 2,
+    "AP": 3,
+    "Reuters": 2
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 102,
+   "picks": 13,
+   "position_quintiles": [
+    10,
+    2,
+    1,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 21
+   },
+   "by_source_picks": {
+    "HDN": 9,
+    "BBC Türkçe": 2,
+    "Cumhuriyet": 1,
+    "Sözcü": 1
+   },
+   "zero_pick_sources": {
+    "T24": [
+     "Fransa'da mahkeme Paris'teki liselerin önündeki eylem yasağı kararını askıya aldı",
+     "Rojin Kabaiş soruşturması: 9 yurt görevlisi hakkında dava",
+     "CANLI | G20 Zirvesi nasıl devam ediyor?"
+    ],
+    "Now TV": [
+     "Anne Yarısı Dizisi 12 Bölüm",
+     "Yeraltı Dizisi 26 Bölüm",
+     "Anne Yarısı - 13. Bölüm 1. Fragmanı"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 75,
+   "picks": 15,
+   "position_quintiles": [
+    1,
+    6,
+    3,
+    2,
+    3
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 25
+   },
+   "by_source_picks": {
+    "AJC": 5,
+    "WSB-TV": 7,
+    "GPB": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 55,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    7,
+    1,
+    1,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "BBC": 25,
+    "AJC": 4,
+    "Sözcü": 6
+   },
+   "by_source_picks": {
+    "NYT": 11,
+    "BBC": 3,
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "İstanbul'da şaşkına çeviren görüntü! Lüks araçtan inip dilenci kılığına büründü",
+     "E-ticaret şirketlerine uygulanacak cezalar artırıldı",
+     "Kredi ve KMH artışında zorunlu karşılık süresi uzatıldı"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 3,
+   "distinct_events": 4,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 69,
+  "groups": 52,
+  "size_histogram": {
+   "1": 41,
+   "2": 7,
+   "3": 3,
+   "5": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-5",
+    "cluster_size": 2,
+    "similarity": 0.0,
+    "source": "NYT",
+    "section": "us-politics",
+    "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain"
+   },
+   {
+    "cluster": "cluster-5",
+    "cluster_size": 2,
+    "similarity": 0.0,
+    "source": "GPB",
+    "section": "atlanta",
+    "title": "Banning Of The Disconnected: Georgia’s Bell-To-Bell Phone Ban Sparks Debate Over Safety An"
+   },
+   {
+    "cluster": "cluster-55",
+    "cluster_size": 3,
+    "similarity": 0.09,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "The Big A.I. Safety Risk We’re Ignoring"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-2",
+    "sections": [
+     "global",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-5",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-2",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "5 Takeaways From the G20 Summit"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Why This G20 Summit Is Unprecedented"
+     },
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "G20 summit puts Putin on defensive over Ukraine war"
+     },
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "US, India sign trade deal on G20 summit sidelines"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-5",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Banning Of The Disconnected: Georgia’s Bell-To-Bell Phone Ban Sparks Debate Over Safety And Distract"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Russia and Ukraine Swap Record Number of POWs"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-19",
+    "members": [
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Food and Drug Administration approves first blood-draw cancer-screening test"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-32",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Trump tells Erdoğan F-35s and F-16s are ‘all set to go’"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Trump: Türkiye çok sayıda F-35 istiyor, S-400 meselesini çözmeyi kabul ettiler"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-35",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Erdoğan urges EU over ‘Made in Europe’ row"
+     },
+     {
+      "source": "Sözcü",
+      "section": "turkey",
+      "title": "Erdoğan'dan Merz'e \"Made in EU\" itirazı: Gümrük Birliği'ne aykırı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-42",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "MARTA launches $1 billion fleet of new trains after delays, as Atlanta mayor pushes expansion"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "New MARTA rail cars are the first in more than 20 years"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-48",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Georgia Today: State hemp rules, Peach drop returns; Civil Rights Cold Cases"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Why things are hazy for Georgia’s hemp industry"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-50",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "12-year-old killed by father in murder-suicide near bridge in Gwinnett County"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Father, son found dead under Gwinnett bridge in murder-suicide, police say"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-55",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "How A.I. Is Reshaping the U.S.-China Rivalry"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "The Big A.I. Safety Risk We’re Ignoring"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": []
+ },
+ "repairs": {
+  "mixed_news_opinion": 2
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 1.4,
+   "summary": "Democrat Andy Beshear, expected to run for president, held a strategy session with over 100 potential supporters in Kentucky."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.7,
+   "summary": "Nvidia scandal and AI differences are disrupting Trump's previous détente with China, fueling anxieties about chip export controls."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.1,
+   "summary": "President Trump defended his G20 summit branding and questioned profit claims, stating his properties earned minimal revenue."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.2,
+   "summary": "A grand jury also rejected indicting Comey before charges were dismissed, part of a pattern of failed indictments for Trump priorities."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.0,
+   "summary": "A college sports bill has been revived in the House, but its uncertain path in the Senate raises questions about its approval."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.6,
+   "summary": "Nvidia CEO Jensen Huang's admission of affairs with foreign women raises concerns about discrepancies under oath to Congress."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Russia and Ukraine Swap Record Number of POWs",
+   "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 7.0,
+   "summary": "Russia and Ukraine swap a record number of prisoners, over 3,000, in an exchange brokered by the United States."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+   "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.8,
+   "summary": "The FDA approves the first blood-draw cancer-screening test, though experts caution about its accuracy and limitations."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "Chinese premier to visit United Kingdom",
+   "link": "https://www.hurriyetdailynews.com/chinese-premier-to-visit-united-kingdom-230578",
+   "score": 7,
+   "star": false,
+   "age_hours": 20.1,
+   "summary": "China's Premier Li Qiang will visit the United Kingdom next month, marking the highest-level trip in over a decade."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "UN decries Haiti raids that killed nearly 300 people",
+   "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 11.3,
+   "summary": "The UN decries raids in Haiti that killed nearly 300 people, condemning gangs but calling for investigation of tactics."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+   "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 12.4,
+   "summary": "Cuban agriculture has collapsed due to U.S. sanctions and an oil blockade, leading to wartime-level food production decline."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.0,
+   "summary": "New Zealanders are advised to stockpile essentials amid a surge in cyber-attacks on businesses and services."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Trump: Türkiye çok sayıda F-35 istiyor, S-400 meselesini çözmeyi kabul ettiler",
+   "link": "https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 12.4,
+   "summary": "Trump stated Turkey wants many F-35s and they are negotiating the S-400 issue to resolve it."
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "title": "Erdoğan'dan Merz'e \"Made in EU\" itirazı: Gümrük Birliği'ne aykırı",
+   "link": "https://www.sozcu.com.tr/erdogan-dan-merz-e-made-in-eu-itirazi-gumruk-birligi-ne-aykiri-p389983",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.5,
+   "summary": "Erdoğan objected to the EU's 'Made in EU' proposal to German Chancellor Merz, calling it contrary to the Customs Union."
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "title": "S-400’ler gelirken kutlandı, giderken kutlanıyor",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/s-400-ler-gelirken-kutlandi-giderken-kutlaniyor-2565271",
+   "score": 5,
+   "star": false,
+   "age_hours": 3.9,
+   "summary": "Reports suggest Turkey's S-400s may transfer to Indonesia, despite denials, potentially creating new F-35 issues."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Calvin Kemp, Black union leader and proud ‘Grady Baby’, dies at 103",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIaThLVWFkZzRucE9oYkc2U290dWx1Zlp1bVNMQ28wSVpuNEc3MXZBTWNaeFBsRGMzWXdkZmdTSzcwVW1iVnRvdU1Bc2Q3Tzg1X2R0NjdtOE9EbWtnTmg1bU43NHc?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 10.8,
+   "summary": "Calvin Kemp, a Black union leader and 'Grady Baby', has died at the age of 103."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "10 times as many Georgians have died from flu as last year, officials say",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTdhOVBXZG54enpERERWNlFlSUk1THNoSjZtLVlFaDhWTDZ5ZTE4R291RXFPS0dtaFNtZVZKWEhyczZMWG13Y0h3NGI5OF9HZFd3a1dqSkdsVldYRUh1ZVIzYmtBUGZqYkRBZlA0S0h2Z2FfcER5WTJTUVVhSjlkWHJuMHJkUTBVV0Q1aTFNYnlHYllObjkwbXc0VkpzWE5VSjZ6cm55RnNEb0FPRmtXSGw1QVNodVVSRG1ZcVl2UdIB0wFBVV95cUxNLUI4ZlljRnAwa25iZloyM0RmdW0xa3pHVnBhS1pkQXJGMzJYeXVlOVl1NjBoNHZBNElCeEJKRjFOcTZwZ2l3QWpfcUhtaXQwdnJpVlFwR1FrU2FsSExCTzRpM1lleThiVDhoSDBPUjdVT0w0azA2UHBJc3B2T25XMXk5LVBQVFhQZHROYzBLOTdWblFDeHNnQkdPc0w0UzFKZjVUd3B0azB0VllVdmRCTXlQbVdlYVNCYlg0bjFBaW44Q1d2VUZITHNtSFREX29mblV3?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 11.2,
+   "summary": "Officials report ten times more Georgians have died from the flu this year compared to last."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlBDQk1RY3g2RXNXbEFjVy02dUd4OG9BcGtvUUdlTGNwVWVzeG5LTGdJTGpScUNDVnFfN3JSa0RMeU9VMTM2Y0RPMzBxQUdMX3JYaTVWMHNaa1EzQ1ZuQlItY3MxaE5OWkp2Umpsc1d5VzhOZTNXNDdHNjJnUTF1TXRwa1ZLck1FclZES1hhLWpNQXVsYUFTcE5SS2RFT0JXazZjbjZnU3Z4bTVVM1U0?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 12.0,
+   "summary": "A politician's comment that Jesus' family would be arrested by ICE sparked a fierce debate."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Guest Column: Airport renaming raises questions about honoring flawed icons",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNTIwTEVoeHJSYVlGZG9raG9zbm44dnFEY0dxYnZobnZQRnFGTFRPRW5zaER2ckVYMGk5b3FlSHhUTkF2Zk5MSFJITHFPWHl1eWNnUHVxX29JMFMtMV9j?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 12.6,
+   "summary": "Guest Column: Renaming an airport raises questions about honoring flawed historical figures."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "2027 Will Be Europe’s Crucible Year",
+   "link": "https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 10.2,
+   "summary": "Europe's crises, magnified by Trump, will persist beyond his presidency, making 2027 a critical year."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Guest Column - Atlanta is rewriting the geography of children’s economic opportunity",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14WTRFNVNGLW1FdS1RTkxnemhnLVBIc1ZOQnhUN2gzVjJvYWVUZnlsdDNUYUlPc0tnWktUSml1ZlJJdEswek0xOVFrVGI0X09lQUY3TXZTOEhpRldSdTdjSG9ZdzRZWXpxeWVlLVkxS3dCTEpmWkI0NVViX0FVZkE?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 16.9,
+   "summary": "Guest Column: Atlanta is actively rewriting the geography of children's economic opportunities."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Israel and EU's top diplomats promise to repair strained relations",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ydTdKRnZHNUt1SS16YUZabXRkQlBsb1k3b0FaeTdkZEU4TEk1OWRXTi1MSDJpdWktNHpneTljWHhjOGFadGY5dVNmaWR2MW1FNVpTWXFQRWZrS3c?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 14.1,
+   "summary": "Israel and the EU's top diplomats have promised to repair their strained relations."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out",
+   "link": "https://www.nytimes.com/video/opinion/100000011324136/china-might-get-high-on-its-ai-sugar-but-the-us-can-still-win-out.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 31.6,
+   "summary": "Thomas L. Friedman suggests the U.S. can still win the AI race despite China's advancements."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.8,
+   "summary": "Divisions over Ukraine overshadowed Trump's G20 summit, indicating ongoing international challenges."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-16T04:51:11.105563+00:00",
+ "seconds": 20.7
+}
