@@ -1,179 +1,187 @@
-DIGEST RUN 2026-12-16T04:50:50.406291+00:00  status=ok  model=google/gemini-2.5-flash-lite  20.7s
-note: candidates_after_dedupe = 405
+DIGEST RUN 2026-12-17T16:53:48.869427+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.8s
+note: candidates_after_dedupe = 449
 
-USAGE: 6 calls, 38,226 tokens in, 3,484 out, cost $0.0052
-   cluster                     1 calls     4,830 in     269 out
-   selection:atlanta           1 calls     5,382 in     680 out
-   selection:global            1 calls     8,354 in     637 out
-   selection:opinion           1 calls     3,749 in     590 out
-   selection:turkey            1 calls     9,284 in     542 out
-   selection:us-politics       1 calls     6,627 in     766 out
+USAGE: 6 calls, 40,862 tokens in, 3,407 out, cost $0.0054
+   cluster                     1 calls     5,104 in     294 out
+   selection:atlanta           1 calls     4,942 in     630 out
+   selection:global            1 calls     7,884 in     592 out
+   selection:opinion           1 calls     6,017 in     665 out
+   selection:turkey            1 calls     8,698 in     634 out
+   selection:us-politics       1 calls     8,217 in     592 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     75    15     13        6/6  quota reached
-  global          98    14     12        6/6  quota reached (1 events already taken by an earlier section)
-  turkey         102    13      4        3/4  ran out of events
-  atlanta         75    15     12        4/4  quota reached (1 events already taken by an earlier section)
-  opinion         55    15     13        5/5  quota reached
+  us-politics    103    15     10        6/6  quota reached
+  global          88    15      8        6/6  quota reached
+  turkey          97    15     10        4/4  quota reached
+  atlanta         73    15      9        4/4  quota reached
+  opinion         88    15     14        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics  100%   0%   0%   0%   0%   <- front-loaded: possible position bias
-  global        43%  21%   0%  21%  14%   <- front-loaded: possible position bias
-  turkey        77%  15%   8%   0%   0%   <- front-loaded: possible position bias
-  atlanta        7%  40%  20%  13%  20%
-  opinion       33%  47%   7%   7%   7%   <- front-loaded: possible position bias
+  us-politics   40%  13%   7%  20%  20%
+  global        60%   7%  27%   0%   7%   <- front-loaded: possible position bias
+  turkey        40%  40%   7%   7%   7%   <- front-loaded: possible position bias
+  atlanta       53%   0%  13%  27%   7%
+  opinion       60%  13%  13%   7%   7%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   5 ->   2
-  atlanta      GPB             25 ->   3 ->   1
-  atlanta      WSB-TV          25 ->   7 ->   1
-  global       AP              25 ->   3 ->   0
-  global       BBC             20 ->   2 ->   1
-  global       Guardian        20 ->   2 ->   2
-  global       HDN              0 ->   0 ->   1
-  global       NYT             15 ->   5 ->   2
-  global       Reuters         25 ->   2 ->   0
-  opinion      AJC             25 ->   1 ->   1
-  opinion      BBC             25 ->   3 ->   2
-  opinion      NPR              0 ->   0 ->   0
-  opinion      NYT             20 ->  11 ->   2
-  opinion      Sözcü            7 ->   0 ->   0
-  opinion      T24              0 ->   0 ->   0
-  turkey       BBC Türkçe      12 ->   2 ->   1
-  turkey       Cumhuriyet      12 ->   1 ->   1
-  turkey       HDN             20 ->   9 ->   0
-  turkey       Now TV          25 ->   0 ->   0   <- zero picks
-  turkey       Sözcü           12 ->   1 ->   1
-  turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP               0 ->   0 ->   0
-  us-politics  BBC             18 ->   0 ->   0   <- zero picks
-  us-politics  NPR             10 ->   0 ->   0   <- zero picks
-  us-politics  NYT             25 ->  15 ->   6
-  us-politics  PBS NewsHour    20 ->   0 ->   0   <- zero picks
-  us-politics  ProPublica       5 ->   0 ->   0
+  atlanta      AJC             25 ->   8 ->   2
+  atlanta      GPB             25 ->   5 ->   1
+  atlanta      WSB-TV          25 ->   2 ->   1
+  global       AP              25 ->   1 ->   0
+  global       BBC             20 ->   3 ->   2
+  global       Guardian        20 ->   1 ->   0
+  global       NYT             15 ->   9 ->   4
+  global       Reuters         25 ->   1 ->   0
+  opinion      AJC             25 ->   0 ->   0   <- zero picks
+  opinion      BBC             25 ->   2 ->   1
+  opinion      NPR             18 ->   2 ->   1
+  opinion      NYT             20 ->   9 ->   2
+  opinion      Sözcü           11 ->   0 ->   0   <- zero picks
+  opinion      T24             11 ->   2 ->   1
+  turkey       BBC Türkçe      12 ->   5 ->   3
+  turkey       Cumhuriyet      12 ->   2 ->   0
+  turkey       HDN             20 ->   6 ->   1
+  turkey       Now TV          25 ->   1 ->   0
+  turkey       Sözcü           12 ->   0 ->   0   <- zero picks
+  turkey       T24             25 ->   1 ->   0
+  us-politics  AJC              0 ->   0 ->   1
+  us-politics  AP              25 ->   3 ->   0
+  us-politics  BBC             22 ->   1 ->   1
+  us-politics  GPB              0 ->   0 ->   1
+  us-politics  NPR             10 ->   3 ->   1
+  us-politics  NYT             25 ->   5 ->   1
+  us-politics  PBS NewsHour    20 ->   3 ->   1
+  us-politics  ProPublica      10 ->   0 ->   0   <- zero picks
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  us-politics | BBC
-      Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-      Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
-      US immigration agent charged with murder over Alex Pretti shooting
-  us-politics | PBS NewsHour
-      WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and soc
-      Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules
-      Grand jury refused to indict Comey in classified leak case, prosecutor says
-  us-politics | NPR
-      Supreme Court denies Washington teen's request to ban trans athletes in school sports
-      BBC lawyers to question Trump under oath next month in defamation case
-      Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stab
   us-politics | ProPublica
-      Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’
-      This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet
-      How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollu
-  turkey | T24
-      Fransa'da mahkeme Paris'teki liselerin önündeki eylem yasağı kararını askıya aldı
-      Rojin Kabaiş soruşturması: 9 yurt görevlisi hakkında dava
-      CANLI | G20 Zirvesi nasıl devam ediyor?
-  turkey | Now TV
-      Anne Yarısı Dizisi 12 Bölüm
-      Yeraltı Dizisi 26 Bölüm
-      Anne Yarısı - 13. Bölüm 1. Fragmanı
+      DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Show
+      Inside Some of the Least Regulated Schools in the Country
+      The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Wo
+  turkey | Sözcü
+      Yılda 500 bin ton atığı enerjiye dönüştürecekler: Dev tesis için izin çıktı
+      Trump'tan Epstein dosyaları için rest: "Defalarca veto edeceğim"
+      Piknikçilerin bulduğu kafatası 7 aylık cinayeti ortaya çıkardı
+  opinion | AJC
+      Voting machine controversy, Kemp's judges, ICE resolution
+      Buddy Carter - Sharecropper, mill worker, congressman: American Dream over three generatio
+      Appling County completes 15-0 season with first state championship
   opinion | Sözcü
-      İstanbul'da şaşkına çeviren görüntü! Lüks araçtan inip dilenci kılığına büründü
-      E-ticaret şirketlerine uygulanacak cezalar artırıldı
-      Kredi ve KMH artışında zorunlu karşılık süresi uzatıldı
+      Güncel haberler, Tüm Haberler - Sözcü
+      Schengen’de sistem hatası: Para cezası var
+      Odaklanma ve hafıza sorunlarına yönelik Menaphenol Antalya’da tanıtıldı
 
 CLUSTERING
-  AI clustering: ok   69 candidates -> 52 groups   sizes {1: 41, 2: 7, 3: 3, 5: 1}
-  response repairs: {'mixed_news_opinion': 2}
-  auto-merged by similarity: 0
+  AI clustering: ok   75 candidates -> 51 groups   sizes {1: 39, 2: 6, 3: 3, 4: 2, 7: 1}
+  response repairs: none
+  auto-merged by similarity: 2
+      0.42  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law  |  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+      0.42  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him  |  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con
   WEAK LINKS (3): cluster members barely similar to the rest; review for false merges
-      0.00 cluster-5 (size 2) NYT: House Revives College Sports Bill, but Its Fate Remains Uncertain
-      0.00 cluster-5 (size 2) GPB: Banning Of The Disconnected: Georgia’s Bell-To-Bell Phone Ban Sparks Debate Over Safety An
-      0.09 cluster-55 (size 3) NYT: The Big A.I. Safety Risk We’re Ignoring
-  CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-2 ['global', 'us-politics']
-      cluster-5 ['atlanta', 'us-politics']
+      0.01 cluster-44 (size 3) BBC Türkçe: Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?
+      0.03 cluster-44 (size 3) T24: CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?
+      0.03 cluster-44 (size 3) HDN: F-35 supply process to run alongside S-400 transfer: Ministry
+  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
   MULTI-MEMBER clusters:
-      cluster-2 (5)
-          NYT: Trump Brings the G20 Into His World, on His Terms, and With His Brand
-          NYT: 5 Takeaways From the G20 Summit
-          NYT: Why This G20 Summit Is Unprecedented
-          HDN: G20 summit puts Putin on defensive over Ukraine war
-          HDN: US, India sign trade deal on G20 summit sidelines
-      cluster-5 (2)
-          NYT: House Revives College Sports Bill, but Its Fate Remains Uncertain
-          GPB: Banning Of The Disconnected: Georgia’s Bell-To-Bell Phone Ban Sparks Debate Over Safety And Distract
-      cluster-15 (3)
-          NYT: Russia and Ukraine Swap Record Number of POWs
-          BBC: Russia and Ukraine begin largest prisoner exchange of the war
-          AP: Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap
-      cluster-18 (2)
-          NYT: Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms
-          NYT: Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy
-      cluster-19 (2)
-          Guardian: Food and Drug Administration approves first blood-draw cancer-screening test
-          AP: The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?
-      cluster-32 (3)
-          HDN: Trump tells Erdoğan F-35s and F-16s are ‘all set to go’
-          BBC Türkçe: Trump: Türkiye çok sayıda F-35 istiyor, S-400 meselesini çözmeyi kabul ettiler
-          BBC Türkçe: Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı
-      cluster-35 (2)
-          HDN: Erdoğan urges EU over ‘Made in Europe’ row
-          Sözcü: Erdoğan'dan Merz'e "Made in EU" itirazı: Gümrük Birliği'ne aykırı
-      cluster-42 (2)
-          WSB-TV: MARTA launches $1 billion fleet of new trains after delays, as Atlanta mayor pushes expansion
-          AJC: New MARTA rail cars are the first in more than 20 years
-      cluster-48 (2)
-          GPB: Georgia Today: State hemp rules, Peach drop returns; Civil Rights Cold Cases
-          AJC: Why things are hazy for Georgia’s hemp industry
-      cluster-50 (2)
-          WSB-TV: 12-year-old killed by father in murder-suicide near bridge in Gwinnett County
-          AJC: Father, son found dead under Gwinnett bridge in murder-suicide, police say
-      cluster-55 (3)
-          NYT: China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out
-          NYT: How A.I. Is Reshaping the U.S.-China Rivalry
-          NYT: The Big A.I. Safety Risk We’re Ignoring
-  LEXICAL AUDIT (similar but not merged): 0 shown
+      cluster-0 (3)
+          NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
+          PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next
+          AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next
+      cluster-9 (7)
+          NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
+          GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
+          NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+          PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
+          AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override
+          AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files
+          NYT: Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation
+      cluster-4 (2)
+          GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
+          NPR: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
+      cluster-16 (2)
+          PBS NewsHour: AP report: New York attorney general is investigating Nvidia
+          AP: The New York attorney general is investigating Nvidia, a source tells AP
+      cluster-20 (2)
+          NYT: Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms
+          NYT: How the Ebola Response Collapsed in This Congolese Town
+      cluster-23 (2)
+          NYT: How Iran Uses Billions in Gold to Evade U.S. Sanctions
+          NYT: The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar
+      cluster-27 (3)
+          AP: Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030
+          NYT: UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate
+          Reuters: UK PM Burnham sets out plan to replace House of Lords with an elected Senate
+      cluster-29 (4)
+          NYT: Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial
+          Guardian: Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
+          BBC: Sara Duterte ousted as Philippines vice-president and banned from politics
+          NYT: Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote
+      cluster-38 (4)
+          BBC Türkçe: 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?
+          Now TV: Sanayicinin "Made in EU" endişesi... 17 Aralık 2026 Zafer Söken ile İlk Bakış
+          Cumhuriyet: YENİ Partili Tan'dan 'Made in Europe' değerlendirmesi: 'Stratejik bir kırılma riski'
+          Cumhuriyet: ‘Made in Europe’ kararına Özgür Çelik’ten tepki: ‘Ekonomik güvensizlik ve hukuksuzluğun sonucu’
+      cluster-44 (3)
+          T24: CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?
+          BBC Türkçe: Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?
+          HDN: F-35 supply process to run alongside S-400 transfer: Ministry
+      cluster-52 (2)
+          AJC: Brian Kemp is close to breaking the record for most judges appointed
+          AJC: Gov. Brian Kemp moves to fill key state posts before Democrats take power
+      cluster-68 (2)
+          NYT: Netanyahu Lost. Who Won?
+          NYT: The Unlikely Coalition and Wild Deals That Beat Netanyahu
+  LEXICAL AUDIT (similar but not merged): 12 shown
+      0.32  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override  |  BBC: What's in the new Epstein bill and why is Trump trying to block it?
+      0.28  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law  |  BBC: What's in the new Epstein bill and why is Trump trying to block it?
+      0.28  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
+      0.25  GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
+      0.24  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con
+      0.23  PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
+      0.23  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
+      0.22  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+      0.22  NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vot  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
+      0.22  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files  |  BBC: What's in the new Epstein bill and why is Trump trying to block it?
+      0.21  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
+      0.20  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override  |  NPR: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 7 / 8        published 7 / 7.5 / 8
-  global        picks 7 / 8 / 9        published 7 / 7.5 / 9
-  turkey        picks 5 / 7 / 9        published 5 / 8 / 9
-  atlanta       picks 5 / 6 / 8        published 6 / 7.5 / 8
-  opinion       picks 7 / 8 / 9        published 7 / 8 / 9
+  us-politics   picks 6 / 8 / 9        published 7 / 8.5 / 9
+  global        picks 7 / 7 / 9        published 7 / 8.0 / 9
+  turkey        picks 6 / 8 / 9        published 8 / 8.5 / 9
+  atlanta       picks 6 / 7 / 9        published 6 / 7.0 / 8
+  opinion       picks 6 / 7 / 9        published 6 / 8 / 9
 
-PUBLISHED (24) section | score | age | source | title
- * us-politics    8    1.4h  NYT: Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms
-   us-politics    8    1.7h  NYT: The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China
-   us-politics    8    2.1h  NYT: Trump Brings the G20 Into His World, on His Terms, and With His Brand
-   us-politics    7    6.2h  NYT: Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey
-   us-politics    7    3.0h  NYT: House Revives College Sports Bill, but Its Fate Remains Uncertain
-   us-politics    7    4.6h  NYT: Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns
- * global         9    7.0h  NYT: Russia and Ukraine Swap Record Number of POWs
-   global         8    5.8h  Guardian: Food and Drug Administration approves first blood-draw cancer-screening test
-   global         7   20.1h  HDN: Chinese premier to visit United Kingdom
-   global         7   11.3h  BBC: UN decries Haiti raids that killed nearly 300 people
-   global         8   12.4h  NYT: Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms
-   global         7    3.0h  Guardian: Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks
- * turkey         9   12.4h  BBC Türkçe: Trump: Türkiye çok sayıda F-35 istiyor, S-400 meselesini çözmeyi kabul ettiler
-   turkey         8    0.5h  Sözcü: Erdoğan'dan Merz'e "Made in EU" itirazı: Gümrük Birliği'ne aykırı
-   turkey         5    3.9h  Cumhuriyet: S-400’ler gelirken kutlandı, giderken kutlanıyor
- * atlanta        8   10.8h  AJC: Calvin Kemp, Black union leader and proud ‘Grady Baby’, dies at 103
-   atlanta        7   11.2h  WSB-TV: 10 times as many Georgians have died from flu as last year, officials say
-   atlanta        6   12.0h  GPB: A politician said Jesus' family would be arrested by ICE. A fierce debate ensued
-   atlanta        8   12.6h  AJC: Guest Column: Airport renaming raises questions about honoring flawed icons
- * opinion        9   10.2h  NYT: 2027 Will Be Europe’s Crucible Year
-   opinion        8   16.9h  AJC: Guest Column - Atlanta is rewriting the geography of children’s economic opportunity
-   opinion        8   14.1h  BBC: Israel and EU's top diplomats promise to repair strained relations
-   opinion        9   31.6h  NYT: China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out
-   opinion        7    2.8h  BBC: Divisions over Ukraine overshadow Trump's G20 summit
+PUBLISHED (25) section | score | age | source | title
+ * us-politics    9   11.5h  NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
+   us-politics    9    0.1h  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
+   us-politics    9    1.0h  GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
+   us-politics    8    6.9h  AJC: Trump allies who secretly accessed voting machines largely went unpunished
+   us-politics    8    5.9h  BBC: What's in the new Epstein bill and why is Trump trying to block it?
+   us-politics    7   20.1h  PBS NewsHour: AP report: New York attorney general is investigating Nvidia
+ * global         9    1.8h  NYT: Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms
+   global         8    0.3h  BBC: First ever climate loss and damage funds handed to five countries
+   global         8    4.7h  NYT: How Iran Uses Billions in Gold to Evade U.S. Sanctions
+   global         8   10.5h  BBC: India and EU sign 'mother of all deals' as Trump reshapes global trade
+   global         8   11.2h  NYT: The Resurgence of Hamas
+   global         7   10.9h  NYT: Iran War Pushed Global Coal Use to a Record High
+ * turkey         9   24.7h  BBC Türkçe: Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor
+   turkey         9    3.9h  HDN: Questions on İmamoğlu’s diploma sent to Belgium
+   turkey         8    4.6h  BBC Türkçe: 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?
+   turkey         8    0.1h  BBC Türkçe: AB neden Opet'i Rusya yaptırımları listesine aldı?
+ * atlanta        8   15.8h  WSB-TV: Audi bringing $4 billion manufacturing plant, thousands of jobs to Georgia
+   atlanta        7    6.9h  AJC: Aggressive search for new deportation officers hits GSP
+   atlanta        6    0.6h  GPB: Google chips in $1.5M to the state's timber industry, down $30B since mill closures
+   atlanta        7    6.9h  AJC: Brian Kemp is close to breaking the record for most judges appointed
+ * opinion        9    3.9h  T24: AİHM, 'cezaevinde mektup engeli' kararında Türkiye'yi mahkûm etti: George Orwell alıntısı da sansürlenmiş!
+   opinion        8   21.6h  NYT: Democrats Have a Model for What to Do Now. They Should Use It.
+   opinion        7   42.3h  NPR: BBC lawyers to question Trump under oath next month in defamation case
+   opinion        6   14.6h  BBC: Trump administration change allows guns inside US national parks facilities
+   opinion        8    1.3h  NYT: Josh Hawley: Republicans Need to Change Course
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
 
-FEED PROBLEMS (3)
-  us-politics | AP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en
-  opinion | NPR: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:npr.org+opinion+when:3d&hl=en-US&gl=US&ceid=US:en
-  opinion | T24: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:t24.com.tr+yazar+when:3d&hl=tr&gl=TR&ceid=TR:tr
+FEED PROBLEMS (0)

@@ -1,0 +1,1110 @@
+{
+ "started": "2026-12-17T16:53:48.869427+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 449
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 24,
+   "in_window": 24,
+   "unseen": 24,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 29,
+   "in_window": 29,
+   "unseen": 29,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 22,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 22,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 57,
+   "in_window": 55,
+   "unseen": 53,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 39,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 25,
+   "in_window": 25,
+   "unseen": 25,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 92,
+   "in_window": 74,
+   "unseen": 74,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 48,
+   "in_window": 42,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 18,
+   "in_window": 18,
+   "unseen": 18,
+   "sent": 18,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 51,
+   "in_window": 51,
+   "unseen": 49,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 11,
+   "in_window": 11,
+   "unseen": 11,
+   "sent": 11,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 11,
+   "in_window": 11,
+   "unseen": 11,
+   "sent": 11,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 40862,
+  "completion_tokens": 3407,
+  "cost": 0.005449,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8217,
+    "completion_tokens": 592
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7884,
+    "completion_tokens": 592
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 8698,
+    "completion_tokens": 634
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 4942,
+    "completion_tokens": 630
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 6017,
+    "completion_tokens": 665
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5104,
+    "completion_tokens": 294
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 103,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    2,
+    1,
+    3,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 16,
+    "AP": 25,
+    "BBC": 22,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 10
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "AP": 3,
+    "BBC": 1,
+    "PBS NewsHour": 3,
+    "NPR": 3
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Show",
+     "Inside Some of the Least Regulated Schools in the Country",
+     "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Wo"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 88,
+   "picks": 15,
+   "position_quintiles": [
+    9,
+    1,
+    4,
+    0,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 14,
+    "AP": 14,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 9,
+    "Guardian": 1,
+    "BBC": 3,
+    "AP": 1,
+    "Reuters": 1
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    6,
+    1,
+    1,
+    1
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 16
+   },
+   "by_source_picks": {
+    "HDN": 6,
+    "BBC Türkçe": 5,
+    "Cumhuriyet": 2,
+    "T24": 1,
+    "Now TV": 1
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "Yılda 500 bin ton atığı enerjiye dönüştürecekler: Dev tesis için izin çıktı",
+     "Trump'tan Epstein dosyaları için rest: \"Defalarca veto edeceğim\"",
+     "Piknikçilerin bulduğu kafatası 7 aylık cinayeti ortaya çıkardı"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 73,
+   "picks": 15,
+   "position_quintiles": [
+    8,
+    0,
+    2,
+    4,
+    1
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 24,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 8,
+    "WSB-TV": 2,
+    "GPB": 5
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "opinion": {
+   "candidates": 88,
+   "picks": 15,
+   "position_quintiles": [
+    9,
+    2,
+    2,
+    1,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 18,
+    "BBC": 25,
+    "T24": 11,
+    "AJC": 4,
+    "Sözcü": 10
+   },
+   "by_source_picks": {
+    "NYT": 9,
+    "NPR": 2,
+    "BBC": 2,
+    "T24": 2
+   },
+   "zero_pick_sources": {
+    "AJC": [
+     "Voting machine controversy, Kemp's judges, ICE resolution",
+     "Buddy Carter - Sharecropper, mill worker, congressman: American Dream over three generatio",
+     "Appling County completes 15-0 season with first state championship"
+    ],
+    "Sözcü": [
+     "Güncel haberler, Tüm Haberler - Sözcü",
+     "Schengen’de sistem hatası: Para cezası var",
+     "Odaklanma ve hafıza sorunlarına yönelik Menaphenol Antalya’da tanıtıldı"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 8,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 75,
+  "groups": 51,
+  "size_histogram": {
+   "1": 39,
+   "2": 6,
+   "3": 3,
+   "4": 2,
+   "7": 1
+  },
+  "auto_merged": [
+   {
+    "similarity": 0.42,
+    "a": "NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+    "b": "NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override"
+   },
+   {
+    "similarity": 0.42,
+    "a": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+    "b": "AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con"
+   }
+  ],
+  "weak_links": [
+   {
+    "cluster": "cluster-44",
+    "cluster_size": 3,
+    "similarity": 0.01,
+    "source": "BBC Türkçe",
+    "section": "turkey",
+    "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?"
+   },
+   {
+    "cluster": "cluster-44",
+    "cluster_size": 3,
+    "similarity": 0.03,
+    "source": "T24",
+    "section": "turkey",
+    "title": "CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?"
+   },
+   {
+    "cluster": "cluster-44",
+    "cluster_size": 3,
+    "similarity": 0.03,
+    "source": "HDN",
+    "section": "turkey",
+    "title": "F-35 supply process to run alongside S-400 transfer: Ministry"
+   }
+  ],
+  "cross_section": [],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-9",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law"
+     },
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override"
+     },
+     {
+      "source": "AJC",
+      "section": "us-politics",
+      "title": "Trump vetoes bill requiring release of more of the Jeffrey Epstein files"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-4",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-16",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "AP report: New York attorney general is investigating Nvidia"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "The New York attorney general is investigating Nvidia, a source tells AP"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "How the Ebola Response Collapsed in This Congolese Town"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-23",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-27",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-29",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-38",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?"
+     },
+     {
+      "source": "Now TV",
+      "section": "turkey",
+      "title": "Sanayicinin \"Made in EU\" endişesi... 17 Aralık 2026 Zafer Söken ile İlk Bakış"
+     },
+     {
+      "source": "Cumhuriyet",
+      "section": "turkey",
+      "title": "YENİ Partili Tan'dan 'Made in Europe' değerlendirmesi: 'Stratejik bir kırılma riski'"
+     },
+     {
+      "source": "Cumhuriyet",
+      "section": "turkey",
+      "title": "‘Made in Europe’ kararına Özgür Çelik’ten tepki: ‘Ekonomik güvensizlik ve hukuksuzluğun sonucu’"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-44",
+    "members": [
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "F-35 supply process to run alongside S-400 transfer: Ministry"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-52",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Brian Kemp is close to breaking the record for most judges appointed"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Gov. Brian Kemp moves to fill key state posts before Democrats take power"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-68",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Netanyahu Lost. Who Won?"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "The Unlikely Coalition and Wild Deals That Beat Netanyahu"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.32,
+    "a": "NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override",
+    "b": "BBC: What's in the new Epstein bill and why is Trump trying to block it?"
+   },
+   {
+    "similarity": 0.28,
+    "a": "NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+    "b": "BBC: What's in the new Epstein bill and why is Trump trying to block it?"
+   },
+   {
+    "similarity": 0.28,
+    "a": "AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill",
+    "b": "GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override"
+   },
+   {
+    "similarity": 0.25,
+    "a": "GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's",
+    "b": "GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override"
+   },
+   {
+    "similarity": 0.24,
+    "a": "AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill",
+    "b": "AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con"
+   },
+   {
+    "similarity": 0.23,
+    "a": "PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S",
+    "b": "GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override"
+   },
+   {
+    "similarity": 0.23,
+    "a": "AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill",
+    "b": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him"
+   },
+   {
+    "similarity": 0.22,
+    "a": "AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill",
+    "b": "NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override"
+   },
+   {
+    "similarity": 0.22,
+    "a": "NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vot",
+    "b": "GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override"
+   },
+   {
+    "similarity": 0.22,
+    "a": "AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files",
+    "b": "BBC: What's in the new Epstein bill and why is Trump trying to block it?"
+   },
+   {
+    "similarity": 0.21,
+    "a": "AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill",
+    "b": "NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law"
+   },
+   {
+    "similarity": 0.2,
+    "a": "GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override",
+    "b": "NPR: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "title": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "score": 9,
+   "star": true,
+   "age_hours": 11.5,
+   "summary": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 0.1,
+   "summary": "Trump vetoed the Epstein files bill, but lawmakers vowed to swiftly override his decision, sending the matter to the Senate."
+  },
+  {
+   "section": "us-politics",
+   "source": "GPB",
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHFZajVjcGppUHF4TVJ6QUM4Nmt6YjdBX1U2N0dfa205VkRGY1BkRXI0T2JjY1d4dnBERmtsYTZzYlNEaV94VzVFRURWVVdXeGZPVW1TWGdFYmtReDVTQ1hnVGpwdERTUXdoRHQ3RktUMzRNT3cwdC05NTZvLWl2aENrRWlqekFkWDJpNm1RTC1TRy1Kb0wzcXhNM0ZIVkZUWGIyM0psdk44REllNjlsNW9sOA?oc=5",
+   "score": 9,
+   "star": false,
+   "age_hours": 1.0,
+   "summary": "Trump vetoes Epstein bill; SCOTUS to hear DOJ's appeal of E. Jean Carroll's case."
+  },
+  {
+   "section": "us-politics",
+   "source": "AJC",
+   "title": "Trump allies who secretly accessed voting machines largely went unpunished",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGUxd0VIMHZGVFBNNjJTcnp2ZGdfc1JTR3lWNmVLMDFSeC1pUS1URVBvc0RSaG1wb1d3UjZ2bC1BVXpMYVJKU0syTG8wSzZXQzVBNDJ2VzN0UU9IYjJSNkQ1T0RCd2UyQ0ExS1V0d2VjVWpQVi0zbzNwTGxnM1pZRE5B?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "Trump allies who secretly accessed voting machines largely went unpunished."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+   "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.9,
+   "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "AP report: New York attorney general is investigating Nvidia",
+   "link": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
+   "score": 7,
+   "star": false,
+   "age_hours": 20.1,
+   "summary": "AP report: New York attorney general is investigating Nvidia."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+   "link": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 1.8,
+   "summary": "Ebola outbreak in Congo threatens major city Kinshasa as health officials race to stop the virus's spread."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "First ever climate loss and damage funds handed to five countries",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.3,
+   "summary": "The first climate loss and damage funds have been allocated to five countries: Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.7,
+   "summary": "Iran uses billions in gold to evade US sanctions, with its central bank and military financiers importing the precious metal."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 10.5,
+   "summary": "India and the EU signed a landmark trade deal, opening markets and reshaping ties amid global tariff concerns."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "The Resurgence of Hamas",
+   "link": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 11.2,
+   "summary": "Despite heavy losses, Hamas remains intent on proving its power in Gaza after more than three years of war."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Iran War Pushed Global Coal Use to a Record High",
+   "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 10.9,
+   "summary": "Iran war disruptions reversed a projected decline in global coal demand, pushing it to a record high."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor",
+   "link": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 24.7,
+   "summary": "New expert reports suggest Ogün Samast may not have been the sole perpetrator in the Hrant Dink murder."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Questions on İmamoğlu’s diploma sent to Belgium",
+   "link": "https://www.hurriyetdailynews.com/questions-on-imamoglus-diploma-sent-to-belgium-230689",
+   "score": 9,
+   "star": false,
+   "age_hours": 3.9,
+   "summary": "Prosecutors requested judicial assistance from Belgium regarding Istanbul Mayor İmamoğlu's university diploma."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?",
+   "link": "https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.6,
+   "summary": "Turkey faces a negative outlook regarding the EU's 'Made in EU' industrial policy, potentially impacting its trade."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "AB neden Opet'i Rusya yaptırımları listesine aldı?",
+   "link": "https://www.bbc.com/turkce/articles/c9vg22m402dlo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.1,
+   "summary": "The EU included two Turkish companies, Opet and Turkis Enerji, in its 22nd sanctions package against Russia."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Audi bringing $4 billion manufacturing plant, thousands of jobs to Georgia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWXllYXI4T0N6NFhmRFg2M3R1d2ZfT0NPdFhYaUpmLXg2bkd6MWJhYjR6R3NFMVQzV1Nid0ItNTdRSDNhVFdncHgwUlk0NDNqUEdFbTdpZWZIX0VSOWFmV2g5SFNNRVEtV0NyU2dlWmhjN0xLT0U3ZExMTm1UcnJsSUsxTzJMVTBnS3FoNW00amtRSHlyekd3YnJxNzYzNlY5N1h6OUlZX0Z3S1dnQzdjYlNrNFhqektUUUdCMEJkejV0d1Z0ekHSAdoBQVVfeXFMUDRocXRBazN3NkhESFk4TGY5dkwyWHljZWhLb25BQ051ak9CeW1HdVhEVkFOaFcteTFFYTlnNlY3MWpEWVU5eGREbEVxa3ktTlByV0RlNlI5NnNwTWlvNkhIREpNMnhKTjRuNWY0bUVHNGZnXy1fUTBubzFTZU9oRkljT2RCRDZOM3NWODU1WEZJVzJLb2pEM0RjWjhDTEZ4ekxvOFpMTmZ2cldrZUc3N3NMRTJ5YjJjTE5CRnBrOUFqNF96RHhqSS15SzQwQ1U1cXBzdjJ3MUFWU3c?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 15.8,
+   "summary": "Audi bringing $4 billion manufacturing plant and thousands of jobs to Georgia."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Aggressive search for new deportation officers hits GSP",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzSkstRTlwMXNPVGFlUHBNTGpsS09Fby1BZEVjWXVzbmdsZWp1Y1E4TzdEUnJnSGk5cGtvSVN1aE4zclNoRHVTZTRFQ09zaEhEbi1CMzNnbVdSWUItUEprRm5TVGZLUWEyRVhhZA?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "Aggressive search for new deportation officers hits GSP."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Google chips in $1.5M to the state's timber industry, down $30B since mill closures",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnRjbnRPaTQ0Q1J4LW8ySlBvUWhYTUZoWkNPZlNMc0N1SlhMNGQ5ZEQ2NGpPc09yZVpLT2VXTzBrSTNLaUdBNGlNTkdycTNXNERkQXdNcmxnU3NibUpiNll1QW51Uks4dzZLcDktN0VKeVRzTk9tMnBvRFBrLXFOdy1QT3Y3cFlKUWppUVhsTWYzZG1yWUJTb29NWE1sRTJFVGZQTFJoMzE?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 0.6,
+   "summary": "Google chips in $1.5M to the state's timber industry, down $30B since mill closures."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Brian Kemp is close to breaking the record for most judges appointed",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmJ4c2pIQ0FZVmpKTU1ZQzN4dnpoNHJmNGk4U0VOY3l3T3V1aWpFMlJyd0otU1htdUpZYlJRT3hMTzluVS1uajNLakJ1WE94cElRUDVuUm9OT1hoRWRVSHBfQWZOZktEVE83WG5JT0NBek1hbHFmMndQQk5jNlg3WEFHMWZOb0tHc2x4UlZBYmNGYUdwUTg2cG5RMWk3SkNTZWdiZg?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "Brian Kemp is close to breaking the record for most judges appointed."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "AİHM, 'cezaevinde mektup engeli' kararında Türkiye'yi mahkûm etti: George Orwell alıntısı da sansürlenmiş!",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSG1xWmhKQkN0SWpWTWplMXFBd3k2WTZfMWt6cE1VWmZfcGszZmgyQkxIUXZZT0tSWTRtQUpOb0JDU2stLW5sSWdPWnYyWmZfakZXdGU0S2VRZEdJOVoza1VEWlEzR1FOcWpEeGt5cDJqeVl3SVYxOERMUFRJbU9CVkdseXg5VmNMOFVpTzU3eDJmanUwNjlfZG82V3JnMElHWmthb0dvRlAzQUdsNjlnRkN2QnQ4V3NhUE1DVThucTZQbE56ci1FQkZuUWlkUQ?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 3.9,
+   "summary": "European Court of Human Rights ruled against Turkey regarding prison letter censorship, noting even a George Orwell quote was censored."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Democrats Have a Model for What to Do Now. They Should Use It.",
+   "link": "https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 21.6,
+   "summary": "Democrats are advised to relearn the patient art of legislating to achieve their goals."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "BBC lawyers to question Trump under oath next month in defamation case",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbk9FMlNubVJUWEZVWGtNWjR3Qmszcl9nbnFJLXNuTnFHLUprZktIWlI0T1dLSDBsTWRhMWJHM1E5YXhDcVdTVERzNjhQUlNBQUZxaXZhal95LVJzdVZqTC1VNEdlRFkyM3ItXy15WjNsalA3TGQxQWR3TDVyVzcydGE3TW5rb2JfMlREeQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 42.3,
+   "summary": "BBC lawyers will question Trump under oath next month in a defamation case."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Trump administration change allows guns inside US national parks facilities",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meGVvMHpQS29fX0lObk5kWXVELTZZbktmQTVPVDlaU3ZOT3A1RHFKQWV4MFV5d05LNEpBMlJjRTU3YXZYQXhpNC03WHNLLWdkcG5hMmNwNjN2bm8?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 14.6,
+   "summary": "A Trump administration change allows guns inside US national parks facilities."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Josh Hawley: Republicans Need to Change Course",
+   "link": "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.3,
+   "summary": "Josh Hawley argues Republicans must recalibrate priorities to regain a path to the majority."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-17T16:54:10.681459+00:00",
+ "seconds": 21.8
+}
