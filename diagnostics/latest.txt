@@ -1,187 +1,202 @@
-DIGEST RUN 2026-12-17T16:53:48.869427+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.8s
-note: candidates_after_dedupe = 449
+DIGEST RUN 2026-12-17T20:08:18.403511+00:00  status=ok  model=google/gemini-2.5-flash-lite  23.7s
+note: candidates_after_dedupe = 458
 
-USAGE: 6 calls, 40,862 tokens in, 3,407 out, cost $0.0054
-   cluster                     1 calls     5,104 in     294 out
-   selection:atlanta           1 calls     4,942 in     630 out
-   selection:global            1 calls     7,884 in     592 out
-   selection:opinion           1 calls     6,017 in     665 out
-   selection:turkey            1 calls     8,698 in     634 out
-   selection:us-politics       1 calls     8,217 in     592 out
+USAGE: 6 calls, 41,180 tokens in, 3,312 out, cost $0.0054
+   cluster                     1 calls     4,850 in     288 out
+   selection:atlanta           1 calls     4,833 in     465 out
+   selection:global            1 calls     7,870 in     636 out
+   selection:opinion           1 calls     5,850 in     657 out
+   selection:turkey            1 calls     9,374 in     589 out
+   selection:us-politics       1 calls     8,403 in     677 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics    103    15     10        6/6  quota reached
-  global          88    15      8        6/6  quota reached
-  turkey          97    15     10        4/4  quota reached
-  atlanta         73    15      9        4/4  quota reached
-  opinion         88    15     14        5/5  quota reached
+  us-politics    105    15      4        4/6  ran out of events
+  global          89    15      9        6/6  quota reached (1 events already taken by an earlier section)
+  turkey         105    15     13        4/4  quota reached (1 events already taken by an earlier section)
+  atlanta         72    14      9        4/4  quota reached
+  opinion         87    15     15        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   40%  13%   7%  20%  20%
-  global        60%   7%  27%   0%   7%   <- front-loaded: possible position bias
-  turkey        40%  40%   7%   7%   7%   <- front-loaded: possible position bias
-  atlanta       53%   0%  13%  27%   7%
-  opinion       60%  13%  13%   7%   7%   <- front-loaded: possible position bias
+  us-politics   20%  13%   7%  40%  20%
+  global        47%  20%  13%   7%  13%   <- front-loaded: possible position bias
+  turkey        67%  20%   7%   7%   0%   <- front-loaded: possible position bias
+  atlanta       50%  21%  14%  14%   0%   <- front-loaded: possible position bias
+  opinion       20%  33%   7%  20%  20%
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   8 ->   2
-  atlanta      GPB             25 ->   5 ->   1
-  atlanta      WSB-TV          25 ->   2 ->   1
+  atlanta      AJC             25 ->  10 ->   2
+  atlanta      GPB             25 ->   1 ->   0
+  atlanta      WSB-TV          25 ->   3 ->   2
   global       AP              25 ->   1 ->   0
-  global       BBC             20 ->   3 ->   2
-  global       Guardian        20 ->   1 ->   0
-  global       NYT             15 ->   9 ->   4
-  global       Reuters         25 ->   1 ->   0
-  opinion      AJC             25 ->   0 ->   0   <- zero picks
-  opinion      BBC             25 ->   2 ->   1
-  opinion      NPR             18 ->   2 ->   1
-  opinion      NYT             20 ->   9 ->   2
-  opinion      Sözcü           11 ->   0 ->   0   <- zero picks
-  opinion      T24             11 ->   2 ->   1
-  turkey       BBC Türkçe      12 ->   5 ->   3
-  turkey       Cumhuriyet      12 ->   2 ->   0
-  turkey       HDN             20 ->   6 ->   1
-  turkey       Now TV          25 ->   1 ->   0
+  global       BBC             20 ->   1 ->   0
+  global       Guardian        20 ->   5 ->   2
+  global       NYT             15 ->   5 ->   3
+  global       Reuters         25 ->   3 ->   1
+  opinion      AJC             25 ->   2 ->   1
+  opinion      BBC             25 ->   0 ->   0   <- zero picks
+  opinion      NPR             17 ->   5 ->   1
+  opinion      NYT             20 ->   4 ->   1
+  opinion      Sözcü           11 ->   1 ->   1
+  opinion      T24             10 ->   3 ->   1
+  turkey       BBC Türkçe      12 ->   4 ->   2
+  turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
+  turkey       HDN             20 ->   9 ->   1
+  turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   1 ->   0
+  turkey       T24             25 ->   2 ->   1
   us-politics  AJC              0 ->   0 ->   1
   us-politics  AP              25 ->   3 ->   0
-  us-politics  BBC             22 ->   1 ->   1
-  us-politics  GPB              0 ->   0 ->   1
-  us-politics  NPR             10 ->   3 ->   1
-  us-politics  NYT             25 ->   5 ->   1
-  us-politics  PBS NewsHour    20 ->   3 ->   1
-  us-politics  ProPublica      10 ->   0 ->   0   <- zero picks
+  us-politics  BBC             21 ->   1 ->   0
+  us-politics  NPR              9 ->   3 ->   1
+  us-politics  NYT             25 ->   2 ->   2
+  us-politics  PBS NewsHour    19 ->   6 ->   0
+  us-politics  ProPublica      12 ->   0 ->   0   <- zero picks
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
   us-politics | ProPublica
+      European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions
+      Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Scien
       DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Show
-      Inside Some of the Least Regulated Schools in the Country
-      The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Wo
+  turkey | Cumhuriyet
+      Iğdır’da işçilerin kaldığı konteynerde yangın
+      Sivas'ta taşımalı eğitime ve köy okullarında eğitime bir gün ara verildi
+      Haber alınamıyordu: 60 yaşındaki erkek evinde ölü bulundu
   turkey | Sözcü
-      Yılda 500 bin ton atığı enerjiye dönüştürecekler: Dev tesis için izin çıktı
-      Trump'tan Epstein dosyaları için rest: "Defalarca veto edeceğim"
-      Piknikçilerin bulduğu kafatası 7 aylık cinayeti ortaya çıkardı
-  opinion | AJC
-      Voting machine controversy, Kemp's judges, ICE resolution
-      Buddy Carter - Sharecropper, mill worker, congressman: American Dream over three generatio
-      Appling County completes 15-0 season with first state championship
-  opinion | Sözcü
-      Güncel haberler, Tüm Haberler - Sözcü
-      Schengen’de sistem hatası: Para cezası var
-      Odaklanma ve hafıza sorunlarına yönelik Menaphenol Antalya’da tanıtıldı
+      Kırıkkale'de tartışma bıçaklı kavgaya dönüştü: 2 yaralı
+      Eyüpsultan’da 2 katlı gecekondu alev alev yandı
+      40 dönümlük arazinin işini 470 metrekareye sığdırdılar: Yılda 50 ton çilek hedefliyorlar
+  turkey | Now TV
+      Ömür Usta - 13. Bölüm 1. Fragmanı
+      Ali İhsan Varol ile Kumbara Programı Hangisi sinema için kullanılır: beyaz cam mı, beyaz p
+      Ali İhsan Varol ile Kumbara Programı 60 Bölüm
+  opinion | BBC
+      Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again
+      Football Daily | What’s going to happen in January?
+      Mark Carney
 
 CLUSTERING
-  AI clustering: ok   75 candidates -> 51 groups   sizes {1: 39, 2: 6, 3: 3, 4: 2, 7: 1}
-  response repairs: none
-  auto-merged by similarity: 2
-      0.42  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law  |  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
-      0.42  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him  |  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con
+  AI clustering: ok   74 candidates -> 48 groups   sizes {1: 37, 2: 6, 3: 2, 5: 1, 6: 1, 8: 1}
+  response repairs: {'mixed_news_opinion': 1}
+  auto-merged by similarity: 0
   WEAK LINKS (3): cluster members barely similar to the rest; review for false merges
-      0.01 cluster-44 (size 3) BBC Türkçe: Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?
-      0.03 cluster-44 (size 3) T24: CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?
-      0.03 cluster-44 (size 3) HDN: F-35 supply process to run alongside S-400 transfer: Ministry
-  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
+      0.02 cluster-34 (size 3) BBC Türkçe: Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?
+      0.03 cluster-34 (size 3) T24: CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?
+      0.03 cluster-34 (size 3) HDN: F-35 supply process to run alongside S-400 transfer: Ministry
+  CROSS-SECTION clusters (1): one event seen in several sections; one copy is kept
+      cluster-0 ['global', 'turkey', 'us-politics']
   MULTI-MEMBER clusters:
-      cluster-0 (3)
-          NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
-          PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next
-          AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill. Senate comes next
-      cluster-9 (7)
-          NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
-          GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
+      cluster-0 (8)
+          NPR: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law
+          PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's veto
+          AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto
+          GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law
           NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+          Guardian: Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-b
+          Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval
+          BBC Türkçe: ABD Kongresi Trump'ın vetosunu geçersiz kıldı, Epstein belgelerinin yayınlanması yasalaştı
+      cluster-5 (5)
+          PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next
           PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
           AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override
+          BBC: Watch: Republicans and Democrats slam Trump's Epstein veto
           AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files
-          NYT: Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation
-      cluster-4 (2)
-          GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-          NPR: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-      cluster-16 (2)
-          PBS NewsHour: AP report: New York attorney general is investigating Nvidia
-          AP: The New York attorney general is investigating Nvidia, a source tells AP
-      cluster-20 (2)
-          NYT: Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms
-          NYT: How the Ebola Response Collapsed in This Congolese Town
-      cluster-23 (2)
-          NYT: How Iran Uses Billions in Gold to Evade U.S. Sanctions
-          NYT: The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar
-      cluster-27 (3)
+      cluster-6 (6)
+          NYT: How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules
+          NPR: In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia
+          PBS NewsHour: Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China
+          PBS NewsHour: WATCH: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China
+          PBS NewsHour: WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'
+          AP: Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing
+      cluster-20 (3)
           AP: Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030
           NYT: UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate
           Reuters: UK PM Burnham sets out plan to replace House of Lords with an elected Senate
-      cluster-29 (4)
-          NYT: Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial
-          Guardian: Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
-          BBC: Sara Duterte ousted as Philippines vice-president and banned from politics
-          NYT: Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote
-      cluster-38 (4)
-          BBC Türkçe: 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?
-          Now TV: Sanayicinin "Made in EU" endişesi... 17 Aralık 2026 Zafer Söken ile İlk Bakış
-          Cumhuriyet: YENİ Partili Tan'dan 'Made in Europe' değerlendirmesi: 'Stratejik bir kırılma riski'
-          Cumhuriyet: ‘Made in Europe’ kararına Özgür Çelik’ten tepki: ‘Ekonomik güvensizlik ve hukuksuzluğun sonucu’
-      cluster-44 (3)
+      cluster-21 (2)
+          NYT: Trump Keeps Siding With Russia. Zelensky Is Fed Up.
+          BBC: Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
+      cluster-25 (2)
+          NYT: ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials
+          Guardian: ICC seeks arrest of two Venezuelan officials for crimes against humanity
+      cluster-27 (2)
+          Guardian: Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity
+          Reuters: Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity
+      cluster-34 (3)
           T24: CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?
           BBC Türkçe: Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?
           HDN: F-35 supply process to run alongside S-400 transfer: Ministry
-      cluster-52 (2)
-          AJC: Brian Kemp is close to breaking the record for most judges appointed
-          AJC: Gov. Brian Kemp moves to fill key state posts before Democrats take power
-      cluster-68 (2)
-          NYT: Netanyahu Lost. Who Won?
-          NYT: The Unlikely Coalition and Wild Deals That Beat Netanyahu
-  LEXICAL AUDIT (similar but not merged): 12 shown
-      0.32  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override  |  BBC: What's in the new Epstein bill and why is Trump trying to block it?
-      0.28  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law  |  BBC: What's in the new Epstein bill and why is Trump trying to block it?
-      0.28  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
-      0.25  GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
-      0.24  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con
-      0.23  PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
-      0.23  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
-      0.22  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
-      0.22  NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vot  |  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override
-      0.22  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files  |  BBC: What's in the new Epstein bill and why is Trump trying to block it?
-      0.21  AP: House votes overwhelmingly to override Trump's veto of Epstein transparency bill  |  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
-      0.20  GPB: Trump vetoes Epstein transparency bill, as lawmakers look to override  |  NPR: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's
+      cluster-47 (2)
+          WSB-TV: Atlanta airport’s $500 million parking deck replacement moves closer to approval
+          WSB-TV: Drivers will soon pay to park at new parking deck. Some merchants call it an ‘unnecessary burden’
+      cluster-54 (2)
+          AJC: Carrollton football takes No. 1 spot in ESPN national poll after beating Buford
+          AJC: Carrollton makes a case for national title after taking down mighty Buford
+      cluster-57 (2)
+          AJC: MARTA’s new fare gates have been broken nearly 200 times
+          AJC: Riders applaud (literally) MARTA’s new trains
+  LEXICAL AUDIT (similar but not merged): 23 shown
+      0.33  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override  |  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files
+      0.30  BBC: Watch: Republicans and Democrats slam Trump's Epstein veto  |  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+      0.29  PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's v  |  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
+      0.29  BBC: Watch: Republicans and Democrats slam Trump's Epstein veto  |  Reuters: In extraordinary act of defiance, Republican Congress quickly overrides Trump Ep
+      0.28  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files  |  Guardian: Epstein files bill becomes US law after both chambers of Congress override Trump
+      0.27  GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into  |  PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S
+      0.27  PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's v  |  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files
+      0.24  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him  |  Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without
+      0.24  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him  |  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+      0.24  NPR: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into  |  PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S
+      0.24  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files  |  Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without
+      0.24  BBC: Watch: Republicans and Democrats slam Trump's Epstein veto  |  Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without
+      0.23  PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's v  |  BBC: Watch: Republicans and Democrats slam Trump's Epstein veto
+      0.22  AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s   |  PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S
+      0.22  AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s   |  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con
+      0.22  Reuters: In extraordinary act of defiance, Republican Congress quickly overrides Trump Ep  |  Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without
+      0.22  GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into  |  BBC: Watch: Republicans and Democrats slam Trump's Epstein veto
+      0.21  GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into  |  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
+      0.21  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him  |  Guardian: Epstein files bill becomes US law after both chambers of Congress override Trump
+      0.21  AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s   |  BBC: Watch: Republicans and Democrats slam Trump's Epstein veto
+      0.21  AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s   |  PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him
+      0.21  GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into  |  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con
+      0.20  AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con  |  Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without
 
 SCORES (min / median / max)
-  us-politics   picks 6 / 8 / 9        published 7 / 8.5 / 9
-  global        picks 7 / 7 / 9        published 7 / 8.0 / 9
-  turkey        picks 6 / 8 / 9        published 8 / 8.5 / 9
-  atlanta       picks 6 / 7 / 9        published 6 / 7.0 / 8
-  opinion       picks 6 / 7 / 9        published 6 / 8 / 9
+  us-politics   picks 7 / 8 / 9        published 6 / 8.0 / 8
+  global        picks 6 / 8 / 9        published 6 / 7.5 / 9
+  turkey        picks 5 / 7 / 9        published 5 / 7.0 / 9
+  atlanta       picks 5 / 6.0 / 8      published 6 / 7.0 / 7
+  opinion       picks 6 / 7 / 8        published 6 / 7 / 8
 
-PUBLISHED (25) section | score | age | source | title
- * us-politics    9   11.5h  NPR: House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
-   us-politics    9    0.1h  NYT: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
-   us-politics    9    1.0h  GPB: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
-   us-politics    8    6.9h  AJC: Trump allies who secretly accessed voting machines largely went unpunished
-   us-politics    8    5.9h  BBC: What's in the new Epstein bill and why is Trump trying to block it?
-   us-politics    7   20.1h  PBS NewsHour: AP report: New York attorney general is investigating Nvidia
- * global         9    1.8h  NYT: Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms
-   global         8    0.3h  BBC: First ever climate loss and damage funds handed to five countries
-   global         8    4.7h  NYT: How Iran Uses Billions in Gold to Evade U.S. Sanctions
-   global         8   10.5h  BBC: India and EU sign 'mother of all deals' as Trump reshapes global trade
-   global         8   11.2h  NYT: The Resurgence of Hamas
-   global         7   10.9h  NYT: Iran War Pushed Global Coal Use to a Record High
- * turkey         9   24.7h  BBC Türkçe: Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor
-   turkey         9    3.9h  HDN: Questions on İmamoğlu’s diploma sent to Belgium
-   turkey         8    4.6h  BBC Türkçe: 'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?
-   turkey         8    0.1h  BBC Türkçe: AB neden Opet'i Rusya yaptırımları listesine aldı?
- * atlanta        8   15.8h  WSB-TV: Audi bringing $4 billion manufacturing plant, thousands of jobs to Georgia
-   atlanta        7    6.9h  AJC: Aggressive search for new deportation officers hits GSP
-   atlanta        6    0.6h  GPB: Google chips in $1.5M to the state's timber industry, down $30B since mill closures
-   atlanta        7    6.9h  AJC: Brian Kemp is close to breaking the record for most judges appointed
- * opinion        9    3.9h  T24: AİHM, 'cezaevinde mektup engeli' kararında Türkiye'yi mahkûm etti: George Orwell alıntısı da sansürlenmiş!
-   opinion        8   21.6h  NYT: Democrats Have a Model for What to Do Now. They Should Use It.
-   opinion        7   42.3h  NPR: BBC lawyers to question Trump under oath next month in defamation case
-   opinion        6   14.6h  BBC: Trump administration change allows guns inside US national parks facilities
-   opinion        8    1.3h  NYT: Josh Hawley: Republicans Need to Change Course
+PUBLISHED (23) section | score | age | source | title
+ * us-politics    8    4.0h  NPR: Epstein survivor reacts to Trump's veto of Epstein transparency legislation
+   us-politics    8    4.1h  NYT: How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules
+   us-politics    6    5.1h  AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files
+   us-politics    8    0.9h  NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override
+ * global         9    0.7h  Reuters: In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto
+   global         8    2.6h  NYT: Trump Keeps Siding With Russia. Zelensky Is Fed Up.
+   global         7    2.3h  Guardian: Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity
+   global         8    2.3h  NYT: UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate
+   global         6    0.2h  Guardian: UK mosques warned to stay vigilant after emailed bomb threats
+   global         7    2.6h  NYT: ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials
+ * turkey         9    7.2h  HDN: Özel accuses Erdoğan of conceding national assets over S-400s
+   turkey         8   20.0h  BBC Türkçe: Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?
+   turkey         5    6.9h  T24: CANLI | Ekrem İmamoğlu'nun 'Kürt sorunu' hakkında söyledikleri ne anlama geliyor?
+   turkey         6   12.3h  BBC Türkçe: AB ve Hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı
+ * atlanta        7   16.2h  WSB-TV: Atlanta airport’s $500 million parking deck replacement moves closer to approval
+   atlanta        7   19.6h  AJC: Fulton commissioner wants ICE resolution to protect residents
+   atlanta        7    6.4h  AJC: Gov. Brian Kemp moves to fill key state posts before Democrats take power
+   atlanta        6   21.4h  WSB-TV: Parents sue children’s hospital, alleging delays in treating newborn’s jaundice caused brain damage
+ * opinion        8   23.1h  NYT: Mitch McConnell Ruined the Senate He Adored
+   opinion        8   22.3h  NPR: Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict
+   opinion        7   47.1h  T24: Hakan Okçal | Bulgaristan eski başbakanının düşündüren sözleri
+   opinion        6   39.9h  Sözcü: E-ticaret şirketlerine uygulanacak cezalar artırıldı
+   opinion        6    2.6h  AJC: Rural Georgia funeral director pleads guilty to dead body abandonment
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
-  (none found, or no earlier runs on file)
+  0.45  Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict  |  2026-12-17: Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case
+  0.39  What to Know About Trump’s Epstein Files Veto and a Possible Override  |  2026-12-17: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
+  0.37  What to Know About Trump’s Epstein Files Veto and a Possible Override  |  2026-12-17: House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
+  0.35  Trump vetoes bill requiring release of more of the Jeffrey Epstein files  |  2026-12-17: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
+  0.32  Epstein survivor reacts to Trump's veto of Epstein transparency legislation  |  2026-12-17: House overrides Trump's veto of Epstein transparency bill, setting up Senate vote
 
 FEED PROBLEMS (0)

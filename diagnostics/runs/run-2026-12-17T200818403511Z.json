@@ -1,0 +1,1181 @@
+{
+ "started": "2026-12-17T20:08:18.403511+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 458
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 30,
+   "in_window": 30,
+   "unseen": 29,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 34,
+   "in_window": 34,
+   "unseen": 33,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 22,
+   "in_window": 22,
+   "unseen": 21,
+   "sent": 21,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 19,
+   "sent": 19,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 9,
+   "sent": 9,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 12,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 58,
+   "in_window": 58,
+   "unseen": 52,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 39,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 26,
+   "in_window": 26,
+   "unseen": 24,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 21,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 83,
+   "unseen": 83,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 95,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 97,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 48,
+   "in_window": 40,
+   "unseen": 37,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 18,
+   "in_window": 18,
+   "unseen": 17,
+   "sent": 17,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 57,
+   "in_window": 57,
+   "unseen": 54,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 11,
+   "in_window": 11,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 95,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 11,
+   "in_window": 11,
+   "unseen": 11,
+   "sent": 11,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 41180,
+  "completion_tokens": 3312,
+  "cost": 0.005442799999999999,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8403,
+    "completion_tokens": 677
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7870,
+    "completion_tokens": 636
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9374,
+    "completion_tokens": 589
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 4833,
+    "completion_tokens": 465
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5850,
+    "completion_tokens": 657
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4850,
+    "completion_tokens": 288
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 105,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    2,
+    1,
+    6,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "AP": 25,
+    "BBC": 21,
+    "PBS NewsHour": 19,
+    "NPR": 9,
+    "ProPublica": 12
+   },
+   "by_source_picks": {
+    "NYT": 2,
+    "AP": 3,
+    "BBC": 1,
+    "PBS NewsHour": 6,
+    "NPR": 3
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+     "Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Scien",
+     "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Show"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 89,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    3,
+    2,
+    1,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 13,
+    "AP": 16,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "Guardian": 5,
+    "BBC": 1,
+    "AP": 1,
+    "Reuters": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 105,
+   "picks": 15,
+   "position_quintiles": [
+    10,
+    3,
+    1,
+    1,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 24
+   },
+   "by_source_picks": {
+    "HDN": 9,
+    "BBC Türkçe": 4,
+    "T24": 2
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Iğdır’da işçilerin kaldığı konteynerde yangın",
+     "Sivas'ta taşımalı eğitime ve köy okullarında eğitime bir gün ara verildi",
+     "Haber alınamıyordu: 60 yaşındaki erkek evinde ölü bulundu"
+    ],
+    "Sözcü": [
+     "Kırıkkale'de tartışma bıçaklı kavgaya dönüştü: 2 yaralı",
+     "Eyüpsultan’da 2 katlı gecekondu alev alev yandı",
+     "40 dönümlük arazinin işini 470 metrekareye sığdırdılar: Yılda 50 ton çilek hedefliyorlar"
+    ],
+    "Now TV": [
+     "Ömür Usta - 13. Bölüm 1. Fragmanı",
+     "Ali İhsan Varol ile Kumbara Programı Hangisi sinema için kullanılır: beyaz cam mı, beyaz p",
+     "Ali İhsan Varol ile Kumbara Programı 60 Bölüm"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 72,
+   "picks": 14,
+   "position_quintiles": [
+    7,
+    3,
+    2,
+    2,
+    0
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 23,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 10,
+    "WSB-TV": 3,
+    "GPB": 1
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6.0,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 87,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    5,
+    1,
+    3,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "NPR": 17,
+    "BBC": 25,
+    "T24": 10,
+    "AJC": 6,
+    "Sözcü": 10
+   },
+   "by_source_picks": {
+    "NYT": 4,
+    "NPR": 5,
+    "T24": 3,
+    "AJC": 2,
+    "Sözcü": 1
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+     "Football Daily | What’s going to happen in January?",
+     "Mark Carney"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 8
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 4,
+   "distinct_events": 4,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 15,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 74,
+  "groups": 48,
+  "size_histogram": {
+   "1": 37,
+   "2": 6,
+   "3": 2,
+   "5": 1,
+   "6": 1,
+   "8": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-34",
+    "cluster_size": 3,
+    "similarity": 0.02,
+    "source": "BBC Türkçe",
+    "section": "turkey",
+    "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?"
+   },
+   {
+    "cluster": "cluster-34",
+    "cluster_size": 3,
+    "similarity": 0.03,
+    "source": "T24",
+    "section": "turkey",
+    "title": "CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?"
+   },
+   {
+    "cluster": "cluster-34",
+    "cluster_size": 3,
+    "similarity": 0.03,
+    "source": "HDN",
+    "section": "turkey",
+    "title": "F-35 supply process to run alongside S-400 transfer: Ministry"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "global",
+     "turkey",
+     "us-politics"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Epstein files bill becomes law after Senate and House swiftly override Trump's veto"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto"
+     },
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Epstein files bill becomes US law after both chambers of Congress override Trump’s veto in back-to-b"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "ABD Kongresi Trump'ın vetosunu geçersiz kıldı, Epstein belgelerinin yayınlanması yasalaştı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-5",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Watch: Republicans and Democrats slam Trump's Epstein veto"
+     },
+     {
+      "source": "AJC",
+      "section": "us-politics",
+      "title": "Trump vetoes bill requiring release of more of the Jeffrey Epstein files"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-6",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-21",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up."
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-25",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-27",
+    "members": [
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-34",
+    "members": [
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "CANLI | Trump, Kongre’yi aşarak Türkiye’ye F-35 satabilir mi?"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "F-35 supply process to run alongside S-400 transfer: Ministry"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-47",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Atlanta airport’s $500 million parking deck replacement moves closer to approval"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Drivers will soon pay to park at new parking deck. Some merchants call it an ‘unnecessary burden’"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-54",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Carrollton football takes No. 1 spot in ESPN national poll after beating Buford"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Carrollton makes a case for national title after taking down mighty Buford"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-57",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "MARTA’s new fare gates have been broken nearly 200 times"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Riders applaud (literally) MARTA’s new trains"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.33,
+    "a": "NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override",
+    "b": "AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files"
+   },
+   {
+    "similarity": 0.3,
+    "a": "BBC: Watch: Republicans and Democrats slam Trump's Epstein veto",
+    "b": "NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override"
+   },
+   {
+    "similarity": 0.29,
+    "a": "PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's v",
+    "b": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him"
+   },
+   {
+    "similarity": 0.29,
+    "a": "BBC: Watch: Republicans and Democrats slam Trump's Epstein veto",
+    "b": "Reuters: In extraordinary act of defiance, Republican Congress quickly overrides Trump Ep"
+   },
+   {
+    "similarity": 0.28,
+    "a": "AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files",
+    "b": "Guardian: Epstein files bill becomes US law after both chambers of Congress override Trump"
+   },
+   {
+    "similarity": 0.27,
+    "a": "GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into",
+    "b": "PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S"
+   },
+   {
+    "similarity": 0.27,
+    "a": "PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's v",
+    "b": "AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files"
+   },
+   {
+    "similarity": 0.24,
+    "a": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+    "b": "Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without"
+   },
+   {
+    "similarity": 0.24,
+    "a": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+    "b": "NYT: What to Know About Trump’s Epstein Files Veto and a Possible Override"
+   },
+   {
+    "similarity": 0.24,
+    "a": "NPR: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into",
+    "b": "PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S"
+   },
+   {
+    "similarity": 0.24,
+    "a": "AJC: Trump vetoes bill requiring release of more of the Jeffrey Epstein files",
+    "b": "Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without"
+   },
+   {
+    "similarity": 0.24,
+    "a": "BBC: Watch: Republicans and Democrats slam Trump's Epstein veto",
+    "b": "Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without"
+   },
+   {
+    "similarity": 0.23,
+    "a": "PBS NewsHour: Epstein files bill becomes law after Senate and House swiftly override Trump's v",
+    "b": "BBC: Watch: Republicans and Democrats slam Trump's Epstein veto"
+   },
+   {
+    "similarity": 0.22,
+    "a": "AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s ",
+    "b": "PBS NewsHour: House votes overwhelmingly to override Trump's Epstein transparency bill veto. S"
+   },
+   {
+    "similarity": 0.22,
+    "a": "AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s ",
+    "b": "AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con"
+   },
+   {
+    "similarity": 0.22,
+    "a": "Reuters: In extraordinary act of defiance, Republican Congress quickly overrides Trump Ep",
+    "b": "Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without"
+   },
+   {
+    "similarity": 0.22,
+    "a": "GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into",
+    "b": "BBC: Watch: Republicans and Democrats slam Trump's Epstein veto"
+   },
+   {
+    "similarity": 0.21,
+    "a": "GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into",
+    "b": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him"
+   },
+   {
+    "similarity": 0.21,
+    "a": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+    "b": "Guardian: Epstein files bill becomes US law after both chambers of Congress override Trump"
+   },
+   {
+    "similarity": 0.21,
+    "a": "AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s ",
+    "b": "BBC: Watch: Republicans and Democrats slam Trump's Epstein veto"
+   },
+   {
+    "similarity": 0.21,
+    "a": "AP: Epstein records bill becomes law as a united Congress swiftly overrides Trump’s ",
+    "b": "PBS NewsHour: Trump vetoes 2nd Epstein files bill, daring Congress to override him"
+   },
+   {
+    "similarity": 0.21,
+    "a": "GPB: Congress overwhelmingly overrides Trump veto and passes second Epstein bill into",
+    "b": "AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con"
+   },
+   {
+    "similarity": 0.2,
+    "a": "AP: Trump vetoes Epstein files bill, rejecting calls for transparency and daring Con",
+    "b": "Guardian: US House and Senate override Trump’s veto of Epstein bill to make it law without"
+   }
+  ]
+ },
+ "repairs": {
+  "mixed_news_opinion": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+   "score": 8,
+   "star": true,
+   "age_hours": 4.0,
+   "summary": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.1,
+   "summary": "Nvidia's lobbying campaign significantly altered Trump administration export control policies regarding AI."
+  },
+  {
+   "section": "us-politics",
+   "source": "AJC",
+   "title": "Trump vetoes bill requiring release of more of the Jeffrey Epstein files",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDR4b3NEY25mWHdta1VEMFdBd3lfZVdmODF6VHlGMUpJSGZqV21wM2s5TjkzZ1drTnY4ZHk3djVOLXYwc0VqM2FqLUZWQWVCZENlZW1tREdKWjhLckQweU9mVS1nSU0xVWJRTlBKYmtfZUI5cVBQQVEyRlJGWWI2emV0N0o0cXdLYXMxX19GUGRyanBKQnNoU1BHYzRnaFozRVRLcnBpY0JvTnRLcDYzZEd4WGJEQWtuY0szeW9KTzRhakZfY3FLSQ?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 5.1,
+   "summary": "Trump vetoes bill requiring release of more Jeffrey Epstein files."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.9,
+   "summary": "House and Senate voted to override President Trump’s decision to block the release of more files on Jeffrey Epstein."
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "title": "In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 0.7,
+   "summary": "Republican Congress quickly overrides Trump's Epstein veto in an extraordinary act of defiance."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+   "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.6,
+   "summary": "Ukrainian President Zelensky calls Trump's claim that Ukraine doesn't want peace 'nonsense'."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+   "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.3,
+   "summary": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity from charges."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+   "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.3,
+   "summary": "UK Prime Minister Andy Burnham vows to abolish the House of Lords and replace it with an elected senate."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+   "score": 6,
+   "star": false,
+   "age_hours": 0.2,
+   "summary": "UK mosques warned to stay vigilant after receiving emailed bomb threats citing US mass shooting attempt."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+   "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.6,
+   "summary": "ICC unseals arrest warrants for two Venezuelan security officials accused of torture and persecution."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Özel accuses Erdoğan of conceding national assets over S-400s",
+   "link": "https://www.hurriyetdailynews.com/ozel-accuses-erdogan-of-conceding-national-assets-over-s-400s-230688",
+   "score": 9,
+   "star": true,
+   "age_hours": 7.2,
+   "summary": "Opposition leader Özgür Özel accuses President Erdoğan of compromising national interests over Russian S-400 systems."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?",
+   "link": "https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 20.0,
+   "summary": "Turkish President Erdoğan's statements after his US visit indicate progress in diplomatic talks regarding the F-35 program."
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "title": "CANLI | Ekrem İmamoğlu'nun 'Kürt sorunu' hakkında söyledikleri ne anlama geliyor?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0pDYjlMaFdCbGRmNjc0QkdjLU5PQ1VUN3FJN01qYi1POTFUZGdmSWZGbE82TE9GMXhMTzloeHd6NU5sYUl4UWJRTUh6eExDa0VXSDVNcjZURHVaY3dNZUtERTZFeDNmTGZrZEc0Q09fR0p4Z3FCVjQtMXJGNnFxU29HbllFYTVIemQwUXZZNkVvM1VZRHFMOER0SUhzaFprM2pNZlkyY3NIQQ?oc=5",
+   "score": 5,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "Live discussion on the implications of Ekrem İmamoğlu's statements regarding the 'Kurdish issue'."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "AB ve Hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı",
+   "link": "https://www.bbc.com/turkce/articles/c65y114jl85vo?at_medium=RSS&at_campaign=rss",
+   "score": 6,
+   "star": false,
+   "age_hours": 12.3,
+   "summary": "EU and India sign a trade agreement after 20 years of negotiations, covering a market of two billion people."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Atlanta airport’s $500 million parking deck replacement moves closer to approval",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ25OX3dNMFRSd0p2X25BOGhJei1SR2lORHpNZjRVT1lBNVY5ZlZPX2kyQmlScDB3WTFQWEFKaVNnV0E4M1dVclZENk1Gb3FnOVJSUzgtX2ZJclNvZTNqWktBYXpzZHJaM0FsVnRPeWU4NTVFUHpMOVFrOWp2M0VrWDFZcmNzMTFiQTlOOTYxT3k2OG03OFF1cHUydjVha1N2QmFEbmZEUXpKek5KSnF3NDVaRUgzVk5ZMkJERXI0Qk14eEtXRFFSS210aGoxU3paY3fSAeYBQVVfeXFMUHBpVjRoY3pvSlBuWWsyMkZJWWJER2tCUkpJZ1JkV2xkb0QxdDBZenlHbmdfZWowWGlOVTZnZGhvMGh6Qi1oOXB6M1Z5UC14REtnUExkd09mREFVWlhpWG5hVjBtT1RBeDBwSUR1c3d3bm14X3M4NHhqcTZvMk1oQ0ZjampudHdobm1maUs4Q3RkRFlxd2YxY0dyakx4djZ1ZVlEMXhER21WQWtBWHBUTVA5ZlJSaE14aVBYdXVtMUJxZEJRWjB6bUdEMjNpSGhBWG1CYXdEOU5WQXc0bmdfcWFKNW15anc?oc=5",
+   "score": 7,
+   "star": true,
+   "age_hours": 16.2,
+   "summary": "Atlanta airport's $500 million parking deck replacement moves closer to approval."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Fulton commissioner wants ICE resolution to protect residents",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFIxN2dDb0FxVFI3Y0RSdzhfTERKV25FRnFWNC1rQ2l2ZkVRZ1Vfdnk4c1RjUzRIZkZHWWZYM3Frc3I5bUFQYVVCaFEzOFMxNlM5ei12bC1DOHVhZF84ZU1LdjM2blZZMTNqWnpCMkl0dmRybDFYM0RFb1gyM2xDcDY1X1NwenBnMWpFMUFOLWxmaU0zRDFB?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 19.6,
+   "summary": "Fulton commissioner wants an ICE resolution to protect residents."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Gov. Brian Kemp moves to fill key state posts before Democrats take power",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlBGdGFVZXkxQmRfcWdHNm1USTNEaHZpOXpmR19qVmpoc3ZqZWNKNHFBV3ZsWVM2NXBUNkh4d285QkVSZFVnNmtxTDcwRkZPRGN5UXFEbkh0TnNMSHhJZFJoUnA2MlE1Q2JIWW1TRXVGakdQdEJHeDlHazlEaXdPWi1QM0ljRWVVM2RMT3pfTm1UQVBuT3BreXZmNDdhalFwSGc?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 6.4,
+   "summary": "Gov. Brian Kemp moves to fill key state posts before Democrats take power."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Parents sue children’s hospital, alleging delays in treating newborn’s jaundice caused brain damage",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdFVJX1BtYXEwenpFLV84ME1Vb1REZnNTUnNRNlFuUTZ6Ym05dF9BN1BNNTNEUWFMZmNoT2NwdUVGbXJmbW03U0NlejVYX2oxbm51QlR0T3g5ZUZvamZkNy0yNUF3QlN0Zkp1Q092ODctSnRiUUdYekJ4WndLbGF2aVkwTlJOQ1JRWWpTdkNQanZUb0pIa2dlYmhOXzYtLWNVZGp4RXlySDVaelJ3NVozd3pCWHJxc0N4Y0lZbEtWS054MFFhS3BHWlNKVjREM3NYNmZvWVNhbVBZQ3BEZ3VMVG5qWHFwMHYwR1pYOWxuOVFqeWVo0gGIAkFVX3lxTE1nQnZWV0JaUXdxc3FERWpfOGhIaGt6c3BjeDBDNmtSRjR0el9kUlpaWUIxa0RvSkw2MnFCRk5lelduWmFtQzdVSFVaOXBRTWk3YzBpa0N2dnZTU3R6NDBVaEVkTExFUFhDWnREV3hUU2RRbmgzQ2dFZlFXZHdtTE9aR0Fsc3kxd0xpVF94Uks5eXZXNVhsS1czUGZlZXdBcmJtUW91cGdEZ2RwYlZncjlHVkFPRzU3RnVHc1NEUFhZYkNlVkNEbGVFVUI0YWFFS3J0Z2U4VkhHbHZPSENyQy1pM2RncmpSZGd0bVg4V3VZZ01pY2FnNkx6eFUzNmwtd1RsbEZCVDQ4Wg?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 21.4,
+   "summary": "Parents sue children's hospital alleging delays caused newborn's brain damage."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Mitch McConnell Ruined the Senate He Adored",
+   "link": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 23.1,
+   "summary": "Mitch McConnell is criticized for elevating a particular form of politics focused on power and elections over policy."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GMmNtWng0ZmVFR2VfWWFLQWlQallGTDM3TkVjZGx0NDJmTG1hZTF3NzdkRVc4TnlOM3V2RHg4Z3BiVHRyQjJOYjBzQ1plUWJPRk9vQmdCLWc?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 22.3,
+   "summary": "The Supreme Court will hear Trump's appeal of the E. Jean Carroll defamation verdict."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Hakan Okçal | Bulgaristan eski başbakanının düşündüren sözleri",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1dlUUhwSW03Z09BM3N6dmEyRHZtWUdMZ1dDbmJHcE1xM3Y4NEZneG1zU01FZlE1a3Z4THVPU0NzX25uelhvdEFoTFpfMnhPMTcwdXRSYTgzMGt4NjllS3NzaTMwaUdLTU1sQzA2VUFIZXlTR1BXcURtV3V3MFVaT3NITEVIN2t1LUE5ZnM1ZEtBVmNTcVd1Z0ZB?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 47.1,
+   "summary": "Hakan Okçal discusses thought-provoking statements by a former Bulgarian prime minister."
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "title": "E-ticaret şirketlerine uygulanacak cezalar artırıldı",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYS14NEZIYjZEMVYzZjgxNXh2ZU1vb1lvWG56Y19YM3pUeFJva0YxSXBQRkIyOFZkN1RDTEcyelhPMlJ6eW53YklKTzhIa3BLbEFjbVJZZDNDS1hYZW1saC13cEs5WUtYdzNSMHZja1RYVlVXNkRFTTRveGlmeW9TUmVuMTB2RVpTX0loX0FMY1dVYl9NZHNXS2dHaw?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 39.9,
+   "summary": "Penalties to be applied to e-commerce companies have been increased."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Rural Georgia funeral director pleads guilty to dead body abandonment",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQXdwYUJiaVZFbVVVZUdYZ1hKQVJ5ZUxhSGZzTmt6S19wbjlFcTdMLXhja2xlVFpJNmFCX2pVQzVULUJUS0R4UGttRHI1Sy11ZHVpUkIyS0RseXNGVmppei1rd0FWWDZWaGJ2MzNPZGJpVWRXLUVOTDRybngzMWUxV1ViTTdwaTMwQVlsSEFLeWpMZHNLTTZuVzB1X2p6TFNPOFB3?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 2.6,
+   "summary": "A rural Georgia funeral director pleaded guilty to abandoning a dead body."
+  }
+ ],
+ "repeats": [
+  {
+   "similarity": 0.45,
+   "today": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+   "earlier": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "earlier_date": "2026-12-17"
+  },
+  {
+   "similarity": 0.39,
+   "today": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+   "earlier": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "earlier_date": "2026-12-17"
+  },
+  {
+   "similarity": 0.37,
+   "today": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+   "earlier": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
+   "earlier_date": "2026-12-17"
+  },
+  {
+   "similarity": 0.35,
+   "today": "Trump vetoes bill requiring release of more of the Jeffrey Epstein files",
+   "earlier": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "earlier_date": "2026-12-17"
+  },
+  {
+   "similarity": 0.32,
+   "today": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+   "earlier": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
+   "earlier_date": "2026-12-17"
+  }
+ ],
+ "finished": "2026-12-17T20:08:42.065231+00:00",
+ "seconds": 23.7
+}
