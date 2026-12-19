@@ -1,0 +1,1069 @@
+{
+ "started": "2026-12-19T15:35:11.179738+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 399
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 29,
+   "in_window": 29,
+   "unseen": 29,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 27,
+   "in_window": 23,
+   "unseen": 22,
+   "sent": 22,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 13,
+   "unseen": 13,
+   "sent": 13,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 57,
+   "in_window": 55,
+   "unseen": 48,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 40,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 25,
+   "in_window": 25,
+   "unseen": 25,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:3d+site:reuters.com&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 14,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 69,
+   "unseen": 69,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 94,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 97,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 44,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 18,
+   "in_window": 18,
+   "unseen": 17,
+   "sent": 17,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 59,
+   "in_window": 59,
+   "unseen": 58,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 5,
+   "in_window": 5,
+   "unseen": 4,
+   "sent": 4,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 94,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 38403,
+  "completion_tokens": 3254,
+  "cost": 0.0051419,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 7413,
+    "completion_tokens": 609
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7266,
+    "completion_tokens": 676
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9300,
+    "completion_tokens": 591
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5269,
+    "completion_tokens": 506
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 4266,
+    "completion_tokens": 580
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4889,
+    "completion_tokens": 292
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 85,
+   "picks": 15,
+   "position_quintiles": [
+    2,
+    1,
+    6,
+    6,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "BBC": 22,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 13
+   },
+   "by_source_picks": {
+    "NYT": 2,
+    "BBC": 5,
+    "PBS NewsHour": 6,
+    "NPR": 2
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "“We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a",
+     "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+     "The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough."
+    ]
+   },
+   "score_min": 8,
+   "score_median": 9,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 76,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    2,
+    4,
+    1,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 15,
+    "Guardian": 20,
+    "BBC": 16,
+    "AP": 25
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 3,
+    "BBC": 4,
+    "AP": 2
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    14,
+    1,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 24,
+    "Now TV": 17
+   },
+   "by_source_picks": {
+    "HDN": 14,
+    "BBC Türkçe": 1
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Kahvaltı sofralarına farklılık katıyor: İki kişilik Malezya pankeki tarifi",
+     "Alanyaspor'dan Galatasaray maçı öncesi sakatlık açıklaması: Üç oyuncu yok",
+     "MasterChef şampiyonu Sergen Özen'den vergi borcu açıklaması"
+    ],
+    "Sözcü": [
+     "Türkan Şoray, 'Al Yazmalım' kamyonuyla buluştu",
+     "Gülistan Doku soruşturmasında eski vali ile diğer şüphelilerin para trafiği mercek altında",
+     "Yasa dışı üreme hücresi ticareti operasyonu: 44 şüpheliden 3’ü tutuklandı"
+    ],
+    "T24": [
+     "Yargıtay'dan çalışan ebeveynleri ilgilendiren karar: İş yerinde kreş yoksa kıdem tazminatı",
+     "Serdal Adalı: Hasan Arat yönetimini dava etmedik, bazı konularda şikâyette bulunduk",
+     "Arda Turan'a Ukrayna'da büyük ceza!"
+    ],
+    "Now TV": [
+     "Anne Yarısı Dizisi 12 Bölüm",
+     "Yeraltı Dizisi 27 Bölüm",
+     "Kamera Arkası Programı 242 Bölüm"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    3,
+    5,
+    2,
+    1
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 24
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 6,
+    "GPB": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 67,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    3,
+    3,
+    2,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "NPR": 17,
+    "BBC": 25,
+    "T24": 4,
+    "AJC": 2
+   },
+   "by_source_picks": {
+    "NYT": 8,
+    "NPR": 3,
+    "BBC": 3,
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "T24": [
+     "Tiyatrocular Seren Köken ve Yusuf Kısa: \"Oyunu beğenmeyene parası iade\" dedik; isteyen olm",
+     "Mehmet Y. Yılmaz | Herkese benden bir tur daha!",
+     "‘En büyük asker bizim asker’, ama…"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 6,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 2,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 1,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 1,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 75,
+  "groups": 56,
+  "size_histogram": {
+   "1": 46,
+   "2": 8,
+   "5": 1,
+   "8": 1
+  },
+  "auto_merged": [
+   {
+    "similarity": 0.53,
+    "a": "GPB: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentenci",
+    "b": "GPB: Federal judge sentences Luigi Mangione to 35 years in prison"
+   }
+  ],
+  "weak_links": [
+   {
+    "cluster": "cluster-67",
+    "cluster_size": 2,
+    "similarity": 0.0,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Crime and Mass Incarceration Are Shifting for Surprising Reasons"
+   },
+   {
+    "cluster": "cluster-67",
+    "cluster_size": 2,
+    "similarity": 0.0,
+    "source": "NPR",
+    "section": "opinion",
+    "title": "Federal prisons are at a breaking point. The head of the system says he has a plan"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "atlanta",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-21",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "'An astonishing moment' - Congress overrides Trump's veto on Epstein files bill"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Congress pushes back against Trump, overriding his Epstein files veto"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Here's what's next for Trump after the House overrides his Epstein veto"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Moment Senate votes to override Trump's veto of Epstein files bill"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Federal judge sentences Luigi Mangione to 35 years in prison"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-10",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-16",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-21",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Ukraine broadens its EU negotiations in a major symbolic step toward membership"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "EU expands membership talks with Ukraine and Moldova"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-23",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why."
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-37",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Germany’s Left Party picks Turkish-origin lawyer as presidential candidate"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Georgia unemployment payments paused after review finds personal information was accessed"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Georgia unemployment payments paused after ‘unauthorized’ access detected"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-53",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "DeKalb police searching for suspect facing murder charge who escaped Grady"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "‘Armed and dangerous’ DeKalb murder suspect escapes from Grady hospital; $10K reward offered"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-67",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Crime and Mass Incarceration Are Shifting for Surprising Reasons"
+     },
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.3,
+    "a": "NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid",
+    "b": "NPR: Howard Lutnick had a rough week before Congress. What did his testimony reveal?"
+   },
+   {
+    "similarity": 0.29,
+    "a": "NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid",
+    "b": "PBS NewsHour: Brooks and Capehart the political consequences of Trump's Epstein files veto"
+   },
+   {
+    "similarity": 0.27,
+    "a": "NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid",
+    "b": "BBC: Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down"
+   },
+   {
+    "similarity": 0.25,
+    "a": "NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid",
+    "b": "BBC: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal"
+   },
+   {
+    "similarity": 0.24,
+    "a": "BBC: Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+    "b": "GPB: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentenci"
+   },
+   {
+    "similarity": 0.23,
+    "a": "WSB-TV: Atlanta man sentenced to nearly 6 years in prison for stealing millions in COVID",
+    "b": "GPB: Federal judge sentences Luigi Mangione to 35 years in prison"
+   },
+   {
+    "similarity": 0.23,
+    "a": "NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid",
+    "b": "PBS NewsHour: Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China"
+   },
+   {
+    "similarity": 0.23,
+    "a": "GPB: Georgia will have to change makeup of election boards after state Supreme Court ",
+    "b": "AJC: Georgia state House election in hands of South Georgia judge"
+   },
+   {
+    "similarity": 0.22,
+    "a": "BBC: Here's what's next for Trump after the House overrides his Epstein veto",
+    "b": "PBS NewsHour: Trump's defeat over the Epstein files may signal a weakening grip on his own par"
+   },
+   {
+    "similarity": 0.21,
+    "a": "BBC: Moment Senate votes to override Trump's veto of Epstein files bill",
+    "b": "PBS NewsHour: Trump's defeat over the Epstein files may signal a weakening grip on his own par"
+   },
+   {
+    "similarity": 0.21,
+    "a": "PBS NewsHour: Brooks and Capehart the political consequences of Trump's Epstein files veto",
+    "b": "NPR: Howard Lutnick had a rough week before Congress. What did his testimony reveal?"
+   },
+   {
+    "similarity": 0.21,
+    "a": "NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid",
+    "b": "PBS NewsHour: U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Ba"
+   }
+  ]
+ },
+ "repairs": {
+  "mixed_news_opinion": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 20.8,
+   "summary": "Congress overwhelmingly overrode Trump's veto of the Epstein Files Transparency Act, a rare rebuke of the president."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+   "link": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
+   "score": 9,
+   "star": false,
+   "age_hours": 22.1,
+   "summary": "Trump's defeat on the Epstein files veto may signal a weakening grip on his own party, facing more challenges."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 36.9,
+   "summary": "Analysis: Republican loyalty to Trump faces challenges as Congress overrides his Epstein bill veto and grills his secretary."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 2.1,
+   "summary": "Supreme Court memo on Dobbs leak inquiry shows internal battles, pushing prosecutors to limit questions and hire outside counsel."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+   "score": 8,
+   "star": false,
+   "age_hours": 16.0,
+   "summary": "Brooks and Capehart discuss political consequences of Trump's Epstein files veto and Lutnick's testimony."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 61.2,
+   "summary": "Key questions for Commerce Secretary Lutnick regarding Nvidia chips reaching China and the administration's awareness."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+   "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 20.8,
+   "summary": "German states vote to explore banning the far-right AfD party following its electoral success."
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+   "score": 9,
+   "star": false,
+   "age_hours": 17.8,
+   "summary": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.5,
+   "summary": "Romania accuses Russia of attacking three cargo ships in its waters, amid growing concerns over hybrid attacks."
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+   "score": 8,
+   "star": false,
+   "age_hours": 10.6,
+   "summary": "Spy agencies fear Russia may test NATO's boundaries as rhetoric hardens and sabotage campaigns become more brazen."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+   "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 20.7,
+   "summary": "Japan increases military spending to record $410 billion, citing a need to counter China's growing military might."
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "title": "Ukraine broadens its EU negotiations in a major symbolic step toward membership",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl9KajFmbnU1WHU5aElGdC1tN1ZINGNsX3VVbE5tbDhBenBGSy1vbWRlamltTHhuT3RHQ2NaYkQyc3BGenk1Wnk5VzAzN05lcm9mWkp3aTNRM0FGMEFLa2hLSkVKQkJDUDM3RWFRN3ZXQ2R5VmViN21MNjFUREJuRWt0TlhqT05CanRWVi1SaGRLdC16QVZRSm9pMDREZw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 28.8,
+   "summary": "Ukraine broadens EU negotiations, marking a significant symbolic step toward membership."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Turkish Cyprus buries 12 victims 52 years after massacre",
+   "link": "https://www.hurriyetdailynews.com/turkish-cyprus-buries-12-victims-52-years-after-massacre-230736",
+   "score": 9,
+   "star": true,
+   "age_hours": 8.0,
+   "summary": "Turkish Cyprus buries 12 victims, including children, 52 years after a 1974 massacre."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?",
+   "link": "https://www.bbc.com/turkce/articles/cqn700345y3ko?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 7.0,
+   "summary": "Seda Başay Yıldız, a Turkish-origin lawyer fighting racism, is Germany's Left Party presidential candidate."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Georgia Gov.-elect Keisha Lance Bottoms wants to overturn abortion ban, revisit election law",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbENHbkFxNDd4SmwxYkd1a1R0N1AyUWFMQ3NWeE5Gc04tN1g3RklMTk9Dc0FTeDllYWYza0NrenBzUEtaZmRqRHRnanE1eG9SZnN6S0tneEhJVXE3YXI4M0JRRmtmYUo4ZnNIUlRuaUQ0dmlBbFdzbFpabkJPS2dza0g3NXhGeWd6ek9MQ0V0c1U3SGZqazF3Q3FPdlhvUUZZLTUxak1SMURwN1BORjVpNzZtbUtCR0lHODdxZkZ6Unkyc0N1bXhERVFGN0hKVlhUSUNQOFliNWw4WW1ydjFPb3FZMFEtVzJYQ1hOSNIBgAJBVV95cUxQOFhWZlBGRk9qcllOY01lNlFIb1NuUW9NZWgxYmhnNVNFREZBVUN2ZWJ2UVpPd3hGeENJMHhaWmo2OUI3M0ZrcFJ4Wi1MMWlDWkh2VUY0QUhvUWhHZnFER3RTY3psZ091Tnp4NW9abUdCTUdHVFg0eDBYVFFsTlBhcFUyM2xHWVliSTlfSTBSck5uRmhxa2c1Sl9kLTZJa0JNUVNoSmtWaU1lX0U3MW1sMkM3elp0VHVMb0UyenBMWmdqWmM5T2xaQVkxM3pOeG1IWVNxSmQzUlVIZVMxdHJWWHZxTWxyOEV2dlEzUGE2RmkzU0pMTTVSZ0FHb3Z2Rlhf?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 17.7,
+   "summary": "Georgia Gov.-elect Keisha Lance Bottoms wants to overturn abortion ban, revisit election law."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Georgia unemployment payments paused after ‘unauthorized’ access detected",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVHZwMVZnc2VzZ3ItTHVBaFBTRWExeGRYSENGODVIRzdDcXlYZlBMLUZLVy1WYy1QdExieTdvT04za2pBc2dGblNNeERPckhVVGdNZ1dPNlExS3FBNnJBb0I2N3k3Nk9semRJZENFRHFNR19IV2JKbTBkeUpJZl9HQjM3SVN4WXlabktz?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 17.9,
+   "summary": "Georgia unemployment payments paused after review finds personal information was accessed."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjUtTWEzNDdhc1IwZFFwQlE5UTEtUjdnRVdvWEh5TnllRkJ1WHlQSzJvNEhRbGhxV0xxb1E2ejJrZ3NibF9JcUQ4Ylc1eVRVRzkxZXpJZEQ4cTFsNDE0LUdEdGlTdVBoZFR3NGkwTWlneVZUTVBCd1NmTmpVWFZieXR3TEk4UVlQRXFXVXREbGphdU94OU1MUGpJN1VhQnk4UE9OWUp1NGtsNThEc1hFS1hSdVhrUWFGMFBN?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 18.2,
+   "summary": "Georgia will have to change makeup of election boards after state Supreme Court ruling."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Atlanta man sentenced to nearly 6 years in prison for stealing millions in COVID relief funds",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUDdyVFNWcWRTRnJfVGFJRlczSmtmRFVPbG03TldRVFZTUTBjLXpoWFY5QS1DbmxFNUlBV3htdTI4OHloOTJMc0dlVVFqRU93bk5QTTdpYzJpSk04c2U5RHMxZ3lGUGJTOVpWMWk2dUJjbkFHRTRuT0FLSVJKb01kSUpfZ2FLcHVRbzdBR1piN0tKMUdwS284ZWNHRC03THVtLTNBMmtnLW5GWjZvT3lldXd2UmxHek5Mb1J1Q2RSTS1wUFRNR3NpLUtCR3cxQVQ3ZDFzTG5FNHZxd25LVEJqemhFd9IB9wFBVV95cUxOZVUyWXJoR1BMQUJ5aWVFUkV0UklaT01QRXVyd3Z0aC1XUE1XY1JDN1NwVWM5VkZ1UjdnajBFMDNHWUwteGpmUDBMOFhlMWJwaWREMVhrelVfdGpZT0cwamxRN0RTb1FQZXFRcG5pV0JPbjRaR0dRSUpEYU9TdV9sUWtkRlNkd21Cak9FZEpQcnhrbGlXaGR3cEVGSmpSOHg0bTlkVTV4UWFwNnMwRUdfcGVhU0NsMm1fMjk2REtVU3Y4MDB0TkhieWhFQ3dPanp1UzVXbUdCaUdLTWpIQ3N6Ujg5ejZRZVRtc0lSV2FBd3JUMkFsTXVr?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 15.6,
+   "summary": "Atlanta man sentenced to nearly 6 years in prison for stealing millions in COVID relief funds."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "America’s Loss Is the World’s Climate Gain",
+   "link": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 1.2,
+   "summary": "David Wallace-Wells argues US should celebrate China's climate gains, as they benefit the world."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fakcwTXlrakNfaG1PTlFDemw0QURoVVh2QzZjZ2kwc2pPelFaT25ta1dGNXRvazliWUh2aGE5amk1V1NScW9ZU0EwVWFhdU8zZjFCNEY3dWh0ckE?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 22.9,
+   "summary": "The Epstein files bill became law after Congress overrode President Trump's veto, according to BBC."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.6,
+   "summary": "Former employees claim OpenAI and Anthropic prioritized winning over safety, according to NPR."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Bittersweet goodbyes to legacy restaurants in Atlanta",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0UxNDZDVllqNmY1XzZLOHpNQ29tUDZRd1NlWHVadzBoWVdwT25rVkwzYmE5c25FQ1lmM2dleTExOEN2SEw5U3F4dDhvX0Q1X3puLS15NFlGZjJKQjB5aFlnZmE2ZmF1UGhibkJkVERaVEdubExmNjZBeFI1MDBNN3lWUWZFR0F1MkpfQw?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 23.1,
+   "summary": "Bittersweet goodbyes are being said to legacy restaurants in Atlanta, according to the AJC."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent",
+   "link": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 17.0,
+   "summary": "The rise of AI may expose the extent of fraudulent scientific research, according to an opinion piece."
+  }
+ ],
+ "repeats": [
+  {
+   "similarity": 0.45,
+   "today": "Epstein files bill becomes law after Congress overrides Trump veto",
+   "earlier": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "earlier_date": "2026-12-17"
+  },
+  {
+   "similarity": 0.37,
+   "today": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+   "earlier": "In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto",
+   "earlier_date": "2026-12-17"
+  },
+  {
+   "similarity": 0.32,
+   "today": "Epstein files bill becomes law after Congress overrides Trump veto",
+   "earlier": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+   "earlier_date": "2026-12-17"
+  }
+ ],
+ "finished": "2026-12-19T15:35:33.193858+00:00",
+ "seconds": 22.0
+}
