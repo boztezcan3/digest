@@ -1,187 +1,194 @@
-DIGEST RUN 2026-12-19T15:35:11.179738+00:00  status=ok  model=google/gemini-2.5-flash-lite  22.0s
-note: candidates_after_dedupe = 399
+DIGEST RUN 2026-12-22T17:39:51.707112+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.8s
+note: candidates_after_dedupe = 433
 
-USAGE: 6 calls, 38,403 tokens in, 3,254 out, cost $0.0051
-   cluster                     1 calls     4,889 in     292 out
-   selection:atlanta           1 calls     5,269 in     506 out
-   selection:global            1 calls     7,266 in     676 out
-   selection:opinion           1 calls     4,266 in     580 out
-   selection:turkey            1 calls     9,300 in     591 out
-   selection:us-politics       1 calls     7,413 in     609 out
+USAGE: 6 calls, 40,720 tokens in, 3,498 out, cost $0.0055
+   cluster                     1 calls     5,060 in     289 out
+   selection:atlanta           1 calls     4,920 in     629 out
+   selection:global            1 calls     7,855 in     650 out
+   selection:opinion           1 calls     5,486 in     701 out
+   selection:turkey            1 calls     9,274 in     636 out
+   selection:us-politics       1 calls     8,125 in     593 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     85    15      6        6/6  quota reached
-  global          76    15     12        6/6  quota reached
-  turkey          97    15     14        2/4  ran out of events (1 events already taken by an earlier section)
-  atlanta         74    15     12        4/4  quota reached (1 events already taken by an earlier section)
-  opinion         67    15     14        5/5  quota reached
+  us-politics     97    15     11        6/6  quota reached
+  global          90    14     14        6/6  quota reached (2 events already taken by an earlier section)
+  turkey          97    15      5        3/4  ran out of events
+  atlanta         72    15      7        4/4  quota reached
+  opinion         77    15     15        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   13%   7%  40%  40%   0%
-  global        40%  13%  27%   7%  13%
-  turkey        93%   7%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta       27%  20%  33%  13%   7%
-  opinion       40%  20%  20%  13%   7%   <- front-loaded: possible position bias
+  us-politics   27%  13%  20%  33%   7%
+  global        57%   7%  21%   7%   7%   <- front-loaded: possible position bias
+  turkey        80%  20%   0%   0%   0%   <- front-loaded: possible position bias
+  atlanta       33%   7%   7%  13%  40%
+  opinion       33%  20%   0%  33%  13%
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   6 ->   1
-  atlanta      GPB             25 ->   3 ->   1
-  atlanta      WSB-TV          25 ->   6 ->   2
-  global       AP              25 ->   2 ->   2
-  global       BBC             20 ->   4 ->   1
-  global       Guardian        20 ->   3 ->   1
-  global       NYT             15 ->   6 ->   2
-  global       Reuters          0 ->   0 ->   0
+  atlanta      AJC             25 ->   6 ->   3
+  atlanta      GPB             25 ->   7 ->   0
+  atlanta      WSB-TV          25 ->   2 ->   1
+  global       AP              25 ->   0 ->   0   <- zero picks
+  global       BBC             20 ->   3 ->   1
+  global       GPB              0 ->   0 ->   2
+  global       Guardian        20 ->   1 ->   0
+  global       HDN              0 ->   0 ->   1
+  global       NYT             15 ->   8 ->   2
+  global       Reuters         25 ->   2 ->   0
   opinion      AJC             25 ->   1 ->   1
-  opinion      BBC             25 ->   3 ->   1
-  opinion      NPR             17 ->   3 ->   1
-  opinion      NYT             20 ->   8 ->   2
-  opinion      Sözcü            0 ->   0 ->   0
-  opinion      T24              4 ->   0 ->   0
-  turkey       BBC Türkçe      12 ->   1 ->   1
+  opinion      BBC             25 ->   0 ->   0   <- zero picks
+  opinion      NPR              9 ->   3 ->   2
+  opinion      NYT             20 ->   5 ->   1
+  opinion      Sözcü            4 ->   0 ->   0
+  opinion      T24             18 ->   6 ->   1
+  turkey       BBC Türkçe      12 ->   3 ->   3
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->  14 ->   1
+  turkey       HDN             20 ->  12 ->   0
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
   turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP               0 ->   0 ->   0
-  us-politics  BBC             22 ->   5 ->   2
-  us-politics  NPR             10 ->   2 ->   0
-  us-politics  NYT             25 ->   2 ->   2
-  us-politics  PBS NewsHour    20 ->   6 ->   2
-  us-politics  ProPublica      13 ->   0 ->   0   <- zero picks
+  us-politics  AP              25 ->   4 ->   1
+  us-politics  BBC             17 ->   1 ->   0
+  us-politics  GPB              0 ->   0 ->   2
+  us-politics  NPR             10 ->   1 ->   0
+  us-politics  NYT             25 ->   4 ->   2
+  us-politics  PBS NewsHour    20 ->   5 ->   1
+  us-politics  ProPublica       4 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
   us-politics | ProPublica
-      “We’re Not Going to Lose Any Fight”: Inside the Mind of the Border Patrol Agent Who Shot a
-      Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs
-      The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough.
+      Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Mi
+      We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Def
+      We Compiled the Private School Regulations of Every State
+  global | AP
+      Facing AI fears, Trump task force says in new memo it will enforce laws to protect America
+      NFL Scores, News & Stats | Latest Super Bowl News
+      Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the rece
   turkey | Cumhuriyet
-      Kahvaltı sofralarına farklılık katıyor: İki kişilik Malezya pankeki tarifi
-      Alanyaspor'dan Galatasaray maçı öncesi sakatlık açıklaması: Üç oyuncu yok
-      MasterChef şampiyonu Sergen Özen'den vergi borcu açıklaması
+      14 yıllık kaza cinayet çıktı: 4 kişi gözaltına alındı, 1'i tutuklandı
+      Girdiği ortamda hemen fark edilir: En enerjik ve sosyal 5 burç
+      PlayStation tarafında 2027 yılında çıkacak oyunlar arasında en çok ön sipariş alanlar bell
   turkey | Sözcü
-      Türkan Şoray, 'Al Yazmalım' kamyonuyla buluştu
-      Gülistan Doku soruşturmasında eski vali ile diğer şüphelilerin para trafiği mercek altında
-      Yasa dışı üreme hücresi ticareti operasyonu: 44 şüpheliden 3’ü tutuklandı
+      2027 asgari ücrette 3. toplantı sona erdi: Milyonlarca çalışanın gözü çıkacak rakamda
+      Cumhurbaşkanı Erdoğan'dan 'Türkiye sineması' tartışmasına ilişkin yorum
+      Ne tuğla ne çimento: Saman, kil ve gübreyle 100 saatte ev inşa edecekler
   turkey | T24
-      Yargıtay'dan çalışan ebeveynleri ilgilendiren karar: İş yerinde kreş yoksa kıdem tazminatı
-      Serdal Adalı: Hasan Arat yönetimini dava etmedik, bazı konularda şikâyette bulunduk
-      Arda Turan'a Ukrayna'da büyük ceza!
+      ‘Atilla Güner'le Akşam Baskısı’ T24 YouTube kanalında başladı
+      11 Emmy ödüllü The Pitt'ten ilk fragman: Ekranlara dönüş tarihi belli oldu
+      #Hamur işi
   turkey | Now TV
       Anne Yarısı Dizisi 12 Bölüm
-      Yeraltı Dizisi 27 Bölüm
-      Kamera Arkası Programı 242 Bölüm
-  opinion | T24
-      Tiyatrocular Seren Köken ve Yusuf Kısa: "Oyunu beğenmeyene parası iade" dedik; isteyen olm
-      Mehmet Y. Yılmaz | Herkese benden bir tur daha!
-      ‘En büyük asker bizim asker’, ama…
+      Dizi İzle - Acemi Misafir
+      Ömür Usta Dizisi 13 Bölüm
+  opinion | BBC
+      Latin America
+      Radio 1's All Day Breakfast with Greg James | The cast of Jumanji play Unpopular Opinion!
+      Avengers: Doomsday post-credits scene added to all screenings after outcry
+  opinion | Sözcü
+      Kitap fuarı mı LGS’ye hazırlık fuarı mı? - İpek Özbey
+      Güncel haberler, Tüm Haberler - Sözcü
+      Saatlerce emek veriyor! El yapımı kalemleri 10 bin liraya kadar alıcı buluyor
 
 CLUSTERING
-  AI clustering: ok   75 candidates -> 56 groups   sizes {1: 46, 2: 8, 5: 1, 8: 1}
-  response repairs: {'mixed_news_opinion': 1}
-  auto-merged by similarity: 1
-      0.53  GPB: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentenci  |  GPB: Federal judge sentences Luigi Mangione to 35 years in prison
+  AI clustering: ok   74 candidates -> 50 groups   sizes {1: 38, 2: 7, 3: 1, 4: 3, 7: 1}
+  response repairs: none
+  auto-merged by similarity: 0
   WEAK LINKS (2): cluster members barely similar to the rest; review for false merges
-      0.00 cluster-67 (size 2) NYT: Crime and Mass Incarceration Are Shifting for Surprising Reasons
-      0.00 cluster-67 (size 2) NPR: Federal prisons are at a breaking point. The head of the system says he has a plan
+      0.06 cluster-7 (size 2) GPB: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
+      0.06 cluster-7 (size 2) GPB: The legacy of the outgoing Congress? Little legislation and waning power, experts say
   CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-0 ['atlanta', 'us-politics']
-      cluster-21 ['global', 'turkey']
+      cluster-0 ['global', 'us-politics']
+      cluster-6 ['global', 'us-politics']
   MULTI-MEMBER clusters:
-      cluster-0 (8)
-          BBC: 'An astonishing moment' - Congress overrides Trump's veto on Epstein files bill
-          NYT: Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin
-          PBS NewsHour: Congress pushes back against Trump, overriding his Epstein files veto
-          BBC: Here's what's next for Trump after the House overrides his Epstein veto
-          BBC: Moment Senate votes to override Trump's veto of Epstein files bill
-          NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia
-          GPB: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing
-          GPB: Federal judge sentences Luigi Mangione to 35 years in prison
-      cluster-10 (5)
-          NPR: Howard Lutnick had a rough week before Congress. What did his testimony reveal?
-          PBS NewsHour: Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China
-          PBS NewsHour: Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain
-          BBC: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
-          PBS NewsHour: U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says
-      cluster-16 (2)
-          AP: Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea
-          Guardian: Trump tells South Korean president US troops will be pulled unless trade deficit reduced
-      cluster-18 (2)
-          NYT: With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion
-          BBC: Japan approves major defence spending boost in response to 'strong sense of crisis'
-      cluster-21 (2)
-          AP: Ukraine broadens its EU negotiations in a major symbolic step toward membership
-          HDN: EU expands membership talks with Ukraine and Moldova
-      cluster-23 (2)
-          BBC: Chile firefighters and forestry workers get long jail terms for starting deadly blazes
-          NYT: Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.
-      cluster-37 (2)
-          BBC Türkçe: Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?
-          HDN: Germany’s Left Party picks Turkish-origin lawyer as presidential candidate
-      cluster-46 (2)
-          WSB-TV: Georgia unemployment payments paused after review finds personal information was accessed
-          AJC: Georgia unemployment payments paused after ‘unauthorized’ access detected
-      cluster-53 (2)
-          AJC: DeKalb police searching for suspect facing murder charge who escaped Grady
-          WSB-TV: ‘Armed and dangerous’ DeKalb murder suspect escapes from Grady hospital; $10K reward offered
-      cluster-67 (2)
-          NYT: Crime and Mass Incarceration Are Shifting for Surprising Reasons
-          NPR: Federal prisons are at a breaking point. The head of the system says he has a plan
-  LEXICAL AUDIT (similar but not merged): 12 shown
-      0.30  NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid  |  NPR: Howard Lutnick had a rough week before Congress. What did his testimony reveal?
-      0.29  NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid  |  PBS NewsHour: Brooks and Capehart the political consequences of Trump's Epstein files veto
-      0.27  NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid  |  BBC: Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
-      0.25  NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid  |  BBC: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
-      0.24  BBC: Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down  |  GPB: Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentenci
-      0.23  WSB-TV: Atlanta man sentenced to nearly 6 years in prison for stealing millions in COVID  |  GPB: Federal judge sentences Luigi Mangione to 35 years in prison
-      0.23  NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid  |  PBS NewsHour: Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China
-      0.23  GPB: Georgia will have to change makeup of election boards after state Supreme Court   |  AJC: Georgia state House election in hands of South Georgia judge
-      0.22  BBC: Here's what's next for Trump after the House overrides his Epstein veto  |  PBS NewsHour: Trump's defeat over the Epstein files may signal a weakening grip on his own par
-      0.21  BBC: Moment Senate votes to override Trump's veto of Epstein files bill  |  PBS NewsHour: Trump's defeat over the Epstein files may signal a weakening grip on his own par
-      0.21  PBS NewsHour: Brooks and Capehart the political consequences of Trump's Epstein files veto  |  NPR: Howard Lutnick had a rough week before Congress. What did his testimony reveal?
-      0.21  NPR: Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvid  |  PBS NewsHour: U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Ba
+      cluster-0 (7)
+          BBC: China and EU criticise US move to restrict AI chip exports
+          AP: China warns of countermeasures if US proceeds with AI export controls passed by Congress
+          NPR: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill
+          PBS NewsHour: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
+          HDN: US Congress approves tighter curbs on AI chip exports
+          NYT: House Unanimously Votes to Tighten Chip Export Restrictions
+          GPB: China warns of countermeasures if U.S. enacts Congress' AI export controls
+      cluster-6 (3)
+          AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile
+          BBC: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+          Reuters: Ukraine claims first successful FP-7 ballistic missile strike
+      cluster-7 (2)
+          GPB: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
+          GPB: The legacy of the outgoing Congress? Little legislation and waning power, experts say
+      cluster-9 (4)
+          PBS NewsHour: Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump
+          PBS NewsHour: Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks
+          AP: Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks
+          NYT: Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister
+      cluster-20 (4)
+          BBC: Iran blames US for deadly drone strike in Iraq
+          Reuters: Iran says attack that killed Iranians in Iraq will not go unanswered
+          Guardian: Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq
+          HDN: Iran security chief vows revenge for ‘assassinations’
+      cluster-26 (2)
+          NYT: India Bars Foreigners From Protests Deemed Against ‘Interests of the State’
+          BBC: India bans foreigners from joining anti-government protests
+      cluster-28 (2)
+          GPB: North Korean leader Kim calls for further expansion of nuclear forces in 2027
+          HDN: North Korea’s Kim vows to bolster nuclear forces
+      cluster-40 (2)
+          BBC Türkçe: ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi
+          HDN: US Congress backs EastMed bill excluding Türkiye
+      cluster-42 (2)
+          HDN: Prosecutor delivers final opinion, seeks 377 years for İmamoğlu
+          BBC Türkçe: İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?
+      cluster-43 (4)
+          HDN: Turkish business groups warn of ‘Made in Türkiye’ response to EU
+          HDN: Türkiye threatens separate path over EU ‘Made in Europe’ exclusion
+          HDN: EU draft offers opening for Turkish-made vehicles
+          HDN: Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’
+      cluster-47 (2)
+          BBC Türkçe: Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı
+          HDN: Two dead, 11 rescued in Konya building collapse
+      cluster-52 (2)
+          AJC: Georgia unemployment payments back up following cyber breach
+          WSB-TV: Georgia unemployment system back online; how to get your unemployment payments
+  LEXICAL AUDIT (similar but not merged): 4 shown
+      0.25  AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian b  |  NYT: For First Time Since 1940s, Steelworks in Ukrainian City Go Cold
+      0.23  HDN: US Congress approves tighter curbs on AI chip exports  |  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo
+      0.22  NPR: Congress just made it harder to sell Nvidia chips to China. Here's what's in the  |  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo
+      0.21  PBS NewsHour: Congress rushes to tighten AI export controls in aftermath of Nvidia investigati  |  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo
 
 SCORES (min / median / max)
-  us-politics   picks 8 / 9 / 9        published 8 / 8.5 / 9
-  global        picks 6 / 8 / 9        published 8 / 8.5 / 9
-  turkey        picks 6 / 7 / 9        published 7 / 8.0 / 9
-  atlanta       picks 5 / 7 / 8        published 7 / 7.5 / 8
-  opinion       picks 6 / 7 / 9        published 6 / 8 / 9
+  us-politics   picks 5 / 7 / 8        published 6 / 7.0 / 8
+  global        picks 6 / 7.5 / 9      published 6 / 8.0 / 9
+  turkey        picks 6 / 7 / 9        published 7 / 8 / 9
+  atlanta       picks 6 / 7 / 8        published 6 / 6.5 / 7
+  opinion       picks 6 / 7 / 8        published 7 / 7 / 8
 
-PUBLISHED (23) section | score | age | source | title
- * us-politics    9   20.8h  NYT: Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin
-   us-politics    9   22.1h  PBS NewsHour: Trump's defeat over the Epstein files may signal a weakening grip on his own party
-   us-politics    8   36.9h  BBC: Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
-   us-politics    9    2.1h  NYT: Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.
-   us-politics    8   16.0h  PBS NewsHour: Brooks and Capehart the political consequences of Trump's Epstein files veto
-   us-politics    8   61.2h  BBC: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
- * global         9   20.8h  NYT: German States Vote to Explore a Ban on the Far-Right AfD Party
-   global         9   17.8h  AP: Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea
-   global         8    0.5h  BBC: Romania accuses Russia of attacking three cargo ships in Nato country's waters
-   global         8   10.6h  Guardian: Will Russia attack Europe? Spy agencies on what could happen next
-   global         9   20.7h  NYT: With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion
-   global         8   28.8h  AP: Ukraine broadens its EU negotiations in a major symbolic step toward membership
- * turkey         9    8.0h  HDN: Turkish Cyprus buries 12 victims 52 years after massacre
-   turkey         7    7.0h  BBC Türkçe: Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?
- * atlanta        8   17.7h  WSB-TV: Georgia Gov.-elect Keisha Lance Bottoms wants to overturn abortion ban, revisit election law
-   atlanta        8   17.9h  AJC: Georgia unemployment payments paused after ‘unauthorized’ access detected
-   atlanta        7   18.2h  GPB: Georgia will have to change makeup of election boards after state Supreme Court ruling
-   atlanta        7   15.6h  WSB-TV: Atlanta man sentenced to nearly 6 years in prison for stealing millions in COVID relief funds
- * opinion        9    1.2h  NYT: America’s Loss Is the World’s Climate Gain
-   opinion        8   22.9h  BBC: Epstein files bill becomes law after Congress overrides Trump veto
-   opinion        8    5.6h  NPR: Former employees say OpenAI and Anthropic prioritized winning over safety
-   opinion        6   23.1h  AJC: Bittersweet goodbyes to legacy restaurants in Atlanta
-   opinion        8   17.0h  NYT: A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent
+PUBLISHED (24) section | score | age | source | title
+ * us-politics    8   18.6h  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate
+   us-politics    8    0.8h  AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile
+   us-politics    7    3.5h  GPB: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
+   us-politics    7   12.0h  NYT: House Unanimously Votes to Tighten Chip Export Restrictions
+   us-politics    7    4.2h  GPB: Stalled rule at secretive export control office highlights U.S. AI chips dysfunction
+   us-politics    6    2.1h  NYT: Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister
+ * global         9    4.9h  BBC: Iran blames US for deadly drone strike in Iraq
+   global         9    3.4h  NYT: The Billionaire at the Center of Russia’s Weapons Deals With Iran
+   global         8    4.4h  GPB: North Korean leader Kim calls for further expansion of nuclear forces in 2027
+   global         6    6.3h  HDN: Türkiye condemns Houthi attacks on Saudi Arabia
+   global         8    7.6h  NYT: Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?
+   global         7    4.5h  GPB: Australia says criminal groups, not state actors, are behind a wave of cyberattacks
+ * turkey         9   27.3h  BBC Türkçe: ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi
+   turkey         8    4.8h  BBC Türkçe: İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?
+   turkey         7    5.8h  BBC Türkçe: Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı
+ * atlanta        7    3.0h  AJC: Georgia Pathways gets 5-year extension, but no extra federal funding
+   atlanta        6   18.9h  WSB-TV: Officer violated department procedures before murder suspect escaped Grady hospital, police say
+   atlanta        7    4.4h  AJC: Georgia unemployment payments back up following cyber breach
+   atlanta        6    6.7h  AJC: FDA warns Georgia doctor that stem cell treatments violate federal rules
+ * opinion        8   20.7h  T24: Hasan Bülent Kahraman | Bugünün Türkiye’si: Kürt Kışı mı yoksa bir ‘yaz’ mı?
+   opinion        8    4.5h  NYT: The New Anti-Netanyahu Coalition
+   opinion        7   31.7h  NPR: A new generation of conservatives face an uncertain future after Trump
+   opinion        7   20.9h  AJC: Democrats’ first 100-hour to-do list: Medicaid, Iran, tariffs
+   opinion        7   43.3h  NPR: A surge of productivity in the Senate, as unified Republican control of Washington ends
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
-  0.45  Epstein files bill becomes law after Congress overrides Trump veto  |  2026-12-17: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law
-  0.37  Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin  |  2026-12-17: In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto
-  0.32  Epstein files bill becomes law after Congress overrides Trump veto  |  2026-12-17: What to Know About Trump’s Epstein Files Veto and a Possible Override
+  (none found, or no earlier runs on file)
 
-FEED PROBLEMS (3)
-  us-politics | AP: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:apnews.com+US+politics+when:3d&hl=en-US&gl=US&ceid=US:en
-  global | Reuters: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:3d+site:reuters.com&hl=en-US&gl=US&ceid=US:en
-  opinion | Sözcü: 0 items sent (empty, all seen, or out of window)
+FEED PROBLEMS (0)

@@ -1,0 +1,1073 @@
+{
+ "started": "2026-12-22T17:39:51.707112+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 433
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 25,
+   "in_window": 25,
+   "unseen": 25,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 21,
+   "in_window": 17,
+   "unseen": 17,
+   "sent": 17,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 4,
+   "unseen": 4,
+   "sent": 4,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 57,
+   "in_window": 46,
+   "unseen": 46,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 38,
+   "unseen": 38,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 28,
+   "in_window": 27,
+   "unseen": 27,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 82,
+   "in_window": 65,
+   "unseen": 65,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 83,
+   "in_window": 82,
+   "unseen": 82,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 92,
+   "in_window": 81,
+   "unseen": 81,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 34,
+   "unseen": 32,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 9,
+   "in_window": 9,
+   "unseen": 9,
+   "sent": 9,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 75,
+   "in_window": 75,
+   "unseen": 74,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 19,
+   "in_window": 18,
+   "unseen": 18,
+   "sent": 18,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 80,
+   "in_window": 79,
+   "unseen": 79,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 4,
+   "in_window": 4,
+   "unseen": 4,
+   "sent": 4,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 40720,
+  "completion_tokens": 3498,
+  "cost": 0.0054712,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8125,
+    "completion_tokens": 593
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7855,
+    "completion_tokens": 650
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9274,
+    "completion_tokens": 636
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 4920,
+    "completion_tokens": 629
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5486,
+    "completion_tokens": 701
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5060,
+    "completion_tokens": 289
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    2,
+    3,
+    5,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 21,
+    "AP": 25,
+    "BBC": 17,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 4
+   },
+   "by_source_picks": {
+    "NYT": 4,
+    "AP": 4,
+    "BBC": 1,
+    "PBS NewsHour": 5,
+    "NPR": 1
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Mi",
+     "We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Def",
+     "We Compiled the Private School Regulations of Every State"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 8
+  },
+  "global": {
+   "candidates": 90,
+   "picks": 14,
+   "position_quintiles": [
+    8,
+    1,
+    3,
+    1,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 17,
+    "AP": 14,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 8,
+    "Guardian": 1,
+    "BBC": 3,
+    "Reuters": 2
+   },
+   "zero_pick_sources": {
+    "AP": [
+     "Facing AI fears, Trump task force says in new memo it will enforce laws to protect America",
+     "NFL Scores, News & Stats | Latest Super Bowl News",
+     "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the rece"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7.5,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    12,
+    3,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 19,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 17
+   },
+   "by_source_picks": {
+    "HDN": 12,
+    "BBC Türkçe": 3
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "14 yıllık kaza cinayet çıktı: 4 kişi gözaltına alındı, 1'i tutuklandı",
+     "Girdiği ortamda hemen fark edilir: En enerjik ve sosyal 5 burç",
+     "PlayStation tarafında 2027 yılında çıkacak oyunlar arasında en çok ön sipariş alanlar bell"
+    ],
+    "Sözcü": [
+     "2027 asgari ücrette 3. toplantı sona erdi: Milyonlarca çalışanın gözü çıkacak rakamda",
+     "Cumhurbaşkanı Erdoğan'dan 'Türkiye sineması' tartışmasına ilişkin yorum",
+     "Ne tuğla ne çimento: Saman, kil ve gübreyle 100 saatte ev inşa edecekler"
+    ],
+    "T24": [
+     "‘Atilla Güner'le Akşam Baskısı’ T24 YouTube kanalında başladı",
+     "11 Emmy ödüllü The Pitt'ten ilk fragman: Ekranlara dönüş tarihi belli oldu",
+     "#Hamur işi"
+    ],
+    "Now TV": [
+     "Anne Yarısı Dizisi 12 Bölüm",
+     "Dizi İzle - Acemi Misafir",
+     "Ömür Usta Dizisi 13 Bölüm"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 72,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    1,
+    1,
+    2,
+    6
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 22
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 2,
+    "GPB": 7
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 77,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    3,
+    0,
+    5,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "NPR": 9,
+    "BBC": 25,
+    "T24": 18,
+    "AJC": 2,
+    "Sözcü": 4
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "NPR": 3,
+    "T24": 6,
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Latin America",
+     "Radio 1's All Day Breakfast with Greg James | The cast of Jumanji play Unpopular Opinion!",
+     "Avengers: Doomsday post-credits scene added to all screenings after outcry"
+    ],
+    "Sözcü": [
+     "Kitap fuarı mı LGS’ye hazırlık fuarı mı? - İpek Özbey",
+     "Güncel haberler, Tüm Haberler - Sözcü",
+     "Saatlerce emek veriyor! El yapımı kalemleri 10 bin liraya kadar alıcı buluyor"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 8
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 2,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 3,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 7,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 15,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 74,
+  "groups": 50,
+  "size_histogram": {
+   "1": 38,
+   "2": 7,
+   "3": 1,
+   "4": 3,
+   "7": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-7",
+    "cluster_size": 2,
+    "similarity": 0.06,
+    "source": "GPB",
+    "section": "us-politics",
+    "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program"
+   },
+   {
+    "cluster": "cluster-7",
+    "cluster_size": 2,
+    "similarity": 0.06,
+    "source": "GPB",
+    "section": "us-politics",
+    "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "global",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-6",
+    "sections": [
+     "global",
+     "us-politics"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "China and EU criticise US move to restrict AI chip exports"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+     },
+     {
+      "source": "HDN",
+      "section": "us-politics",
+      "title": "US Congress approves tighter curbs on AI chip exports"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-6",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Ukraine claims first successful FP-7 ballistic missile strike"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-7",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program"
+     },
+     {
+      "source": "GPB",
+      "section": "us-politics",
+      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-9",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Iran blames US for deadly drone strike in Iraq"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq"
+     },
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "Iran security chief vows revenge for ‘assassinations’"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-26",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "India bans foreigners from joining anti-government protests"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-28",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027"
+     },
+     {
+      "source": "HDN",
+      "section": "global",
+      "title": "North Korea’s Kim vows to bolster nuclear forces"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-40",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "US Congress backs EastMed bill excluding Türkiye"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-42",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Prosecutor delivers final opinion, seeks 377 years for İmamoğlu"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-43",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Turkish business groups warn of ‘Made in Türkiye’ response to EU"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye threatens separate path over EU ‘Made in Europe’ exclusion"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "EU draft offers opening for Turkish-made vehicles"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-47",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Two dead, 11 rescued in Konya building collapse"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-52",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Georgia unemployment payments back up following cyber breach"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Georgia unemployment system back online; how to get your unemployment payments"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.25,
+    "a": "AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian b",
+    "b": "NYT: For First Time Since 1940s, Steelworks in Ukrainian City Go Cold"
+   },
+   {
+    "similarity": 0.23,
+    "a": "HDN: US Congress approves tighter curbs on AI chip exports",
+    "b": "PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo"
+   },
+   {
+    "similarity": 0.22,
+    "a": "NPR: Congress just made it harder to sell Nvidia chips to China. Here's what's in the",
+    "b": "PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo"
+   },
+   {
+    "similarity": 0.21,
+    "a": "PBS NewsHour: Congress rushes to tighten AI export controls in aftermath of Nvidia investigati",
+    "b": "PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+   "link": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+   "score": 8,
+   "star": true,
+   "age_hours": 18.6,
+   "summary": "House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 0.8,
+   "summary": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile."
+  },
+  {
+   "section": "us-politics",
+   "source": "GPB",
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOFVXdnl4MFRheWFVQ0lRX2NQRHBfb3h5VkVnS2QtdlRXdDVXOVFLTk1KcHdlR2k0TXd0WXVJaDFYM1FtRjlhVGlQQ3o0XzJERnQxWW9MUEx0NHpKcVdsTnVTVFV5ck9WbjRZUnFiaWJVM0tVdjRTYTYtOWZSNm9nekRyYlc4UXVEci1vTG1QMFl2ZVlfMmhHaUJpM3FqVTN5bEw4X2FaeWhBU2JfOWRJ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.5,
+   "summary": "The 119th Congress closes, and Trump aims to expand the federal childcare program."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 12.0,
+   "summary": "House Unanimously Votes to Tighten Chip Export Restrictions, reflecting concern about Chinese firms accessing US semiconductors for AI."
+  },
+  {
+   "section": "us-politics",
+   "source": "GPB",
+   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3lCWFQ0c1ZNV3NyaGVvMi1CTHZXd1VlNWI5WlZpdTBkdzgzOVFjY2w2SlQ1ZXhSd3BmNmhvUGctcUlVZEozOVl5SEpXM1pZTWJtUmNzZi00T2dEYTlJRzBzWHBRLXBobV9Wd0gtWDFUY0hXTkQyVWVHckpIbGIxTTdRcjdfM01qZnVXVFV1MHhwSEVJZmQwbFB1dl9iUGp3aFpqVW9BTTBtc21OUW43OUtxVkVtMzVJUWc?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.2,
+   "summary": "A stalled rule at a secretive export control office highlights U.S. AI chips dysfunction."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+   "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+   "score": 6,
+   "star": false,
+   "age_hours": 2.1,
+   "summary": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister amid potential US aid cuts."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 4.9,
+   "summary": "Iran blames the US for a deadly drone strike in Iraq that killed three Iranians and an Iraqi militant."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 3.4,
+   "summary": "A billionaire's ships are allegedly central to Russia's weapons deals with Iran, supplying the war in Ukraine."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeThqdEJSYlN3bUlfYl9wTkc2TXJxUFNMbElSUm5fV0tPRmxEN3MwRDFOeFFUZ29ZRzFYcURBa0dQRWpGcmU4STd4enpRVi1tSlRCaW1jbHE3SHU0X0xtckIyZUdrM3pyQTd2NWU5enZWTHFtMk90MTBmZjFxUzRldFE4NjlROW5XNUFPLXVEdHAzbFFMa0ZkX1RjSlFnSmZ1QldyYkVxRWQ3RUw4blJjMVVfMA?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.4,
+   "summary": "North Korean leader Kim calls for further expansion of nuclear forces in 2027."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "Türkiye condemns Houthi attacks on Saudi Arabia",
+   "link": "https://www.hurriyetdailynews.com/turkiye-condemns-houthi-attacks-on-saudi-arabia-230881",
+   "score": 6,
+   "star": false,
+   "age_hours": 6.3,
+   "summary": "Türkiye condemns Houthi attacks on Saudi Arabia and Yemen, specifically targeting civilians and infrastructure."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+   "link": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.6,
+   "summary": "AI, once seen as a climate solution, is now used by oil companies to increase fossil fuel production, potentially raising emissions."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0pyVmtlZUN6V1BuUTRCMjJra1JrejktT085NC1qMzFPMXdGd1ZKeFVDWFdmU0dXUmtFNGlUZDJKdTFzWm0ybm9ZOXFyaXNMVWJYRXFmWG9ZdFBVRmltU25WV21LSmRmR0V3ZjZsRk5qR293RmgzbkNySkdXUXVFX0ppNGd1S3hVX1NWa3I1b1hfTFV1cnZyVWxVbURBU2FiUmVkNWx3ZTI3Ti1mZUFxUDZBUC14UQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.5,
+   "summary": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
+   "link": "https://www.bbc.com/turkce/articles/ckzddp70m5vgo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 27.3,
+   "summary": "US Congress approves Eastern Mediterranean Gateway Act, excluding Turkey and strengthening ties with Israel, Greece, Greek Cyprus, and Egypt."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?",
+   "link": "https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.8,
+   "summary": "Prosecutor seeks lengthy sentence for Istanbul Mayor İmamoğlu in corruption case; İmamoğlu calls the opinion 'null and void'."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı",
+   "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 5.8,
+   "summary": "Death toll rises to two in Konya building collapse; 11 people rescued from the rubble."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Georgia Pathways gets 5-year extension, but no extra federal funding",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN216eHk2LU5QcDVwSVEyOEFoOTM1eHJKMTBrREk4MGZGTzJLWWI1bFFBZGNZLTBBZTlKQlhzT0Y1dENXOG1aVER6SlIyWDk1NjNpaVdhNWZ1Q1ZsMTNnTjdOQkZoNmhIMUFuWElQN200dmo4U0c2bFBKX3RfeW9MQ3ByQk04ZnJtMzJkUlB5THE?oc=5",
+   "score": 7,
+   "star": true,
+   "age_hours": 3.0,
+   "summary": "Georgia Pathways receives a 5-year extension but no additional federal funding."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Officer violated department procedures before murder suspect escaped Grady hospital, police say",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORUtDMl9VckJ4czdNQzlETlFMNUwtMGxxVzdxdmRya000UGRmUm5TSGVKSExPSFRjQzRtN0MxUG41UENZWXZWeUZNOHdLTmdjeC1pUGZQdkNPLWJra3FQUmJQUGFob09UNWZzdFAxRXdaSUR1T0FiVXJncjBCNGlwSkNrRWw4UmlHQjBYUXItY0Nhbl9zX2RXMExmUDFJa2s1bzFlQ3N6YzVMVWJPdTJkTnVLTXFFaFB0cUhEMlFSN2I0clpmY1HSAdoBQVVfeXFMTnppQ05kc2RjbUJfem5YWldwUFR3ckhxTl8zMU5JMFM1MmIxRmE0dVQ2TVotREg2cVBlaGEtQ2NiX1U0WFJEVUdSS19QMWtVeG1lcUgyYkg1VGxkUHd3RzdsaE5DZFVXMlpaazE5bVUzYlFIc0ZXeHlvd2drMEpzd01PX0Q5UXhkUWtzUXo4alUwU2g0bmNfQlExUFEyV3J6MU1ibHZNb3VlVXlwb0FYcW42VTllMENCaWdoQjlDbjE4aUMtaE9wVWxVSkZUcG1yaUdxSWlvQ3Axb3c?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 18.9,
+   "summary": "Officer violated procedures before murder suspect escaped Grady hospital, police say."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Georgia unemployment payments back up following cyber breach",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQnlMZUZaamVadThrRHNSLWQzYzg3V3NteEJMRGV6WW1LZ3lybUZjX2VsNUZDa0dCNVZsT0ZURlBSdWF6eE5ERlotTm9jaTAxbkxPaW1Zb2MwZFpKV0YxeF9zYWZJc1hfRno3bmpJeGZQZXd2ZnRDSUZEVnRwdUdjRVhWdw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 4.4,
+   "summary": "Georgia unemployment payments are back online following a cyber breach."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "FDA warns Georgia doctor that stem cell treatments violate federal rules",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUM3otcFM1VlM3ZVZmT25SbXctcGtzdW9XR1N6eDdqQWxHYUZTNVAzNWY0Q01WWjBoeEVfWm1oNjFCVXg2dU12NXBmVHJIb0VydExkS1pLRFdUVktRVHhjeXZ6YUxXaGo5MG9CeUVwdWk0Z240UGh3ZVdmMm9BUQ?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 6.7,
+   "summary": "FDA warns a Georgia doctor that stem cell treatments violate federal rules."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Hasan Bülent Kahraman | Bugünün Türkiye’si: Kürt Kışı mı yoksa bir ‘yaz’ mı?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU1HN2ZacExzZzBNZDhmRnBpUTc5X3hhZlFUdEwwLU9FOXFpY3NidFg4dzFOVTZDeVJYdENONzlaZ1BwckQzNTQ1LTVla1V4b1VoYWlzV205WTZxVm1DYk1rV0pMQnNLa29XZG5ja25pTzhiajAwa1lNV3VCOUd2d0dwblFQZXV6WEFac2hyaTJzcC1LZXhYaWFKVlJFN1c1VU4wekV3?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 20.7,
+   "summary": "Hasan Bülent Kahraman discusses whether contemporary Turkey faces a \"Kurdish Winter\" or a \"summer.\""
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "The New Anti-Netanyahu Coalition",
+   "link": "https://www.nytimes.com/video/opinion/the-new-anti-netanyahu-coalition.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.5,
+   "summary": "Political analyst Dahlia Scheindlin breaks down the unlikely coalition that beat Benjamin Netanyahu in Israel's election."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "A new generation of conservatives face an uncertain future after Trump",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3pxdVQwYzJKQlFXNGxYYXlSdy1TWjBMMDdZNlhlRnpYdnBJb0R3ajMxWnM0a3o1eE5uOVRMSWdEenE1WHduMlJGbF9raTBseVhpNnZ4eHRfbDBUSm5hXzU2REdaMUg4NnNqeTczNjg3WVVrc2s5aXl5RWpDczhraHFtQlJSNU1PWlM5QWNtM2Q3eEJZV3dzdTVVUnFqd3pkbnpFc2xsUXJVLXhxNzJnRnZkbEYyZw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 31.7,
+   "summary": "A new generation of conservatives faces an uncertain future following the Trump era."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Democrats’ first 100-hour to-do list: Medicaid, Iran, tariffs",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNelViWjd3VUNac1ZqS1lMdndReXIwLV85UXV1Z2ZDRFIwWHc2M1N3RV9LLWZ3Q1hlckZ2R2hURkNNZ3BJbGYweEFncl8ySXhLZHYwVV80cUIwLUswRlRLUWhUcjcyNnJGRUpvWTlpcGFJX2M5RC1SeU9KSG9kdDFWMGFRQTkzazdaWDRrbWhSTE13VjBLV2pjVEV6NXhnS1AzNzFpaktiQWU4WGZSSlVKLXZKWjdzRXE1TGF4QkJ5dHJyQ2xGYWRicg?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 20.9,
+   "summary": "Democrats outline their initial priorities, including Medicaid, Iran, and tariffs, for their first 100 hours in power."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmZTRXBZTzA0VGJyXzVQeXlRVEdZWVNTTjB3SV9SUHg2S3RGTHFpWkZSaUdJYzRDeTZKYXZtRUUyak90dV91YmlGdUlxNEx2ejhzMUgwOHphcmdFTWczY3A3SjBWSWQwdGE3OG5wS0dZcjVILTVJQWI1Q2FrbnQ4ejBuZTg1WkwtbFowN1pRamFYZUJtX0lkdjRSeWFiWGliVmQ5NTJLeUFTZl96UE1OVEJMTHBJc0p1bkxqMndFeHRLbWpEOHRybjhVMA?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 43.3,
+   "summary": "The Senate experienced a surge in productivity as unified Republican control of Washington ended."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-22T17:40:13.470511+00:00",
+ "seconds": 21.8
+}
