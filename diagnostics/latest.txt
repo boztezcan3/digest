@@ -1,192 +1,175 @@
-DIGEST RUN 2026-12-22T17:39:51.707112+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.8s
-note: candidates_after_dedupe = 433
+DIGEST RUN 2026-12-24T17:25:29.645776+00:00  status=ok  model=google/gemini-2.5-flash-lite  24.9s
+note: candidates_after_dedupe = 429
 
-USAGE: 6 calls, 40,720 tokens in, 3,498 out, cost $0.0055
-   cluster                     1 calls     5,060 in     289 out
-   selection:atlanta           1 calls     4,920 in     629 out
-   selection:global            1 calls     7,855 in     650 out
-   selection:opinion           1 calls     5,486 in     701 out
-   selection:turkey            1 calls     9,274 in     636 out
-   selection:us-politics       1 calls     8,125 in     593 out
+USAGE: 6 calls, 39,777 tokens in, 3,503 out, cost $0.0054
+   cluster                     1 calls     5,073 in     288 out
+   selection:atlanta           1 calls     4,845 in     614 out
+   selection:global            1 calls     8,035 in     556 out
+   selection:opinion           1 calls     4,310 in     643 out
+   selection:turkey            1 calls     9,173 in     725 out
+   selection:us-politics       1 calls     8,341 in     677 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     97    15     11        6/6  quota reached
-  global          90    14     14        6/6  quota reached (2 events already taken by an earlier section)
-  turkey          97    15      5        3/4  ran out of events
-  atlanta         72    15      7        4/4  quota reached
-  opinion         77    15     15        5/5  quota reached
+  us-politics    103    15      9        6/6  quota reached
+  global          94    14      6        6/6  quota reached
+  turkey          97    15      9        4/4  quota reached
+  atlanta         70    15     10        4/4  quota reached
+  opinion         65    15     14        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   27%  13%  20%  33%   7%
-  global        57%   7%  21%   7%   7%   <- front-loaded: possible position bias
-  turkey        80%  20%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta       33%   7%   7%  13%  40%
-  opinion       33%  20%   0%  33%  13%
+  us-politics   33%   7%  27%  20%  13%
+  global        43%  21%  14%  14%   7%   <- front-loaded: possible position bias
+  turkey        53%  33%   7%   0%   7%   <- front-loaded: possible position bias
+  atlanta       27%  13%  27%  20%  13%
+  opinion       33%  20%   7%   0%  40%
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   6 ->   3
-  atlanta      GPB             25 ->   7 ->   0
-  atlanta      WSB-TV          25 ->   2 ->   1
-  global       AP              25 ->   0 ->   0   <- zero picks
-  global       BBC             20 ->   3 ->   1
-  global       GPB              0 ->   0 ->   2
-  global       Guardian        20 ->   1 ->   0
-  global       HDN              0 ->   0 ->   1
-  global       NYT             15 ->   8 ->   2
+  atlanta      AJC             25 ->   6 ->   2
+  atlanta      GPB             25 ->   3 ->   1
+  atlanta      WSB-TV          25 ->   6 ->   1
+  global       AP              25 ->   1 ->   0
+  global       BBC             20 ->   3 ->   0
+  global       Guardian        20 ->   2 ->   0
+  global       NYT             15 ->   6 ->   6
   global       Reuters         25 ->   2 ->   0
-  opinion      AJC             25 ->   1 ->   1
+  opinion      AJC             25 ->   0 ->   0   <- zero picks
   opinion      BBC             25 ->   0 ->   0   <- zero picks
-  opinion      NPR              9 ->   3 ->   2
-  opinion      NYT             20 ->   5 ->   1
-  opinion      Sözcü            4 ->   0 ->   0
-  opinion      T24             18 ->   6 ->   1
-  turkey       BBC Türkçe      12 ->   3 ->   3
+  opinion      NPR             10 ->   2 ->   2
+  opinion      NYT             20 ->   7 ->   1
+  opinion      Sözcü            1 ->   0 ->   0
+  opinion      T24             10 ->   6 ->   2
+  turkey       BBC Türkçe      12 ->   5 ->   3
   turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->  12 ->   0
-  turkey       Now TV          25 ->   0 ->   0   <- zero picks
-  turkey       Sözcü           12 ->   0 ->   0   <- zero picks
+  turkey       HDN             20 ->   8 ->   1
+  turkey       Now TV          25 ->   1 ->   0
+  turkey       Sözcü           12 ->   1 ->   0
   turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP              25 ->   4 ->   1
-  us-politics  BBC             17 ->   1 ->   0
-  us-politics  GPB              0 ->   0 ->   2
+  us-politics  AP              25 ->   2 ->   0
+  us-politics  BBC             19 ->   3 ->   2
   us-politics  NPR             10 ->   1 ->   0
-  us-politics  NYT             25 ->   4 ->   2
-  us-politics  PBS NewsHour    20 ->   5 ->   1
-  us-politics  ProPublica       4 ->   0 ->   0
+  us-politics  NYT             25 ->   5 ->   3
+  us-politics  PBS NewsHour    20 ->   4 ->   1
+  us-politics  ProPublica       9 ->   0 ->   0
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
   us-politics | ProPublica
-      Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Mi
-      We Found Philadelphia Lawyers Failed Dozens of Wrongful Conviction Clients. The Public Def
-      We Compiled the Private School Regulations of Every State
-  global | AP
-      Facing AI fears, Trump task force says in new memo it will enforce laws to protect America
-      NFL Scores, News & Stats | Latest Super Bowl News
-      Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the rece
+      The Most Read ProPublica Stories of 2026
+      California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury
+      One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable
   turkey | Cumhuriyet
-      14 yıllık kaza cinayet çıktı: 4 kişi gözaltına alındı, 1'i tutuklandı
-      Girdiği ortamda hemen fark edilir: En enerjik ve sosyal 5 burç
-      PlayStation tarafında 2027 yılında çıkacak oyunlar arasında en çok ön sipariş alanlar bell
-  turkey | Sözcü
-      2027 asgari ücrette 3. toplantı sona erdi: Milyonlarca çalışanın gözü çıkacak rakamda
-      Cumhurbaşkanı Erdoğan'dan 'Türkiye sineması' tartışmasına ilişkin yorum
-      Ne tuğla ne çimento: Saman, kil ve gübreyle 100 saatte ev inşa edecekler
+      Okuldaki atölyeyi öğrencilere temizlettiler: 12 öğrenci zehirlenme şüphesiyle hastaneye ka
+      Çöl Kaplanı filminin konusu ne? Çöl Kaplanı filminin oyuncuları kim?
+      Predestination filminin konusu ne? Predestination filminin oyuncuları kim?
   turkey | T24
-      ‘Atilla Güner'le Akşam Baskısı’ T24 YouTube kanalında başladı
-      11 Emmy ödüllü The Pitt'ten ilk fragman: Ekranlara dönüş tarihi belli oldu
-      #Hamur işi
-  turkey | Now TV
-      Anne Yarısı Dizisi 12 Bölüm
-      Dizi İzle - Acemi Misafir
-      Ömür Usta Dizisi 13 Bölüm
+      #lale vakfı
+      Ümit Özdağ'dan TÜRK-İŞ'e ziyaret: Dilerim iktidar son asgari ücret açıklamasını yapmıştır
+      Anlaşma sağlandı: Saat & Saat lüks saat devi Tektaş Saatçilik'i satın alıyor
   opinion | BBC
-      Latin America
-      Radio 1's All Day Breakfast with Greg James | The cast of Jumanji play Unpopular Opinion!
-      Avengers: Doomsday post-credits scene added to all screenings after outcry
+      Is Beauden Barrett the Prem's biggest ever signing?
+      India | Latest News & Updates
+      Entertainment & Arts
   opinion | Sözcü
-      Kitap fuarı mı LGS’ye hazırlık fuarı mı? - İpek Özbey
-      Güncel haberler, Tüm Haberler - Sözcü
-      Saatlerce emek veriyor! El yapımı kalemleri 10 bin liraya kadar alıcı buluyor
+      Balıklar arasında bulaşıcı kanser yayılmaya başladı
 
 CLUSTERING
-  AI clustering: ok   74 candidates -> 50 groups   sizes {1: 38, 2: 7, 3: 1, 4: 3, 7: 1}
+  AI clustering: ok   74 candidates -> 48 groups   sizes {1: 35, 2: 6, 3: 4, 4: 2, 7: 1}
   response repairs: none
   auto-merged by similarity: 0
-  WEAK LINKS (2): cluster members barely similar to the rest; review for false merges
-      0.06 cluster-7 (size 2) GPB: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
-      0.06 cluster-7 (size 2) GPB: The legacy of the outgoing Congress? Little legislation and waning power, experts say
-  CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
-      cluster-0 ['global', 'us-politics']
-      cluster-6 ['global', 'us-politics']
+  WEAK LINKS (0): cluster members barely similar to the rest; review for false merges
+  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
   MULTI-MEMBER clusters:
-      cluster-0 (7)
-          BBC: China and EU criticise US move to restrict AI chip exports
-          AP: China warns of countermeasures if US proceeds with AI export controls passed by Congress
-          NPR: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill
-          PBS NewsHour: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
-          HDN: US Congress approves tighter curbs on AI chip exports
-          NYT: House Unanimously Votes to Tighten Chip Export Restrictions
-          GPB: China warns of countermeasures if U.S. enacts Congress' AI export controls
-      cluster-6 (3)
-          AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile
-          BBC: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
-          Reuters: Ukraine claims first successful FP-7 ballistic missile strike
-      cluster-7 (2)
-          GPB: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
-          GPB: The legacy of the outgoing Congress? Little legislation and waning power, experts say
-      cluster-9 (4)
-          PBS NewsHour: Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump
-          PBS NewsHour: Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks
-          AP: Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks
-          NYT: Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister
-      cluster-20 (4)
-          BBC: Iran blames US for deadly drone strike in Iraq
-          Reuters: Iran says attack that killed Iranians in Iraq will not go unanswered
-          Guardian: Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq
-          HDN: Iran security chief vows revenge for ‘assassinations’
-      cluster-26 (2)
-          NYT: India Bars Foreigners From Protests Deemed Against ‘Interests of the State’
-          BBC: India bans foreigners from joining anti-government protests
-      cluster-28 (2)
-          GPB: North Korean leader Kim calls for further expansion of nuclear forces in 2027
-          HDN: North Korea’s Kim vows to bolster nuclear forces
-      cluster-40 (2)
-          BBC Türkçe: ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi
-          HDN: US Congress backs EastMed bill excluding Türkiye
-      cluster-42 (2)
-          HDN: Prosecutor delivers final opinion, seeks 377 years for İmamoğlu
-          BBC Türkçe: İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?
-      cluster-43 (4)
-          HDN: Turkish business groups warn of ‘Made in Türkiye’ response to EU
-          HDN: Türkiye threatens separate path over EU ‘Made in Europe’ exclusion
-          HDN: EU draft offers opening for Turkish-made vehicles
-          HDN: Main opposition to lobby for Türkiye’s inclusion into ‘Made in EU’
-      cluster-47 (2)
-          BBC Türkçe: Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı
-          HDN: Two dead, 11 rescued in Konya building collapse
-      cluster-52 (2)
-          AJC: Georgia unemployment payments back up following cyber breach
-          WSB-TV: Georgia unemployment system back online; how to get your unemployment payments
-  LEXICAL AUDIT (similar but not merged): 4 shown
-      0.25  AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian b  |  NYT: For First Time Since 1940s, Steelworks in Ukrainian City Go Cold
-      0.23  HDN: US Congress approves tighter curbs on AI chip exports  |  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo
-      0.22  NPR: Congress just made it harder to sell Nvidia chips to China. Here's what's in the  |  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo
-      0.21  PBS NewsHour: Congress rushes to tighten AI export controls in aftermath of Nvidia investigati  |  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, fo
+      cluster-0 (3)
+          AP: A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law
+          PBS NewsHour: WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes
+          NYT: Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed
+      cluster-2 (2)
+          PBS NewsHour: Federal judge halts Trump administration's plan to deport thousands of Somali refugees
+          NYT: Judge Pauses Trump Administration Effort to Deport Somali Refugees
+      cluster-5 (4)
+          PBS NewsHour: Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months
+          NPR: U.S. and China agree to extend their trade truce for 6 months
+          AP: US and China agree to extend their trade truce for 6 months
+          BBC: US-China trade truce extended by six months
+      cluster-15 (7)
+          BBC: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+          NYT: Russia Attacks Ukraine Ahead of Christmas Truce
+          Guardian: Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened
+          Reuters: Ukraine and Russia trade blame over violations as Christmas truce begins
+          BBC: Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+          Guardian: Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension
+          AP: An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine
+      cluster-23 (3)
+          BBC: At least 19 people killed in suicide bombing at Pakistan funeral
+          Reuters: Bombing at funeral in northwest Pakistan kills at least 19, police say
+          NYT: Suicide Bombing Kills at Least 21 at Funeral in Pakistan
+      cluster-29 (2)
+          BBC Türkçe: MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık
+          HDN: Türkiye moves to give up S-400s in bid for F-35s
+      cluster-32 (3)
+          Sözcü: Ticaret Bakanlığı’ndan ‘Made in EU’ açıklaması
+          HDN: Türkiye to unveil new auto industry plan in January amid ‘Made in EU’ concerns
+          BBC Türkçe: Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' ön
+      cluster-38 (3)
+          BBC Türkçe: 'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı
+          HDN: İmamoğlu faces new trial over alleged disclosure of personal data
+          BBC Türkçe: İmamoğlu'na yeni dava: YÖK üyelerinin kişisel bilgilerini yaymakla suçlanıyor
+      cluster-39 (2)
+          Now TV: Asgari ücret net: 36 bin 521 TL... 23 Aralık 2026 Zafer Söken ile İlk Bakış
+          BBC Türkçe: Asgari ücret: Alım gücü, enflasyon ve gelir dağılımı açısından ne anlama geliyor?
+      cluster-44 (2)
+          AJC: Ga. panel urges move to hand-marked ballots
+          AJC: Report: Georgia should move to hand-marked paper ballots
+      cluster-46 (2)
+          WSB-TV: Jonesboro City Council unanimously votes to oust mayor
+          AJC: Jonesboro City Council votes to remove mayor of Georgia town
+      cluster-53 (4)
+          GPB: Did your holiday flight get delayed or canceled? Here's what to do first
+          GPB: Snow and heavy rains are making a mess of Christmas holiday travel
+          AJC: Storms may impact Georgia holiday travel before cold Christmas Day
+          WSB-TV: Storms trigger hundreds of flight delays, cancellations at Atlanta’s airport
+      cluster-69 (2)
+          NYT: Tom Friedman Names the Real Losers of the Iran War
+          NYT: Trump May Have to Eat Crow on Iran
+  LEXICAL AUDIT (similar but not merged): 3 shown
+      0.24  WSB-TV: Quadruple viral threat impacts holiday gatherings in Georgia and the US  |  AJC: Storms may impact Georgia holiday travel before cold Christmas Day
+      0.24  AP: US and China agree to extend their trade truce for 6 months  |  Reuters: Ukraine and Russia trade blame over violations as Christmas truce begins
+      0.23  NYT: Russia Attacks Ukraine Ahead of Christmas Truce  |  NYT: The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On
 
 SCORES (min / median / max)
-  us-politics   picks 5 / 7 / 8        published 6 / 7.0 / 8
-  global        picks 6 / 7.5 / 9      published 6 / 8.0 / 9
-  turkey        picks 6 / 7 / 9        published 7 / 8 / 9
-  atlanta       picks 6 / 7 / 8        published 6 / 6.5 / 7
-  opinion       picks 6 / 7 / 8        published 7 / 7 / 8
+  us-politics   picks 7 / 8 / 9        published 7 / 7.5 / 8
+  global        picks 7 / 8.5 / 9      published 7 / 7.5 / 9
+  turkey        picks 6 / 7 / 9        published 6 / 8.5 / 9
+  atlanta       picks 5 / 6 / 8        published 5 / 7.0 / 8
+  opinion       picks 5 / 6 / 8        published 7 / 7 / 8
 
-PUBLISHED (24) section | score | age | source | title
- * us-politics    8   18.6h  PBS NewsHour: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate
-   us-politics    8    0.8h  AP: Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile
-   us-politics    7    3.5h  GPB: 119th Congress comes to a close. And, Trump aims to expand federal childcare program
-   us-politics    7   12.0h  NYT: House Unanimously Votes to Tighten Chip Export Restrictions
-   us-politics    7    4.2h  GPB: Stalled rule at secretive export control office highlights U.S. AI chips dysfunction
-   us-politics    6    2.1h  NYT: Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister
- * global         9    4.9h  BBC: Iran blames US for deadly drone strike in Iraq
-   global         9    3.4h  NYT: The Billionaire at the Center of Russia’s Weapons Deals With Iran
-   global         8    4.4h  GPB: North Korean leader Kim calls for further expansion of nuclear forces in 2027
-   global         6    6.3h  HDN: Türkiye condemns Houthi attacks on Saudi Arabia
-   global         8    7.6h  NYT: Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?
-   global         7    4.5h  GPB: Australia says criminal groups, not state actors, are behind a wave of cyberattacks
- * turkey         9   27.3h  BBC Türkçe: ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi
-   turkey         8    4.8h  BBC Türkçe: İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?
-   turkey         7    5.8h  BBC Türkçe: Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı
- * atlanta        7    3.0h  AJC: Georgia Pathways gets 5-year extension, but no extra federal funding
-   atlanta        6   18.9h  WSB-TV: Officer violated department procedures before murder suspect escaped Grady hospital, police say
-   atlanta        7    4.4h  AJC: Georgia unemployment payments back up following cyber breach
-   atlanta        6    6.7h  AJC: FDA warns Georgia doctor that stem cell treatments violate federal rules
- * opinion        8   20.7h  T24: Hasan Bülent Kahraman | Bugünün Türkiye’si: Kürt Kışı mı yoksa bir ‘yaz’ mı?
-   opinion        8    4.5h  NYT: The New Anti-Netanyahu Coalition
-   opinion        7   31.7h  NPR: A new generation of conservatives face an uncertain future after Trump
-   opinion        7   20.9h  AJC: Democrats’ first 100-hour to-do list: Medicaid, Iran, tariffs
-   opinion        7   43.3h  NPR: A surge of productivity in the Senate, as unified Republican control of Washington ends
+PUBLISHED (25) section | score | age | source | title
+ * us-politics    8   17.3h  NYT: Judge Pauses Trump Administration Effort to Deport Somali Refugees
+   us-politics    8    3.0h  BBC: US-China trade truce extended by six months
+   us-politics    7   48.8h  PBS NewsHour: Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans
+   us-politics    8   17.3h  NYT: Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed
+   us-politics    7   28.8h  BBC: Anthropic's internal AI agents could cheat safety controls, report says
+   us-politics    7    7.4h  NYT: How Trump Found a U.N. Partner for His Deportation Campaign
+ * global         9    8.5h  NYT: Russia Attacks Ukraine Ahead of Christmas Truce
+   global         9    1.6h  NYT: The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On
+   global         8    2.3h  NYT: Suicide Bombing Kills at Least 21 at Funeral in Pakistan
+   global         7   16.3h  NYT: As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward
+   global         7    2.7h  NYT: In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding
+   global         7   16.1h  NYT: Trump Administration Pulls the Visas of Several Guatemalan Politicians
+ * turkey         9    7.4h  BBC Türkçe: MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık
+   turkey         9    2.4h  HDN: New KAAN fighter prototype makes maiden flight
+   turkey         8    7.6h  BBC Türkçe: Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' önerisi
+   turkey         6   19.0h  BBC Türkçe: 'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı
+ * atlanta        8    2.6h  AJC: Ga. panel urges move to hand-marked ballots
+   atlanta        7   17.9h  WSB-TV: South Georgia Democrat appeals ruling overturning his election win
+   atlanta        5    2.4h  GPB: Worried about artificial intelligence? A Georgia Tech expert talks AI threats
+   atlanta        7   15.4h  AJC: Jonesboro City Council votes to remove mayor of Georgia town
+ * opinion        8   52.1h  NPR: China warns of countermeasures if U.S. enacts Congress' AI export controls
+   opinion        8    1.2h  NYT: South Korea Sends America a Warning About A.I.
+   opinion        7   56.6h  T24: Demirtaş: Kimseden bir talebimiz yok, biz bu ülkeyi yönetmeye talibiz
+   opinion        7   55.7h  NPR: AI safety researcher discusses OpenAI shutting down one of its models
+   opinion        7   37.5h  T24: Karar yazarı Elif Çakır: Türkiye anayasal bir devlet değil, yazılı anayasası olan bir devlet
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)

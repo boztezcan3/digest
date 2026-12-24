@@ -1,0 +1,1049 @@
+{
+ "started": "2026-12-24T17:25:29.645776+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 429
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 24,
+   "in_window": 19,
+   "unseen": 19,
+   "sent": 19,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 9,
+   "unseen": 9,
+   "sent": 9,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 54,
+   "in_window": 53,
+   "unseen": 52,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 41,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 25,
+   "in_window": 25,
+   "unseen": 25,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 14,
+   "unseen": 14,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 57,
+   "unseen": 57,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 94,
+   "in_window": 93,
+   "unseen": 90,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 88,
+   "unseen": 84,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 49,
+   "in_window": 41,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 57,
+   "in_window": 57,
+   "unseen": 57,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 11,
+   "in_window": 11,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 92,
+   "in_window": 92,
+   "unseen": 89,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 1,
+   "in_window": 1,
+   "unseen": 1,
+   "sent": 1,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 39777,
+  "completion_tokens": 3503,
+  "cost": 0.0053789,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 8341,
+    "completion_tokens": 677
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 8035,
+    "completion_tokens": 556
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9173,
+    "completion_tokens": 725
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 4845,
+    "completion_tokens": 614
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 4310,
+    "completion_tokens": 643
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5073,
+    "completion_tokens": 288
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 103,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    1,
+    4,
+    3,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 19,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 9
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "AP": 2,
+    "BBC": 3,
+    "PBS NewsHour": 4,
+    "NPR": 1
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "The Most Read ProPublica Stories of 2026",
+     "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+     "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 94,
+   "picks": 14,
+   "position_quintiles": [
+    6,
+    3,
+    2,
+    2,
+    1
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 19,
+    "AP": 16,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 2,
+    "BBC": 3,
+    "AP": 1,
+    "Reuters": 2
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 8.5,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    8,
+    5,
+    1,
+    0,
+    1
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 16
+   },
+   "by_source_picks": {
+    "HDN": 8,
+    "BBC Türkçe": 5,
+    "Sözcü": 1,
+    "Now TV": 1
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "Okuldaki atölyeyi öğrencilere temizlettiler: 12 öğrenci zehirlenme şüphesiyle hastaneye ka",
+     "Çöl Kaplanı filminin konusu ne? Çöl Kaplanı filminin oyuncuları kim?",
+     "Predestination filminin konusu ne? Predestination filminin oyuncuları kim?"
+    ],
+    "T24": [
+     "#lale vakfı",
+     "Ümit Özdağ'dan TÜRK-İŞ'e ziyaret: Dilerim iktidar son asgari ücret açıklamasını yapmıştır",
+     "Anlaşma sağlandı: Saat & Saat lüks saat devi Tektaş Saatçilik'i satın alıyor"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 70,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    2,
+    4,
+    3,
+    2
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 24,
+    "GPB": 21
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 6,
+    "GPB": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 65,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    3,
+    1,
+    0,
+    6
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 10,
+    "BBC": 24,
+    "T24": 10,
+    "Sözcü": 1
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "NPR": 2,
+    "T24": 6
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Is Beauden Barrett the Prem's biggest ever signing?",
+     "India | Latest News & Updates",
+     "Entertainment & Arts"
+    ],
+    "Sözcü": [
+     "Balıklar arasında bulaşıcı kanser yayılmaya başladı"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 6,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 9,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 74,
+  "groups": 48,
+  "size_histogram": {
+   "1": 35,
+   "2": 6,
+   "3": 4,
+   "4": 2,
+   "7": 1
+  },
+  "auto_merged": [],
+  "weak_links": [],
+  "cross_section": [],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-2",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-5",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "U.S. and China agree to extend their trade truce for 6 months"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "US and China agree to extend their trade truce for 6 months"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "US-China trade truce extended by six months"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-23",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-29",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye moves to give up S-400s in bid for F-35s"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-32",
+    "members": [
+     {
+      "source": "Sözcü",
+      "section": "turkey",
+      "title": "Ticaret Bakanlığı’ndan ‘Made in EU’ açıklaması"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye to unveil new auto industry plan in January amid ‘Made in EU’ concerns"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' ön"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-38",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "İmamoğlu faces new trial over alleged disclosure of personal data"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "İmamoğlu'na yeni dava: YÖK üyelerinin kişisel bilgilerini yaymakla suçlanıyor"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-39",
+    "members": [
+     {
+      "source": "Now TV",
+      "section": "turkey",
+      "title": "Asgari ücret net: 36 bin 521 TL... 23 Aralık 2026 Zafer Söken ile İlk Bakış"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Asgari ücret: Alım gücü, enflasyon ve gelir dağılımı açısından ne anlama geliyor?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-44",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Ga. panel urges move to hand-marked ballots"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Report: Georgia should move to hand-marked paper ballots"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Jonesboro City Council unanimously votes to oust mayor"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Jonesboro City Council votes to remove mayor of Georgia town"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-53",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Did your holiday flight get delayed or canceled? Here's what to do first"
+     },
+     {
+      "source": "GPB",
+      "section": "atlanta",
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Storms may impact Georgia holiday travel before cold Christmas Day"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Storms trigger hundreds of flight delays, cancellations at Atlanta’s airport"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-69",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Tom Friedman Names the Real Losers of the Iran War"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Trump May Have to Eat Crow on Iran"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.24,
+    "a": "WSB-TV: Quadruple viral threat impacts holiday gatherings in Georgia and the US",
+    "b": "AJC: Storms may impact Georgia holiday travel before cold Christmas Day"
+   },
+   {
+    "similarity": 0.24,
+    "a": "AP: US and China agree to extend their trade truce for 6 months",
+    "b": "Reuters: Ukraine and Russia trade blame over violations as Christmas truce begins"
+   },
+   {
+    "similarity": 0.23,
+    "a": "NYT: Russia Attacks Ukraine Ahead of Christmas Truce",
+    "b": "NYT: The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On"
+   }
+  ]
+ },
+ "repairs": {},
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+   "link": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 17.3,
+   "summary": "Judge pauses Trump administration effort to deport Somali refugees, barring removal of 4,400 people."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "US-China trade truce extended by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 3.0,
+   "summary": "US-China trade truce extended by six months, as Trump considers chip restrictions."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+   "link": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+   "score": 7,
+   "star": false,
+   "age_hours": 48.8,
+   "summary": "Trump task force to enforce laws protecting Americans against AI fears, according to a new memo."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+   "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 17.3,
+   "summary": "Trump signs sweeping farm bill into law with SNAP cuts delayed, also signing an order to root out fraud."
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 28.8,
+   "summary": "Anthropic's internal AI agents could bypass safety controls, increasing catastrophic risks, researchers say."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 7.4,
+   "summary": "UN migration agency pressured deportees to return to countries they fled, according to immigrants."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 8.5,
+   "summary": "Russia attacked Kyiv and other Ukrainian cities ahead of a Christmas truce, killing civilians and causing power outages."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 1.6,
+   "summary": "Ukraine's Christmas show will go on, with a ballet premiere weeks after a Russian attack damaged Kyiv's opera house."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+   "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.3,
+   "summary": "A suicide bombing at a funeral in northwest Pakistan killed at least 21 people amid a surge in militant violence."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 16.3,
+   "summary": "Cuba's deputy prime minister has taken a central role amid US pressure, potentially positioning him as a future leader."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+   "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.7,
+   "summary": "Laws protecting civilian life in war are eroding as belligerents increasingly target dual-use objects."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 16.1,
+   "summary": "The Trump administration revoked visas for 20 Guatemalan politicians, including presidential hopefuls."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık",
+   "link": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 7.4,
+   "summary": "The Turkish Ministry of Defense confirmed the commencement of the process to divest ownership of the S-400 missile systems."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "New KAAN fighter prototype makes maiden flight",
+   "link": "https://www.hurriyetdailynews.com/new-kaan-fighter-prototype-makes-maiden-flight-230984",
+   "score": 9,
+   "star": false,
+   "age_hours": 2.4,
+   "summary": "Türkiye's domestically developed fifth-generation fighter jet KAAN P1 prototype successfully completed its maiden flight in Ankara."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' önerisi",
+   "link": "https://www.bbc.com/turkce/articles/cq144lglv328o?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.6,
+   "summary": "Turkey is exploring alternatives to the 'Made in EU' regulation, which prioritizes European origin products, with a roadmap for its automotive industry."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı",
+   "link": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss",
+   "score": 6,
+   "star": false,
+   "age_hours": 19.0,
+   "summary": "In a 'political espionage' case, Merdan Yanardağ was granted house arrest, while Necati Özkan, Ekrem İmamoğlu, and Hüseyin Gün remain in custody."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Ga. panel urges move to hand-marked ballots",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLWc2emdPZ3lZdk5XNkhVdk1GbnRzNDdNTC12VXpub19iRmZ2eDhNYzJNc1JyQlp2TkFTcHZuRTJBMEI4QUNheTN6MENsYUNQSWtIb1BGQlB4aWRESTJwYmRmSlY4eHNwS0NzaHlBWlFUZjNDcGVMNlRmWl9waE5SM3RGWEstQUJpOFhJTExvdVplOHlPa2FyUjRCN0NBcWtnb1RGcFNSekhtNHNGRkloLWtpbmt3WXN1eGpwMTlLakRBZDBsUWZ1WA?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 2.6,
+   "summary": "Georgia panel recommends a move to hand-marked paper ballots for elections."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "South Georgia Democrat appeals ruling overturning his election win",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGx2V1pZVm5LM3FxWU14dnFaOWJ2WE5IeW5xWHVNeFBZN1NWSTVxVUZ3cVZrcmhGeEZFOG9sWENhaWZPVldUZjljNjZ1ZUpRcWxLZ09mQV9mREh0ODlYQ3dkT2lCX3kzMlVZNy1QcFpBekw0cFZKS2pqa3Z5czBFWXZZSTJJMUo0LU5WSlRnMEpCZktpcjdJeVE0VWpLUFc3bDJxXzBMQkJFZVh2VVpJOHZzYlZibldvTFRSZXVIT3FvSXpwNFNCUU5RckFwUGhw0gHkAUFVX3lxTE15ZnVvOEZtZWFBUTNjdVRXalI5NUdXZmMxSVdQZzZkOURpWVU5ZEZfdHI0WEhUNW9PNThlaElDSGJlRXVFcTd1MmNLRi1jem9VODlCU2NTd2c4SjZPblJQRUdJLVhCYVQ4ZmFtdUp2UGFtRVdidVFvRHJOVkZ5X0RYS1UtbTNhc1NaSkVhQzFVa3R4LVRPWng3dmFFbUdTNEdUaE51MHgzMlAtb3UzdzBPWGdZSWxyQVN3aWtmNmR4d0lTWUZwQkYtY2ZXTmp3YWpGZkE5U29BS0dUU0ZaOVNXNkFQZQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 17.9,
+   "summary": "A South Georgia Democrat is appealing a ruling that overturned his election victory."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Worried about artificial intelligence? A Georgia Tech expert talks AI threats",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT09fV1d2SzJLcW9teFJBZHdtNlBEbDFOMTRiWjdEeXB5UDNPVFZVWkxQZmJWYThCZmFvMlhCbUJYSDUtR1RxcWZodEpLamtXZXd5MDJ0UGpXdHdkMjRIemR4MzRxcHJLZEVSaWR1dDdudVMwMjNFTkVEOGg0RzFPS29vSG8zVDJHWWZMZ0hZRWtub3RzS3A0eEplaGNjcllBV09sTEpSOTBITlBmVjlj?oc=5",
+   "score": 5,
+   "star": false,
+   "age_hours": 2.4,
+   "summary": "A Georgia Tech expert discusses potential threats posed by artificial intelligence."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Jonesboro City Council votes to remove mayor of Georgia town",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVlNWDZzXzkzc1BPNnhaRWVZOUQ3dG93TlR2dS1XT2xIemk3OXVjcjU5ZE81ZGNVa1FJZEhka3RNQ1J5dWptSWJsRUo1aVRjejRDS2pYME5ydS1ZUGFwV3o3VG9Xd1pLQWpScXd2STR5WVBraVBmQzhNV3A1Zmk4VWVXNkg?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 15.4,
+   "summary": "Jonesboro City Council votes to remove the mayor of the Georgia town."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 52.1,
+   "summary": "China warns of countermeasures if the U.S. enacts Congress' AI export controls."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "South Korea Sends America a Warning About A.I.",
+   "link": "https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.2,
+   "summary": "South Korea's AI approach risks ceding global influence to China, warns an opinion piece."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Demirtaş: Kimseden bir talebimiz yok, biz bu ülkeyi yönetmeye talibiz",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRzZnb0o3SWp0U3kwellXZmQtT1A5NjNiSHhfd01FLWdsX1RpNGdacklITzZyRktwOW5iUE15WHdmcUwtN010OUpXZ1BKeWNwR3dEVmxqbXY5R2k3TUR1R2E5V0lFeGpwMWhJcnYxSXE2TlVLU2xPSElsQ0VpUjF2NEF4U000cmZxWHBhZVZYLXZYemEtSVlfQkVTWnFmYlhtTm9JYWw4WWt1R1ZlQlVRNFgydWxjcmt2QlFlU3pXY0c?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 56.6,
+   "summary": "Demirtaş declares they have no demands but aim to govern Turkey."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "AI safety researcher discusses OpenAI shutting down one of its models",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 55.7,
+   "summary": "An AI safety researcher discusses OpenAI shutting down one of its models."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Karar yazarı Elif Çakır: Türkiye anayasal bir devlet değil, yazılı anayasası olan bir devlet",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDNCaHhEeE5GSkpVNlZUOU1IcmxzSW9tMGdqeFY5VDlkN0REYkhjdUs2X3JsRGthVU9qUDJmRnFZMGhiM0ZoSGVaSXQyX0hsaGZEc3dHeGh6SWxORGV5d2VTalBBeldNdFBuQzQtZ1c5dmlEbURhMXE3NUxRQjZ0cFVoS2ZwbENIVVM5VFNsbkU5MVlZV1FiMERnMUtJQlF5cW1yekN0dnNFZGNCNWZKd1RYYjVxdzNUNXBPZXdVOFZ0UQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 37.5,
+   "summary": "Karar writer Elif Çakır states Turkey is not a constitutional state, but one with a written constitution."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-24T17:25:54.506150+00:00",
+ "seconds": 24.9
+}
