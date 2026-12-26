@@ -1,0 +1,1067 @@
+{
+ "started": "2026-12-26T16:37:34.829114+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 413
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 18,
+   "unseen": 15,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 26,
+   "in_window": 11,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 16,
+   "unseen": 16,
+   "sent": 16,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 8,
+   "unseen": 8,
+   "sent": 8,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 3,
+   "unseen": 3,
+   "sent": 3,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 54,
+   "in_window": 46,
+   "unseen": 39,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 36,
+   "unseen": 36,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 27,
+   "in_window": 27,
+   "unseen": 27,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 75,
+   "in_window": 42,
+   "unseen": 42,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 52,
+   "in_window": 51,
+   "unseen": 50,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 82,
+   "in_window": 74,
+   "unseen": 73,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 35,
+   "unseen": 34,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 8,
+   "in_window": 8,
+   "unseen": 8,
+   "sent": 8,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 43,
+   "in_window": 43,
+   "unseen": 42,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 17,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 50,
+   "in_window": 49,
+   "unseen": 48,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 38485,
+  "completion_tokens": 3574,
+  "cost": 0.005278100000000001,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 6652,
+    "completion_tokens": 719
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7730,
+    "completion_tokens": 673
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9411,
+    "completion_tokens": 567
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5051,
+    "completion_tokens": 618
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 4568,
+    "completion_tokens": 703
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5073,
+    "completion_tokens": 294
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 82,
+   "picks": 15,
+   "position_quintiles": [
+    5,
+    0,
+    0,
+    4,
+    6
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 10,
+    "PBS NewsHour": 16,
+    "NPR": 8,
+    "ProPublica": 3
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "PBS NewsHour": 5,
+    "NPR": 5
+   },
+   "zero_pick_sources": {
+    "AP": [
+     "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Ho",
+     "Weekend pause in violent storms as skies reload for early week impact on East and West coa"
+    ],
+    "BBC": [
+     "US storm continues to disrupt holiday travel",
+     "Bruce Willis' wife calls for US dementia registry",
+     "Rare pygmy hippo born at Virginia zoo days before Christmas"
+    ],
+    "ProPublica": [
+     "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+     "The Most Read ProPublica Stories of 2026",
+     "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 89,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    1,
+    5,
+    3,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 17,
+    "AP": 13,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 3,
+    "Guardian": 2,
+    "BBC": 3,
+    "AP": 4,
+    "Reuters": 3
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 101,
+   "picks": 15,
+   "position_quintiles": [
+    12,
+    3,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 20
+   },
+   "by_source_picks": {
+    "HDN": 11,
+    "BBC Türkçe": 3,
+    "Cumhuriyet": 1
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "Dün Mersin bugün Niğde: Kahreden haberler peş peşe geliyor",
+     "Balıkçıların ağına takılan yavru fok denize bırakıldı",
+     "Baltık Denizi’nde Rus keşif uçağı alarmı: Polonya savaş uçakları havalandı"
+    ],
+    "T24": [
+     "#uol",
+     "Fon vurgununda bir tahliye daha: Eski Takasbank Genel Müdürü Yunus Arıncı tahliye edildi",
+     "Salah'ın Noel paylaşımına bir eleştiri de Arda Güler'den geldi: Milyonlarca insan bizi izl"
+    ],
+    "Now TV": [
+     "Yeraltı Dizisi 28 Bölüm",
+     "Anne Yarısı Dizisi 13 Bölüm",
+     "Duruşma günü “diploma” açıklaması... 26 Aralık 2026 Çalar Saat Hafta Sonu"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  },
+  "atlanta": {
+   "candidates": 73,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    2,
+    3,
+    3,
+    3
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 23
+   },
+   "by_source_picks": {
+    "AJC": 4,
+    "WSB-TV": 6,
+    "GPB": 5
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "opinion": {
+   "candidates": 68,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    2,
+    0,
+    1,
+    8
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 8,
+    "BBC": 24,
+    "T24": 14,
+    "AJC": 2
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "NPR": 1,
+    "BBC": 1,
+    "T24": 6,
+    "AJC": 2
+   },
+   "zero_pick_sources": {},
+   "score_min": 5,
+   "score_median": 6,
+   "score_max": 8
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 8,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 15,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 75,
+  "groups": 52,
+  "size_histogram": {
+   "1": 41,
+   "2": 5,
+   "3": 3,
+   "4": 1,
+   "5": 1,
+   "6": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-45",
+    "cluster_size": 2,
+    "similarity": 0.07,
+    "source": "HDN",
+    "section": "turkey",
+    "title": "Russian missiles hit Kiev after Christmas truce ends"
+   },
+   {
+    "cluster": "cluster-45",
+    "cluster_size": 2,
+    "similarity": 0.07,
+    "source": "BBC Türkçe",
+    "section": "turkey",
+    "title": "Rusya, Noel ateşkesinin sona ermesiyle Ukrayna genelinde yeniden saldırılara başladı"
+   }
+  ],
+  "cross_section": [],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "U.S. and China agree to extend their trade truce for 6 months"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-1",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-6",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-11",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Ahead of 2028, Vance navigates the VP trap"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-18",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Al Jazeera network banned from operating in Pakistan"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-30",
+    "members": [
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-43",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "ABD ile Küba arasında gerilim neden yüksek?"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "US warship spotted off Cuba as Trump weighs military action"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-45",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Russian missiles hit Kiev after Christmas truce ends"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Rusya, Noel ateşkesinin sona ermesiyle Ukrayna genelinde yeniden saldırılara başladı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-53",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "2 dead in crash that closed GA 400"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "2 dead in multivehicle Ga. 400 crash near Lenox Road exit, Atlanta police say"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.39,
+    "a": "Guardian: Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+    "b": "HDN: Russian missiles hit Kiev after Christmas truce ends"
+   },
+   {
+    "similarity": 0.37,
+    "a": "Reuters: Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+    "b": "HDN: Russian missiles hit Kiev after Christmas truce ends"
+   },
+   {
+    "similarity": 0.37,
+    "a": "GPB: Russia hits Kyiv with missiles after Christmas truce ends",
+    "b": "HDN: Russian missiles hit Kiev after Christmas truce ends"
+   },
+   {
+    "similarity": 0.33,
+    "a": "AP: Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce v",
+    "b": "HDN: Russian missiles hit Kiev after Christmas truce ends"
+   },
+   {
+    "similarity": 0.25,
+    "a": "PBS NewsHour: Trump administration says the U.S. and China have agreed to extend their trade t",
+    "b": "PBS NewsHour: Trump says he'll sign chips export bill after announcing extension of trade truc"
+   },
+   {
+    "similarity": 0.23,
+    "a": "BBC: Russia resumes strikes across Ukraine after ceasefire ends",
+    "b": "HDN: Russian missiles hit Kiev after Christmas truce ends"
+   },
+   {
+    "similarity": 0.21,
+    "a": "PBS NewsHour: Trump says he'll sign chips export bill after announcing extension of trade truc",
+    "b": "NPR: U.S. and China agree to extend their trade truce for 6 months"
+   },
+   {
+    "similarity": 0.2,
+    "a": "AJC: Guest Column: Iranians deserve the right to choose their own future",
+    "b": "AJC: Guest Column: Uniting Union Pacific and Norfolk Southern could fuel Georgia’s fa"
+   }
+  ]
+ },
+ "repairs": {
+  "mixed_news_opinion": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+   "link": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+   "score": 9,
+   "star": true,
+   "age_hours": 66.2,
+   "summary": "Trump administration announces US and China will extend trade truce for six months until July 10, 2027."
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "score": 9,
+   "star": false,
+   "age_hours": 29.7,
+   "summary": "Trump will sign bill restricting China's chip access but will use discretion on which chips to sell."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+   "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 20.3,
+   "summary": "US chip crackdown could buy time in AI race with China, extending US lead by nearly two months."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
+   "score": 8,
+   "star": false,
+   "age_hours": 17.0,
+   "summary": "Brooks and Capehart discuss Congress, Trump, and AI threats in 2027."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+   "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.6,
+   "summary": "Lawmakers forced record votes by commandeering the House floor, using a tactic that had yielded little success."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+   "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 45.8,
+   "summary": "Trump's push to expel Somali immigrants shows his strategy of targeting nationalities and walling off communities."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 24.5,
+   "summary": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing, speaking of conflict and loneliness."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Boko Haram attack kills dozens of Chadian soldiers",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRWNCNktJWWRnZDdCOFhrVmczZlBsYjA3WXNCV0ZoN0ZIYzlGLW5uNGpoYzMyOURYeDBOWU0ycmk5OHo5NWJ3b0tZTmRGcVlreFhYTWhYTzF0Z3FrTUlCRHdtWk5QMHo3Z05iS2JhNFA0VjFtYlE2a1hBN0lkbVNMa21Oa1RqRFRac2Rnc3NNRQ?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.0,
+   "summary": "Boko Haram attack kills dozens of Chadian soldiers."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.3,
+   "summary": "The human cost of Putin's war in Ukraine is borne far from Moscow, with thousands of soldiers' deaths marking remote Russian towns."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.7,
+   "summary": "Pakistan shuts down Al Jazeera's Islamabad bureau, citing regulatory violations after government criticism."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 0.9,
+   "summary": "At least 19 killed during Christmas Day stampede in Nigeria after a large crowd gathered for holiday packages."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Erdoğan unveils housing and infrastructure plans for İzmir",
+   "link": "https://www.hurriyetdailynews.com/erdogan-unveils-housing-and-infrastructure-plans-for-izmir-231041",
+   "score": 8,
+   "star": true,
+   "age_hours": 4.1,
+   "summary": "President Erdoğan announced urban renewal, a new hospital, and a second ring road for İzmir."
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "title": "Yeni yılda zam yağmuru: Köprüden otoyola, pasaporttan IMEI harcına zamlar kapıda!",
+   "link": "https://www.cumhuriyet.com.tr/ekonomi/yeni-yilda-zam-yagmuru-kopruden-otoyola-pasaporttan-imei-harcina-zamlar-kapida-2568308",
+   "score": 6,
+   "star": false,
+   "age_hours": 0.8,
+   "summary": "Price hikes are expected in the new year for tolls, passports, and IMEI registrations in Türkiye."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "ABD ile Küba arasında gerilim neden yüksek?",
+   "link": "https://www.bbc.com/turkce/articles/cklyy480g38qo?at_medium=RSS&at_campaign=rss",
+   "score": 5,
+   "star": false,
+   "age_hours": 14.6,
+   "summary": "US President Trump's threats of military action and naval exercises near Cuba are escalating tensions."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Finlandiya, şüpheli füzenin düşürülmesinden günler sonra Rusya'yı yeni bir hava sahası ihlaliyle suçladı",
+   "link": "https://www.bbc.com/turkce/articles/c60qq0994qzvo?at_medium=RSS&at_campaign=rss",
+   "score": 5,
+   "star": false,
+   "age_hours": 2.6,
+   "summary": "Finland accused Russia of a new airspace violation shortly after identifying a downed object as likely Russian."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Atlanta commits $50 million for new housing, Dickens says will support about 2,000 homes",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS3VVY1JmREhfaUJHcnRuUFpfRWVwWlN0UGU0NlNUX29WZmNTeUhKb19qTWRTSzFxdWJEVThaQnhkX2N4RGFOeUZ6SmdURDRTeUhydWItWHU3dkotWndQUVhJNnZpYkcyR0Z0VlYyRW9sRWxkZ2dnU2VubUYwT1RadF9kWlh1WlF2OFliYkF1OERnb242OUk4Ml9aeFFDNVhBeDRXRGZKWGU1R1dIVU5TVlU4c2JMTjNSZlhVbjB6YlFzVktKWTdQdDIxbkI2VklfV0NrbmZoRUhwLUlrcjdRSlBRZFbSAfgBQVVfeXFMUE5fOGJzR0llaGhOblN4Q1F4ZWd3MW90MC1adWtLSjBxZVRrOUdBUVhWZXdKZ3BTeWpBcG8wcmp3blpQdm9MdFYteXVlcWRSRU5iZEFhLVJETlJfWHRDMGRzamU5OUF1dVlyT0txMUhUc0ZaeVRfU0hGNlVxcF9ZRnNrWVVfTW5XUWlLRTdiUUc3S3VzTHR2YWNiYjlSLXAyNmVCbjUyZnRlcjFYRUItWm5LbG45WTF6bWxtYk4tWE9rQ1NfWWtUOTVjRmxuQUxuVUd6b0QwbTFSRVl4aE5XMWJZeW1oX1VvOHNvN1NOaWg1YUxPLUNrNVg?oc=5",
+   "score": 7,
+   "star": true,
+   "age_hours": 22.9,
+   "summary": "Atlanta commits $50 million for new housing, supporting about 2,000 homes."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Guest Column: Iranians deserve the right to choose their own future",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFcVpscjVqV3VmSHJ1Ni1jNVJhNkNTYTF3bW4yUnZVSUVYNXFybG5zRV9wanZwSVRoSDA1ZE51WVZkZF9VZDFJMHduMFYxbExJMHZmVkF5ZmV3c1hTV3VFMjV6SU13ZmZ2QjlVQ2dtVjA?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 28.6,
+   "summary": "Guest Column: Iranians deserve the right to choose their own future."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Faith leaders warn AI personhood would harm society",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVM4UjVHQjRQTnA3MmVMTUJNeTNJZ0FqZWlXZ1hrQjNnUkRyYS10amt2QW8ycC0tM290MC1fUmN1X2Y4cTlzbWgzLXVnMENHWGk5ajlnVWVPOEJrX0FIaWxEZks4cnlueUQzREduSWxIbU1xZlZNMExISVo3T3R0dmptLW1BOGJkTDAyWWt5ZDk?oc=5",
+   "score": 5,
+   "star": false,
+   "age_hours": 18.0,
+   "summary": "Faith leaders warn AI personhood would harm society."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Guest Column: Uniting Union Pacific and Norfolk Southern could fuel Georgia’s farms",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTdqdUhwcWVUZHltR0s5VmJuek9sdWhvNFJhR29hQ29OQnVWTm5jVmdHY2V6X29qVmxhdnZKOXBEcjZteDJGY3p1Zk1lQkRseVlXdWlNVTN0RUV5Z2x4cDlMUnNLTV9pbDRsYVd0aDctT0VINHVpLXpUUVUxbTBXQzZEcDJsUnZr?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 29.1,
+   "summary": "Guest Column: Uniting Union Pacific and Norfolk Southern could fuel Georgia’s farms."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
+   "link": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
+   "score": 8,
+   "star": true,
+   "age_hours": 4.6,
+   "summary": "Gulf and Muslim states could negotiate their own deal with Iran, and a separate one with the US, benefiting both sides."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Aslı Atasoy | Gazeteci İbrahim Varlı: Orta Doğu’da ‘çim biçme’ dönemi bitti, topyekûn imha başladı",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzhOaWR0U3J2ZXhOcEJjbmIxTWRCaF8yMkpQN2ppV3dyUmdHU3BJajk1b3FrOWg0TjRhRVhhY1RFTXlfMl85RTNhdnotRWtRZ2pzQnBZOWVieXJsYzYtZ0lMb0xmNjA1RGV4c0h1dVhfM3R5ZDl5ZWt3cVQtTTRtZVd0My1IOUZ1VFlJc3dHOFgtRkRqVUd0M0JkZlBFako4NWFJY1hpMkZNWkhSb1Z5QkJXNkFJMW9la3NOaGhiNjcxZw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 43.6,
+   "summary": "Journalist İbrahim Varlı states the era of 'mowing the lawn' in the Middle East is over, replaced by total destruction."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "John Simpson: Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ycmdvMVpGNHJ3X0UwWDlkdFlZbDRPWkNhazdvQ1ZmempjRWtfOFdVcUFPem94UzJzUEYtZ0c2YVE1eFRnZDMzWGxndzF6bzVBY2E2S0d2N0tJVUU?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 40.6,
+   "summary": "John Simpson argues that seemingly unshakeable world powers may be more fragile than they appear."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Democratic-led states are pulling troops from Trump’s D.C. mission",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTDdEelo3d05INzBmWFNiLVhjdGtCLUxndlN2a0dqOW1pMnRVX0ZLVF9sanV2T20wMmJYRElMZGhHRVYyRzA4MUNlaFhMMU53dkFhaXplN1FEU3JkeWprOEFCUmtlU0ExZ052NWNubFQxbUkyMmpsTmRtUmZxeTRNSjI0ZlY4d0w1XzRUMkFpaDI4UjNnTmpudk1rSGNaWS03OFJTNFhTUS1EZHl2VWx6eVNsOWpXSi1Ga2VDeld6Q3VsQ2pjSUJsXw?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 49.9,
+   "summary": "Democratic-led states are reportedly withdrawing troops from a mission in Washington D.C. involving Donald Trump."
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sNU9QYTdpSU9GUzNlejZjdnBUTk5ETlRYakVWZHZRZjJWZXdyZ0w2ak1GeC05ai1vMF9MMVJSQTJ3NW9TUVlkU1JCbG5VMTRGLWVTaXZWWXBDNFBfLUplZy1ZZ0h1aWt4a0ZyWG1lWlpqdnE5UE1vcDh0NG9XQQ?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 58.1,
+   "summary": "The US and China have agreed to extend their trade truce for an additional six months."
+  }
+ ],
+ "repeats": [
+  {
+   "similarity": 0.72,
+   "today": "U.S. and China agree to extend their trade truce for 6 months",
+   "earlier": "US-China trade truce extended by six months",
+   "earlier_date": "2026-12-24"
+  },
+  {
+   "similarity": 0.67,
+   "today": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6",
+   "earlier": "US-China trade truce extended by six months",
+   "earlier_date": "2026-12-24"
+  }
+ ],
+ "finished": "2026-12-26T16:37:55.699558+00:00",
+ "seconds": 20.9
+}
