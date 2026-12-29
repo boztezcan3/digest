@@ -1,0 +1,1208 @@
+{
+ "started": "2026-12-29T18:16:05.645994+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 418
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 23,
+   "in_window": 17,
+   "unseen": 17,
+   "sent": 17,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 12,
+   "unseen": 12,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 56,
+   "in_window": 56,
+   "unseen": 56,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 40,
+   "unseen": 40,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 27,
+   "in_window": 27,
+   "unseen": 27,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 14,
+   "unseen": 14,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 91,
+   "in_window": 65,
+   "unseen": 65,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 74,
+   "in_window": 71,
+   "unseen": 71,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 91,
+   "in_window": 82,
+   "unseen": 82,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 29,
+   "unseen": 29,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 7,
+   "in_window": 7,
+   "unseen": 7,
+   "sent": 7,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 51,
+   "in_window": 33,
+   "unseen": 33,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 23,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 22,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 72,
+   "in_window": 69,
+   "unseen": 69,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 7,
+   "in_window": 7,
+   "unseen": 7,
+   "sent": 7,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 39387,
+  "completion_tokens": 3169,
+  "cost": 0.0052063,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 7147,
+    "completion_tokens": 711
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7032,
+    "completion_tokens": 514
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 9047,
+    "completion_tokens": 575
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5220,
+    "completion_tokens": 608
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 6263,
+    "completion_tokens": 486
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 4678,
+    "completion_tokens": 275
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 89,
+   "picks": 15,
+   "position_quintiles": [
+    8,
+    1,
+    4,
+    2,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 17,
+    "PBS NewsHour": 12,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 8,
+    "AP": 2,
+    "BBC": 3,
+    "PBS NewsHour": 2
+   },
+   "zero_pick_sources": {
+    "NPR": [
+     "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+     "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+     "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+    ],
+    "ProPublica": [
+     "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Stil",
+     "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested The",
+     "10 Stories Behind Our Journalism This Year"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 77,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    2,
+    0,
+    3,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 13,
+    "Guardian": 20,
+    "BBC": 13,
+    "AP": 6,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 6,
+    "Guardian": 3,
+    "AP": 1,
+    "Reuters": 5
+   },
+   "zero_pick_sources": {
+    "BBC": [
+     "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "How the rivalry between the US and Cuba began"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 97,
+   "picks": 15,
+   "position_quintiles": [
+    12,
+    3,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 24,
+    "Now TV": 17
+   },
+   "by_source_picks": {
+    "HDN": 12,
+    "BBC Türkçe": 3
+   },
+   "zero_pick_sources": {
+    "Cumhuriyet": [
+     "31 Aralık'ta noterler açık mı? 31 Aralık Perşembe noterler kaça kadar açık?",
+     "Eski Galatasaraylı futbolcu Sabri Sarıoğlu'nun acı günü",
+     "2 polisi şehit etmişti: 'Cezai sorumluluğu' tam çıktı!"
+    ],
+    "Sözcü": [
+     "EYT’yi kaçıranlar için yeni formül: Gözler kritik tarihe çevrildi",
+     "Vergiden kurtulmak için bütün kasabayı beyaza boyadılar",
+     "Altını olanlar dikkat: Ünlü ekonomist 2027 için tarih verdi"
+    ],
+    "T24": [
+     "#manas enerji",
+     "CANLI | Atilla Güner’le Akşam Baskısı’nda neler var?",
+     "CANLI | Fon vurgununda yeni iddialar neler; Özlale, Hulusi Akar’a ne yanıt verdi?"
+    ],
+    "Now TV": [
+     "Ömür Usta Dizisi 14 Bölüm",
+     "Efsane Futbol Programı 61 Bölüm",
+     "Yeraltı Dizisi 28 Bölüm"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 24,
+    "GPB": 25
+   },
+   "by_source_picks": {
+    "AJC": 2,
+    "WSB-TV": 5,
+    "GPB": 8
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "opinion": {
+   "candidates": 81,
+   "picks": 13,
+   "position_quintiles": [
+    7,
+    2,
+    0,
+    2,
+    2
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 7,
+    "BBC": 25,
+    "T24": 22,
+    "Sözcü": 7
+   },
+   "by_source_picks": {
+    "NYT": 7,
+    "NPR": 1,
+    "BBC": 1,
+    "T24": 4
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "Alışverişte, trafikte ve araç kiralamada yeni dönem: Sayılı günler sonra yeni kurallar dev",
+     "Medaim Yanık kimdir? Prof. Dr. Medaim Yanık neden öldü? Medaim ne demek?",
+     "Prof. Dr. Medaim Yanık'tan acı haber"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 6,
+   "distinct_events": 10,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "global": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 7,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 2,
+   "distinct_events": 14,
+   "taken_by_earlier_section": 3,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 1,
+   "distinct_events": 2,
+   "taken_by_earlier_section": 1,
+   "stopped": "ran out of events"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 71,
+  "groups": 32,
+  "size_histogram": {
+   "1": 23,
+   "2": 5,
+   "3": 1,
+   "5": 1,
+   "7": 1,
+   "23": 1
+  },
+  "auto_merged": [
+   {
+    "similarity": 0.4,
+    "a": "AP: With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisp",
+    "b": "NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan"
+   }
+  ],
+  "weak_links": [
+   {
+    "cluster": "cluster-13",
+    "cluster_size": 5,
+    "similarity": 0.01,
+    "source": "Reuters",
+    "section": "global",
+    "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike"
+   },
+   {
+    "cluster": "cluster-68",
+    "cluster_size": 3,
+    "similarity": 0.01,
+    "source": "T24",
+    "section": "opinion",
+    "title": "Tutuklanan gazeteci Sabahattin İsmail’in X hesabından: Rüşvet ve peşkeş konularını yazdım"
+   },
+   {
+    "cluster": "cluster-13",
+    "cluster_size": 5,
+    "similarity": 0.02,
+    "source": "BBC Türkçe",
+    "section": "turkey",
+    "title": "BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.03,
+    "source": "BBC",
+    "section": "opinion",
+    "title": "Newspaper headlines: Trump's 'Cuban missile crisis' condemned"
+   },
+   {
+    "cluster": "cluster-0",
+    "cluster_size": 23,
+    "similarity": 0.04,
+    "source": "AP",
+    "section": "global",
+    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture"
+   },
+   {
+    "cluster": "cluster-13",
+    "cluster_size": 5,
+    "similarity": 0.04,
+    "source": "AP",
+    "section": "us-politics",
+    "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.04,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Trump’s Strikes on Cuba Are a Cold War Trap"
+   },
+   {
+    "cluster": "cluster-0",
+    "cluster_size": 23,
+    "similarity": 0.05,
+    "source": "GPB",
+    "section": "global",
+    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down"
+   },
+   {
+    "cluster": "cluster-0",
+    "cluster_size": 23,
+    "similarity": 0.05,
+    "source": "NYT",
+    "section": "global",
+    "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.05,
+    "source": "NPR",
+    "section": "opinion",
+    "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack"
+   },
+   {
+    "cluster": "cluster-0",
+    "cluster_size": 23,
+    "similarity": 0.06,
+    "source": "BBC Türkçe",
+    "section": "turkey",
+    "title": "Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.07,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Trump Attacked Cuba. What Now?"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.08,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "‘Here We Go Again’: Anger After a U.S. Attack on Cuba"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.09,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Mark Kelly: Time to Stop This Reckless President"
+   },
+   {
+    "cluster": "cluster-58",
+    "cluster_size": 7,
+    "similarity": 0.09,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "Trump’s Attack on Cuba Is Illegal and Undisciplined"
+   },
+   {
+    "cluster": "cluster-0",
+    "cluster_size": 23,
+    "similarity": 0.1,
+    "source": "NYT",
+    "section": "global",
+    "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts"
+   },
+   {
+    "cluster": "cluster-4",
+    "cluster_size": 2,
+    "similarity": 0.1,
+    "source": "NYT",
+    "section": "us-politics",
+    "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes"
+   },
+   {
+    "cluster": "cluster-4",
+    "cluster_size": 2,
+    "similarity": 0.1,
+    "source": "NYT",
+    "section": "us-politics",
+    "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "atlanta",
+     "global",
+     "turkey",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-13",
+    "sections": [
+     "global",
+     "turkey",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "The U.S. Attack on Cuba"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Why Trump Ordered Strikes on Cuba"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and Chin"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Is the US attack on Cuba legal?"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Law Experts Condemn Strike on Cuba"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Experts and officials question what’s next after Trump’s strikes on Cuba"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "China condemns US strike on Cuba but hails steady ties with Washington"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Atlanta protesters divided over U.S. military strikes against Cuba"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Democrats pan Trump strikes in Cuba; local reaction is mixed"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Georgia Tech professor weighs in on U.S. attack on Cuba"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-4",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-6",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-11",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "us-politics",
+      "title": "Georgia-senator led bill aimed at protecting military spouses signed into federal law"
+     },
+     {
+      "source": "AJC",
+      "section": "us-politics",
+      "title": "Trump signs Warnock’s bill ending remarriage penalty for military widows"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-13",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-20",
+    "members": [
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Gaza death toll hits 75,000 as Palesitnians face another year of uncertainty"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-44",
+    "members": [
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye to introduce stricter food inspections, labeling rules in 2027"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-58",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Mark Kelly: Time to Stop This Reckless President"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Trump Attacked Cuba. What Now?"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Trump’s Attack on Cuba Is Illegal and Undisciplined"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "Trump’s Strikes on Cuba Are a Cold War Trap"
+     },
+     {
+      "source": "BBC",
+      "section": "opinion",
+      "title": "Newspaper headlines: Trump's 'Cuban missile crisis' condemned"
+     },
+     {
+      "source": "NPR",
+      "section": "opinion",
+      "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "‘Here We Go Again’: Anger After a U.S. Attack on Cuba"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-68",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "\"Casusluk\" davasında tahliye edilen Merdan Yanardağ: İmamoğlu, 19 Mart operasyonlarında Kılıçdaroğlu"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Sözcü yazarı Saygı Öztürk: İBB davasında kim ne kadar cezaevinde kalabilir, kimler tahliye olabilir?"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Tutuklanan gazeteci Sabahattin İsmail’in X hesabından: Rüşvet ve peşkeş konularını yazdım"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.27,
+    "a": "NYT: Trump’s Remarks on Taiwan Hint at Major Policy Change",
+    "b": "NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan"
+   },
+   {
+    "similarity": 0.23,
+    "a": "WSB-TV: Georgia-senator led bill aimed at protecting military spouses signed into federa",
+    "b": "WSB-TV: Atlanta protesters divided over U.S. military strikes against Cuba"
+   },
+   {
+    "similarity": 0.21,
+    "a": "PBS NewsHour: Drones and Monroe Doctrine among reasons Trump and officials give to justify Cub",
+    "b": "PBS NewsHour: WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to r"
+   }
+  ]
+ },
+ "repairs": {
+  "omitted_candidate": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 15.3,
+   "summary": "Trump's bombing of Havana drone stores reflects his Monroe Doctrine: 'The bottom line is, they will do as we say.'"
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.2,
+   "summary": "'Huge disappointment' or 'very hopeful': Americans have mixed feelings about the US strikes on Cuba."
+  },
+  {
+   "section": "us-politics",
+   "source": "WSB-TV",
+   "title": "Congress delays FDA food safety tracking rules designed to stop outbreaks faster",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMWt2V0pfbmhaSTVoY3d0bW5XRm1BUmYwOFJKa2NkVkRmMUpLanczQ2pmVGRZamNZTE1aX0poMGl3eGNfREhrVVd2MkhjT1RxcUt2Sy0wcmFOTUVTZ0Vsd1VWZ1ZEQmloMUxMQkdleTFSejQ5OGhIX2h1VmIxS2FuX2E5T2lSejZqQWVtVFNBNjktWGRGdDU5OVpsT2RuTUttc0dHRlBPZk9tVHR4UVN4bjJfQXp2bFFXOXdHQzRvRDU1SXZRWmd1MEk5V1Zyd2pROUVxSEpFb9IB6wFBVV95cUxQdlpsZ0t4TkV5RlBDRjBDbExyU0h0YlBXZTExRU5zLVJOZnFJWWh4NldZOXN5aUpYdmxPbE1nenhyYkJqVlhxM1k4RUF3Um92ZG04OGhOYTg4WDlXb2JwX1dIODFGNVdxallPbDVIQnJLUEN6U042dGVoTmpVekRYNzFiUXEzWmpIQllMd2s2dDBYVDltVWlPelpUem9JMTlLdUtnc2IzY0g4OEo0b2huUjQtWlFseWRobE5La3piV3Q4b0d1TC1KZVZMaV9BZ1JSRDh6MWdZcGdhNUxzMENTQzIyRWw4WExqVVZZ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 18.5,
+   "summary": "Congress delays FDA food safety tracking rules designed to stop outbreaks faster."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 1.0,
+   "summary": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint."
+  },
+  {
+   "section": "us-politics",
+   "source": "AJC",
+   "title": "Trump signs Warnock’s bill ending remarriage penalty for military widows",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaktzLVYyVkt1eFZCckVtOFdVTW5ZWUdyUmZWNmZiYkwzdG5aMmo5OTBHR2NmWmJmNGFIUE1aMGoyQ0dfSHQtWUw1REpMaktxX3kxVmpnbnkxMWpycmpFS0VKVmM4UXFrdU4ydEtyemJPdG9jSEpFOEJCc0RRcktlYnVuT2ctMlA2REFsZmhldTkxZkNNTjBwNFB1RnVjTHdBbFJEX0lkX09rNE5zdVE?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 8.3,
+   "summary": "Trump signs Warnock’s bill ending remarriage penalty for military widows."
+  },
+  {
+   "section": "us-politics",
+   "source": "GPB",
+   "title": "What the first Muslim U.S. senator will mean to these American Muslims",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbk4zaHJ6MElpYWwwaUxtY1RoeGZTcEs0MlllWGJaOGRVUEp3cVQtT1hhWGdzTDJteWppRUYya2lIYVdINjVCSlBYdmdka0hmLV93RjFhQnZlVFcwVFNfRlhqZHQ2ajlpZzZwZGFEaGlLc3JsNHVVeE0wYXB2QTRaLVJvNUhSbzUzZ1plZWc2Ykkxdll1TmF1QzEwUHpHRUx3UVUw?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 2.3,
+   "summary": "What the first Muslim U.S. senator will mean to these American Muslims."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQmRGYWgxb21aelZyM0VsT0tkeEN6WVBhX3haTzB1aTR0Y1RyRVc5dkJGQi1na0hvcXlKa1RPMFhvcGZqTklfRjFBUXBkWURCX2ZOckY3clVYVDBMc3pwM0JVaEJteUVZcXpjaTdEajMzbXFfSmczSEV0am1BOWJpOENlZUdGX2MyVW9vSVhZN1JGdU1WNjVqMkUtbG1xQQ?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 11.3,
+   "summary": "Palestinian death toll from the Israel-Hamas war has reached 75,000."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2MzZkRxOXA0OVB2d1RMRERNMVNGM1Rzb3JpOF9GbmZxWGJ2MVplNUIxRDQwRlFZYkc1NzlHWWJBVnNBOUNmMnNBTGdLaXFwaDdVYW1OdFVMc28zN1BfNzR4UG1BSFJEaTYwTE9TWHMxSTlKMk41WU1SVFBPeUxQdkdsdkE5WWd5VWhXLUZBVEZiVHRyRVB0MDlJSW02LXljclRaaHlUU3BnUQ?oc=5",
+   "score": 9,
+   "star": false,
+   "age_hours": 11.8,
+   "summary": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Several dead as powerful storm hits East Coast with rain and snow",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFZ3Q1J2bHhwQjlqY21HQXJvSmxMWDllTmxwOHFYRlFuczJ6NkVOeWNSVTJ3SmtpNUJxUkZ6X0R6UTN5TG80NndRTEJ3cHpNZ2N6R0xnd2hzdFh3YjRTbTJ2dzNoNXBRQzFPdjlpcDFlaFJHd1hHa2Mybnd2VWtBY3cyOFJFWnVCNVZnWFlwQXluRjl4VUwyZw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 12.0,
+   "summary": "Powerful storm hits East Coast with rain and snow, causing several deaths."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQnhsdkt5NjZocG41T084SDd3NnpRWEVldFZFZ3gwNklxVENpWjhXRG1EVmd4dzIwLUtsdHBEWEJ0UFNkV3MxSlotS2lYWTZGT2REZnFZX0pLUDR3M3JSXzdwTzFTSHE1aUZjYldxUlI3SWRDRU5QamVwaC1BS0xrcUJ6RWk5RG8wRm5tY1hmS200Y3lFRGJONnZ6LUtJcDQ2V29RMmRqQVFQX3E0bnNvZndn?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 2.2,
+   "summary": "Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFl0RnRFVWRVQXRCa3ZyNTVvd2ZheXp1ZExCTk9JQnIzUk9mcklRd3dDMTdsa3VvWHRtN1EwX2JPRzByQ013Umg4b3N5eXM1dDh4TjNVc2N5M2dNSnptVkJ6bnhGMlFna2pzYVlfZXBwNWNUeHViOUFWaHN5c0NKX0lXSWtHSFVJQWJBUEI0cEhaTlZaQi1rczZn?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 8.4,
+   "summary": "Cubans in Florida rejoice, see glimmer of hope in US strike."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Erdoğan warns against uncontrolled AI growth",
+   "link": "https://www.hurriyetdailynews.com/erdogan-warns-against-uncontrolled-ai-growth-231169",
+   "score": 9,
+   "star": true,
+   "age_hours": 5.2,
+   "summary": "President Erdoğan warns of an AI \"crisis of truth\" and calls for responsible development."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?",
+   "link": "https://www.bbc.com/turkce/articles/cq144jkzdz4no?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 8.4,
+   "summary": "New food standards in Türkiye for 2027 will prevent misleading labels, especially for dairy and meat."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Delta Air Lines announces travel waiver for Cuba flights",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNME04bjhReTBkdzZLS2lHR0VzLVhRdUswVnVZTHg0ZlQwZ1hOVnZheVNYR3lZWW4tWE1tMHdmZmRyUEYxbnVHNG1UWEdReGNwX0s0Sm1PR1NCRVdOUGtuUkpZQjZPRzRMUDRKSkkzejRDUXVJRW5sLVB5ZjRuTGlPLTk0bWxKQ3k0dzR0NHdfdU9YeXBtdVRONjdtcGdWaVBtNGFwVTFYOGFQajVoMmd1SHlfcVM0elNIekxtdzd30gHSAUFVX3lxTE1fNnBORXBycGZUVG1nemZBdFpJMTNYcmJCU0k4VVR5TV9JNml4bktHYVVWNU1DUHZ5eEUtRXVvU2RZTHpWTUdia0Z3aDgtWm9aNk9kQUhQUUdnSDZNQVVfTUJGQ3otMHlRVmpkR2RWay1YWnozeVJnR1dJeGtHVlhFLXlWX3gtNGV1SDNLX211YlpHYVdoUEpsY09hSV9pQk1haGNuMHlTZEpTWEhTQW9kQUE5Mjl5VHJjdi03dnJVOWluRzNXOHZqWWZHalRIVG1MUQ?oc=5",
+   "score": 7,
+   "star": true,
+   "age_hours": 5.3,
+   "summary": "Delta Air Lines announces travel waiver for Cuba flights."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Mark Kelly: Time to Stop This Reckless President",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 1.7,
+   "summary": "Opinion: Mark Kelly urges action against President Trump's reckless and half-baked rationale for attacking Cuba."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Medya Ombudsmanı | Faruk Bildirici | Trump’ı sansürleyip gerçeği çarpıttılar",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWVCUm53X1pTNXRJWllIMGVCVmNBLS1mNlZkT19PdUlIY1pOOFJJeno2SWlidC1VUm1VZHZGMkViY1NCcVVnVDlRNGdzOHJKUmhjM0VEeEFQRGRFc0pDM2FKQUh5STExMWgyUmNmOTkxVnlXUHJybVVHNUNwUE1xbjFmRjktYmk2eXpHU3p2VWJjOWFPb3ZOYWpXc2dvUWFJZVQteVgzdw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 45.3,
+   "summary": "Media Ombudsman criticizes censorship and distortion of facts regarding Trump's actions."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "I Backed the Cuban Revolution. It Betrayed Us.",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/cuba-revolution-castro.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.1,
+   "summary": "Opinion: A former supporter of the Cuban Revolution shares how it betrayed them, becoming a dissident."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "\"Casusluk\" davasında tahliye edilen Merdan Yanardağ: İmamoğlu, 19 Mart operasyonlarında Kılıçdaroğlu'nun onayının olduğunu düşünüyor, ben de aynı kanaatteyim",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeG55UDlQMkpFUmJBS3hobWNEVkNvOXlrQnFobWhXbTJuNGhlbUxmVndhTFVqc0ZQWEZlOXAzQkpjalZCdmtBODZBNHhRVzdBd2pVbGctbFNNTnFzOHdRaXYwZkl1bGdfdDZLU2lZN09yYWh1bm93NFlSWjRMR3cxbUJXR1EyeWdrS1ptbWVJLTJYSlpVaTlILXRMNnZCRnE5cGptcXFuSXc2MXFBTXBpRDZMZV9xaWY2RDVlNXgwaC1zeTI1WDJGT2NjdFNvcXJBdUduRmJ4d0dMbnU2N0tPVnBKOER3dXpXQUtkT3hJZGpWbjZGSVJKTEdlbzEyX1JhMjlmRU1RWUxRVkl2VXhnWUdYZw?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 13.3,
+   "summary": "Merdan Yanardağ, released in a 'spy' case, believes İmamoğlu had Kılıçdaroğlu's approval for operations."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "We Already Know How to Open Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 4.2,
+   "summary": "Opinion: The era when Cuba's tallest tower was conceived is not out of reach, suggesting a hopeful future."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-29T18:16:29.924741+00:00",
+ "seconds": 24.3
+}

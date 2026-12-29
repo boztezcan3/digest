@@ -1,185 +1,216 @@
-DIGEST RUN 2026-12-26T16:37:34.829114+00:00  status=ok  model=google/gemini-2.5-flash-lite  20.9s
-note: candidates_after_dedupe = 413
+DIGEST RUN 2026-12-29T18:16:05.645994+00:00  status=ok  model=google/gemini-2.5-flash-lite  24.3s
+note: candidates_after_dedupe = 418
 
-USAGE: 6 calls, 38,485 tokens in, 3,574 out, cost $0.0053
-   cluster                     1 calls     5,073 in     294 out
-   selection:atlanta           1 calls     5,051 in     618 out
-   selection:global            1 calls     7,730 in     673 out
-   selection:opinion           1 calls     4,568 in     703 out
-   selection:turkey            1 calls     9,411 in     567 out
-   selection:us-politics       1 calls     6,652 in     719 out
+USAGE: 6 calls, 39,387 tokens in, 3,169 out, cost $0.0052
+   cluster                     1 calls     4,678 in     275 out
+   selection:atlanta           1 calls     5,220 in     608 out
+   selection:global            1 calls     7,032 in     514 out
+   selection:opinion           1 calls     6,263 in     486 out
+   selection:turkey            1 calls     9,047 in     575 out
+   selection:us-politics       1 calls     7,147 in     711 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     82    15      8        6/6  quota reached
-  global          89    15      5        5/6  ran out of events
-  turkey         101    15     13        4/4  quota reached
-  atlanta         73    15     11        4/4  quota reached
-  opinion         68    15     15        5/5  quota reached
+  us-politics     89    15     10        6/6  quota reached
+  global          77    15      7        5/6  ran out of events (2 events already taken by an earlier section)
+  turkey          97    15     14        2/4  ran out of events (3 events already taken by an earlier section)
+  atlanta         74    15      2        1/4  ran out of events (1 events already taken by an earlier section)
+  opinion         81    13      5        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   33%   0%   0%  27%  40%
-  global        27%   7%  33%  20%  13%
+  us-politics   53%   7%  27%  13%   0%   <- front-loaded: possible position bias
+  global        47%  13%   0%  20%  20%   <- front-loaded: possible position bias
   turkey        80%  20%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta       27%  13%  20%  20%  20%
-  opinion       27%  13%   0%   7%  53%
+  atlanta        0%  13%  20%  27%  40%
+  opinion       54%  15%   0%  15%  15%   <- front-loaded: possible position bias
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   4 ->   2
-  atlanta      GPB             25 ->   5 ->   1
-  atlanta      WSB-TV          25 ->   6 ->   1
-  global       AP              25 ->   4 ->   0
-  global       BBC             20 ->   3 ->   1
-  global       GPB              0 ->   0 ->   1
-  global       Guardian        20 ->   2 ->   0
-  global       NYT             15 ->   3 ->   3
-  global       Reuters         25 ->   3 ->   0
-  opinion      AJC             25 ->   2 ->   1
-  opinion      BBC             25 ->   1 ->   1
-  opinion      NPR              8 ->   1 ->   1
-  opinion      NYT             20 ->   5 ->   1
-  opinion      Sözcü            0 ->   0 ->   0
-  opinion      T24             15 ->   6 ->   1
-  turkey       BBC Türkçe      12 ->   3 ->   2
-  turkey       Cumhuriyet      12 ->   1 ->   1
-  turkey       HDN             20 ->  11 ->   1
+  atlanta      AJC             25 ->   2 ->   0
+  atlanta      GPB             25 ->   8 ->   0
+  atlanta      WSB-TV          25 ->   5 ->   1
+  global       AP              25 ->   1 ->   0
+  global       BBC             20 ->   0 ->   0   <- zero picks
+  global       GPB              0 ->   0 ->   5
+  global       Guardian        20 ->   3 ->   0
+  global       NYT             15 ->   6 ->   0
+  global       Reuters         25 ->   5 ->   0
+  opinion      AJC             25 ->   0 ->   0   <- zero picks
+  opinion      BBC             25 ->   1 ->   0
+  opinion      NPR              7 ->   1 ->   0
+  opinion      NYT             20 ->   7 ->   3
+  opinion      Sözcü            7 ->   0 ->   0
+  opinion      T24             22 ->   4 ->   2
+  turkey       BBC Türkçe      12 ->   3 ->   1
+  turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
+  turkey       HDN             20 ->  12 ->   1
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
   turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AP              25 ->   0 ->   0   <- zero picks
-  us-politics  BBC             10 ->   0 ->   0   <- zero picks
-  us-politics  NPR              8 ->   5 ->   1
-  us-politics  NYT             25 ->   5 ->   3
-  us-politics  PBS NewsHour    16 ->   5 ->   2
-  us-politics  ProPublica       3 ->   0 ->   0
+  us-politics  AJC              0 ->   0 ->   1
+  us-politics  AP              25 ->   2 ->   1
+  us-politics  BBC             17 ->   3 ->   1
+  us-politics  GPB              0 ->   0 ->   1
+  us-politics  NPR             10 ->   0 ->   0   <- zero picks
+  us-politics  NYT             25 ->   8 ->   1
+  us-politics  PBS NewsHour    12 ->   2 ->   0
+  us-politics  ProPublica       5 ->   0 ->   0
+  us-politics  WSB-TV           0 ->   0 ->   1
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  us-politics | AP
-      20 women killed in second Nigeria stampede during Christmas food distribution
-      2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Ho
-      Weekend pause in violent storms as skies reload for early week impact on East and West coa
-  us-politics | BBC
-      US storm continues to disrupt holiday travel
-      Bruce Willis' wife calls for US dementia registry
-      Rare pygmy hippo born at Virginia zoo days before Christmas
+  us-politics | NPR
+      'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race
+      Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba
+      U.N. Security Council to hold emergency meeting on Trump's Cuba attack
   us-politics | ProPublica
-      DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.
-      The Most Read ProPublica Stories of 2026
-      California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury
+      Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Stil
+      Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested The
+      10 Stories Behind Our Journalism This Year
+  global | BBC
+      Eleven-year-old becomes Mongolia's top Buddhist leader
+      Finland's president tells BBC how Putin apologised for downed Russian missile
+      How the rivalry between the US and Cuba began
+  turkey | Cumhuriyet
+      31 Aralık'ta noterler açık mı? 31 Aralık Perşembe noterler kaça kadar açık?
+      Eski Galatasaraylı futbolcu Sabri Sarıoğlu'nun acı günü
+      2 polisi şehit etmişti: 'Cezai sorumluluğu' tam çıktı!
   turkey | Sözcü
-      Dün Mersin bugün Niğde: Kahreden haberler peş peşe geliyor
-      Balıkçıların ağına takılan yavru fok denize bırakıldı
-      Baltık Denizi’nde Rus keşif uçağı alarmı: Polonya savaş uçakları havalandı
+      EYT’yi kaçıranlar için yeni formül: Gözler kritik tarihe çevrildi
+      Vergiden kurtulmak için bütün kasabayı beyaza boyadılar
+      Altını olanlar dikkat: Ünlü ekonomist 2027 için tarih verdi
   turkey | T24
-      #uol
-      Fon vurgununda bir tahliye daha: Eski Takasbank Genel Müdürü Yunus Arıncı tahliye edildi
-      Salah'ın Noel paylaşımına bir eleştiri de Arda Güler'den geldi: Milyonlarca insan bizi izl
+      #manas enerji
+      CANLI | Atilla Güner’le Akşam Baskısı’nda neler var?
+      CANLI | Fon vurgununda yeni iddialar neler; Özlale, Hulusi Akar’a ne yanıt verdi?
   turkey | Now TV
+      Ömür Usta Dizisi 14 Bölüm
+      Efsane Futbol Programı 61 Bölüm
       Yeraltı Dizisi 28 Bölüm
-      Anne Yarısı Dizisi 13 Bölüm
-      Duruşma günü “diploma” açıklaması... 26 Aralık 2026 Çalar Saat Hafta Sonu
+  opinion | Sözcü
+      Alışverişte, trafikte ve araç kiralamada yeni dönem: Sayılı günler sonra yeni kurallar dev
+      Medaim Yanık kimdir? Prof. Dr. Medaim Yanık neden öldü? Medaim ne demek?
+      Prof. Dr. Medaim Yanık'tan acı haber
 
 CLUSTERING
-  AI clustering: ok   75 candidates -> 52 groups   sizes {1: 41, 2: 5, 3: 3, 4: 1, 5: 1, 6: 1}
-  response repairs: {'mixed_news_opinion': 1}
-  auto-merged by similarity: 0
-  WEAK LINKS (2): cluster members barely similar to the rest; review for false merges
-      0.07 cluster-45 (size 2) HDN: Russian missiles hit Kiev after Christmas truce ends
-      0.07 cluster-45 (size 2) BBC Türkçe: Rusya, Noel ateşkesinin sona ermesiyle Ukrayna genelinde yeniden saldırılara başladı
-  CROSS-SECTION clusters (0): one event seen in several sections; one copy is kept
+  AI clustering: ok   71 candidates -> 32 groups   sizes {1: 23, 2: 5, 3: 1, 5: 1, 7: 1, 23: 1}
+  response repairs: {'omitted_candidate': 1}
+  auto-merged by similarity: 1
+      0.40  AP: With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisp  |  NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan
+  WEAK LINKS (18): cluster members barely similar to the rest; review for false merges
+      0.01 cluster-13 (size 5) Reuters: Putin phones Cuban president to express solidarity over 'illegal' US strike
+      0.01 cluster-68 (size 3) T24: Tutuklanan gazeteci Sabahattin İsmail’in X hesabından: Rüşvet ve peşkeş konularını yazdım
+      0.02 cluster-13 (size 5) BBC Türkçe: BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti
+      0.03 cluster-58 (size 7) BBC: Newspaper headlines: Trump's 'Cuban missile crisis' condemned
+      0.04 cluster-0 (size 23) AP: US strikes Cuba in a major escalation leading to a diplomatic rupture
+      0.04 cluster-13 (size 5) AP: Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint
+      0.04 cluster-58 (size 7) NYT: Trump’s Strikes on Cuba Are a Cold War Trap
+      0.05 cluster-0 (size 23) GPB: U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down
+      0.05 cluster-0 (size 23) NYT: Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
+      0.05 cluster-58 (size 7) NPR: U.N. Security Council to hold emergency meeting on Trump’s Cuba attack
+      0.06 cluster-0 (size 23) BBC Türkçe: Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi
+      0.07 cluster-58 (size 7) NYT: Trump Attacked Cuba. What Now?
+      0.08 cluster-58 (size 7) NYT: ‘Here We Go Again’: Anger After a U.S. Attack on Cuba
+      0.09 cluster-58 (size 7) NYT: Mark Kelly: Time to Stop This Reckless President
+      0.09 cluster-58 (size 7) NYT: Trump’s Attack on Cuba Is Illegal and Undisciplined
+      0.10 cluster-0 (size 23) NYT: U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts
+      0.10 cluster-4 (size 2) NYT: Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes
+      0.10 cluster-4 (size 2) NYT: U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates
+  CROSS-SECTION clusters (3): one event seen in several sections; one copy is kept
+      cluster-0 ['atlanta', 'global', 'turkey', 'us-politics']
+      cluster-13 ['global', 'turkey', 'us-politics']
+      cluster-20 ['global', 'turkey']
   MULTI-MEMBER clusters:
-      cluster-0 (2)
-          PBS NewsHour: Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months
-          NPR: U.S. and China agree to extend their trade truce for 6 months
-      cluster-1 (3)
-          NPR: Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
-          PBS NewsHour: Trump says he'll sign chips export bill after announcing extension of trade truce with China
-          NPR: Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire
+      cluster-0 (23)
+          NYT: Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision
+          PBS NewsHour: Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes
+          AP: With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere
+          NYT: The U.S. Attack on Cuba
+          BBC: Trump chose a limited strike on Cuba - but what comes next is unclear
+          NYT: Why Trump Ordered Strikes on Cuba
+          NYT: How The New York Times Is Fact-Checking Trump on Cuba Strikes
+          Reuters: Trump faces mounting questions over Cuba strikes as US weighs next steps
+          Guardian: US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and Chin
+          AP: US strikes Cuba in a major escalation leading to a diplomatic rupture
+          Guardian: Divided and evasive: US allies’ response to Cuba attack fails credibility test again
+          Reuters: Is the US attack on Cuba legal?
+          NYT: Law Experts Condemn Strike on Cuba
+          NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan
+          GPB: U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down
+          NYT: Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
+          Guardian: Experts and officials question what’s next after Trump’s strikes on Cuba
+          NYT: U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts
+          Reuters: China condemns US strike on Cuba but hails steady ties with Washington
+          BBC Türkçe: Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi
+          WSB-TV: Atlanta protesters divided over U.S. military strikes against Cuba
+          AJC: Democrats pan Trump strikes in Cuba; local reaction is mixed
+          WSB-TV: Georgia Tech professor weighs in on U.S. attack on Cuba
+      cluster-4 (2)
+          NYT: Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes
+          NYT: U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates
       cluster-6 (2)
-          PBS NewsHour: Federal judge halts Trump administration's plan to deport thousands of Somali refugees
-          NYT: Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities
-      cluster-11 (4)
-          NPR: Ahead of 2028, Vance navigates the VP trap
-          NYT: G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push
-          NYT: Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles
-          NPR: Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028
-      cluster-15 (3)
-          AP: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
-          GPB: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message
-          BBC: Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-      cluster-18 (5)
-          BBC: Al Jazeera network banned from operating in Pakistan
-          NYT: Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
-          Guardian: Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’
-          AP: Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues
-          Reuters: Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage
-      cluster-20 (6)
-          NYT: In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow
-          Guardian: Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says
-          GPB: Russia hits Kyiv with missiles after Christmas truce ends
-          Reuters: Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends
-          BBC: Russia resumes strikes across Ukraine after ceasefire ends
-          AP: Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations
-      cluster-30 (3)
-          AP: A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead
-          NYT: At Least 19 Killed During Christmas Day Stampede in Nigeria
-          Reuters: Christmas crowd crush kills at least 20 in northern Nigeria, governor says
-      cluster-43 (2)
-          BBC Türkçe: ABD ile Küba arasında gerilim neden yüksek?
-          HDN: US warship spotted off Cuba as Trump weighs military action
-      cluster-45 (2)
-          HDN: Russian missiles hit Kiev after Christmas truce ends
-          BBC Türkçe: Rusya, Noel ateşkesinin sona ermesiyle Ukrayna genelinde yeniden saldırılara başladı
-      cluster-53 (2)
-          WSB-TV: 2 dead in crash that closed GA 400
-          AJC: 2 dead in multivehicle Ga. 400 crash near Lenox Road exit, Atlanta police say
-  LEXICAL AUDIT (similar but not merged): 8 shown
-      0.39  Guardian: Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says  |  HDN: Russian missiles hit Kiev after Christmas truce ends
-      0.37  Reuters: Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends  |  HDN: Russian missiles hit Kiev after Christmas truce ends
-      0.37  GPB: Russia hits Kyiv with missiles after Christmas truce ends  |  HDN: Russian missiles hit Kiev after Christmas truce ends
-      0.33  AP: Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce v  |  HDN: Russian missiles hit Kiev after Christmas truce ends
-      0.25  PBS NewsHour: Trump administration says the U.S. and China have agreed to extend their trade t  |  PBS NewsHour: Trump says he'll sign chips export bill after announcing extension of trade truc
-      0.23  BBC: Russia resumes strikes across Ukraine after ceasefire ends  |  HDN: Russian missiles hit Kiev after Christmas truce ends
-      0.21  PBS NewsHour: Trump says he'll sign chips export bill after announcing extension of trade truc  |  NPR: U.S. and China agree to extend their trade truce for 6 months
-      0.20  AJC: Guest Column: Iranians deserve the right to choose their own future  |  AJC: Guest Column: Uniting Union Pacific and Norfolk Southern could fuel Georgia’s fa
+          PBS NewsHour: WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate
+          BBC: Democrats push war powers measure after Trump's strikes on Cuba
+      cluster-11 (2)
+          WSB-TV: Georgia-senator led bill aimed at protecting military spouses signed into federal law
+          AJC: Trump signs Warnock’s bill ending remarriage penalty for military widows
+      cluster-13 (5)
+          AP: Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint
+          NYT: Live Updates: U.S. and Cuba Spar at U.N. Meeting
+          GPB: U.N. Security Council to hold emergency meeting on Trump's Cuba attack
+          Reuters: Putin phones Cuban president to express solidarity over 'illegal' US strike
+          BBC Türkçe: BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti
+      cluster-20 (2)
+          GPB: Palestinian death toll from the Israel-Hamas war has reached 75,000
+          HDN: Gaza death toll hits 75,000 as Palesitnians face another year of uncertainty
+      cluster-44 (2)
+          BBC Türkçe: Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?
+          HDN: Türkiye to introduce stricter food inspections, labeling rules in 2027
+      cluster-58 (7)
+          NYT: Mark Kelly: Time to Stop This Reckless President
+          NYT: Trump Attacked Cuba. What Now?
+          NYT: Trump’s Attack on Cuba Is Illegal and Undisciplined
+          NYT: Trump’s Strikes on Cuba Are a Cold War Trap
+          BBC: Newspaper headlines: Trump's 'Cuban missile crisis' condemned
+          NPR: U.N. Security Council to hold emergency meeting on Trump’s Cuba attack
+          NYT: ‘Here We Go Again’: Anger After a U.S. Attack on Cuba
+      cluster-68 (3)
+          T24: "Casusluk" davasında tahliye edilen Merdan Yanardağ: İmamoğlu, 19 Mart operasyonlarında Kılıçdaroğlu
+          T24: Sözcü yazarı Saygı Öztürk: İBB davasında kim ne kadar cezaevinde kalabilir, kimler tahliye olabilir?
+          T24: Tutuklanan gazeteci Sabahattin İsmail’in X hesabından: Rüşvet ve peşkeş konularını yazdım
+  LEXICAL AUDIT (similar but not merged): 3 shown
+      0.27  NYT: Trump’s Remarks on Taiwan Hint at Major Policy Change  |  NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan
+      0.23  WSB-TV: Georgia-senator led bill aimed at protecting military spouses signed into federa  |  WSB-TV: Atlanta protesters divided over U.S. military strikes against Cuba
+      0.21  PBS NewsHour: Drones and Monroe Doctrine among reasons Trump and officials give to justify Cub  |  PBS NewsHour: WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to r
 
 SCORES (min / median / max)
-  us-politics   picks 7 / 8 / 9        published 8 / 8.5 / 9
-  global        picks 7 / 8 / 9        published 7 / 8 / 9
-  turkey        picks 5 / 6 / 8        published 5 / 5.5 / 8
-  atlanta       picks 5 / 7 / 9        published 5 / 7.0 / 7
-  opinion       picks 5 / 6 / 8        published 6 / 7 / 8
+  us-politics   picks 6 / 8 / 9        published 6 / 7.0 / 9
+  global        picks 5 / 8 / 9        published 7 / 8 / 9
+  turkey        picks 6 / 7 / 9        published 7 / 8.0 / 9
+  atlanta       picks 6 / 7 / 9        published 7 / 7 / 7
+  opinion       picks 7 / 8 / 9        published 7 / 8 / 9
 
-PUBLISHED (24) section | score | age | source | title
- * us-politics    9   66.2h  PBS NewsHour: Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months
-   us-politics    9   29.7h  NPR: Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
-   us-politics    9   20.3h  NYT: U.S. Chip Crackdown Could Buy Time in the A.I. Race With China
-   us-politics    8   17.0h  PBS NewsHour: Brooks and Capehart on what to expect from Congress, Trump and AI in 2027
-   us-politics    8    1.6h  NYT: Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid
-   us-politics    8   45.8h  NYT: Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities
- * global         9   24.5h  BBC: Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-   global         8    5.0h  GPB: Boko Haram attack kills dozens of Chadian soldiers
-   global         8    2.3h  NYT: In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow
-   global         8    5.7h  NYT: Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
-   global         7    0.9h  NYT: At Least 19 Killed During Christmas Day Stampede in Nigeria
- * turkey         8    4.1h  HDN: Erdoğan unveils housing and infrastructure plans for İzmir
-   turkey         6    0.8h  Cumhuriyet: Yeni yılda zam yağmuru: Köprüden otoyola, pasaporttan IMEI harcına zamlar kapıda!
-   turkey         5   14.6h  BBC Türkçe: ABD ile Küba arasında gerilim neden yüksek?
-   turkey         5    2.6h  BBC Türkçe: Finlandiya, şüpheli füzenin düşürülmesinden günler sonra Rusya'yı yeni bir hava sahası ihlaliyle suçladı
- * atlanta        7   22.9h  WSB-TV: Atlanta commits $50 million for new housing, Dickens says will support about 2,000 homes
-   atlanta        7   28.6h  AJC: Guest Column: Iranians deserve the right to choose their own future
-   atlanta        5   18.0h  GPB: Faith leaders warn AI personhood would harm society
-   atlanta        7   29.1h  AJC: Guest Column: Uniting Union Pacific and Norfolk Southern could fuel Georgia’s farms
- * opinion        8    4.6h  NYT: The U.S. and Iran Are at a Stalemate. Here’s a Solution.
-   opinion        7   43.6h  T24: Aslı Atasoy | Gazeteci İbrahim Varlı: Orta Doğu’da ‘çim biçme’ dönemi bitti, topyekûn imha başladı
-   opinion        7   40.6h  BBC: John Simpson: Why the world's seemingly unshakeable powers may be more fragile than they look
-   opinion        6   49.9h  AJC: Democratic-led states are pulling troops from Trump’s D.C. mission
-   opinion        6   58.1h  NPR: U.S. and China agree to extend their trade truce for 6 months
+PUBLISHED (19) section | score | age | source | title
+ * us-politics    9   15.3h  NYT: Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision
+   us-politics    7    3.2h  BBC: 'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes
+   us-politics    7   18.5h  WSB-TV: Congress delays FDA food safety tracking rules designed to stop outbreaks faster
+   us-politics    7    1.0h  AP: Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint
+   us-politics    7    8.3h  AJC: Trump signs Warnock’s bill ending remarriage penalty for military widows
+   us-politics    6    2.3h  GPB: What the first Muslim U.S. senator will mean to these American Muslims
+ * global         9   11.3h  GPB: Palestinian death toll from the Israel-Hamas war has reached 75,000
+   global         9   11.8h  GPB: Putin admits Russian missile crossed into Finland in an 'unintentional' incident
+   global         8   12.0h  GPB: Several dead as powerful storm hits East Coast with rain and snow
+   global         8    2.2h  GPB: Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
+   global         7    8.4h  GPB: Cubans in Florida rejoice, see glimmer of hope in US strike
+ * turkey         9    5.2h  HDN: Erdoğan warns against uncontrolled AI growth
+   turkey         7    8.4h  BBC Türkçe: Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?
+ * atlanta        7    5.3h  WSB-TV: Delta Air Lines announces travel waiver for Cuba flights
+ * opinion        9    1.7h  NYT: Mark Kelly: Time to Stop This Reckless President
+   opinion        8   45.3h  T24: Medya Ombudsmanı | Faruk Bildirici | Trump’ı sansürleyip gerçeği çarpıttılar
+   opinion        8    1.1h  NYT: I Backed the Cuban Revolution. It Betrayed Us.
+   opinion        7   13.3h  T24: "Casusluk" davasında tahliye edilen Merdan Yanardağ: İmamoğlu, 19 Mart operasyonlarında Kılıçdaroğlu'nun onayının olduğunu düşünüyor, ben de aynı kanaatteyim
+   opinion        8    4.2h  NYT: We Already Know How to Open Cuba
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
-  0.72  U.S. and China agree to extend their trade truce for 6 months  |  2026-12-24: US-China trade truce extended by six months
-  0.67  Trump administration says the U.S. and China have agreed to extend their trade truce for 6  |  2026-12-24: US-China trade truce extended by six months
+  (none found, or no earlier runs on file)
 
-FEED PROBLEMS (1)
-  opinion | Sözcü: 0 items sent (empty, all seen, or out of window)
+FEED PROBLEMS (0)
