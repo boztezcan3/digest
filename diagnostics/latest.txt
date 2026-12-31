@@ -1,216 +1,193 @@
-DIGEST RUN 2026-12-29T18:16:05.645994+00:00  status=ok  model=google/gemini-2.5-flash-lite  24.3s
-note: candidates_after_dedupe = 418
+DIGEST RUN 2026-12-31T18:05:33.340684+00:00  status=ok  model=google/gemini-2.5-flash-lite  21.5s
+note: candidates_after_dedupe = 436
 
-USAGE: 6 calls, 39,387 tokens in, 3,169 out, cost $0.0052
-   cluster                     1 calls     4,678 in     275 out
-   selection:atlanta           1 calls     5,220 in     608 out
-   selection:global            1 calls     7,032 in     514 out
-   selection:opinion           1 calls     6,263 in     486 out
-   selection:turkey            1 calls     9,047 in     575 out
-   selection:us-politics       1 calls     7,147 in     711 out
+USAGE: 6 calls, 41,001 tokens in, 3,466 out, cost $0.0055
+   cluster                     1 calls     5,664 in     289 out
+   selection:atlanta           1 calls     5,250 in     502 out
+   selection:global            1 calls     8,166 in     604 out
+   selection:opinion           1 calls     5,645 in     760 out
+   selection:turkey            1 calls     8,600 in     701 out
+   selection:us-politics       1 calls     7,676 in     610 out
 RETRIES: http=0 connection=0 unparseable_reply=0
 
 SECTIONS (events = distinct events among this section's picks after clustering)
   section       cand picks events  pub/quota  stopped
-  us-politics     89    15     10        6/6  quota reached
-  global          77    15      7        5/6  ran out of events (2 events already taken by an earlier section)
-  turkey          97    15     14        2/4  ran out of events (3 events already taken by an earlier section)
-  atlanta         74    15      2        1/4  ran out of events (1 events already taken by an earlier section)
-  opinion         81    13      5        5/5  quota reached
+  us-politics     95    15      5        5/6  ran out of events
+  global          94    15      7        5/6  ran out of events (2 events already taken by an earlier section)
+  turkey          98    15      8        3/4  ran out of events
+  atlanta         75    15     11        4/4  quota reached
+  opinion         74    15     12        5/5  quota reached
 
 PICK POSITION (share of picks from each fifth of the list sent, front -> back)
-  us-politics   53%   7%  27%  13%   0%   <- front-loaded: possible position bias
-  global        47%  13%   0%  20%  20%   <- front-loaded: possible position bias
-  turkey        80%  20%   0%   0%   0%   <- front-loaded: possible position bias
-  atlanta        0%  13%  20%  27%  40%
-  opinion       54%  15%   0%  15%  15%   <- front-loaded: possible position bias
+  us-politics   27%  27%   7%  20%  20%
+  global        40%  13%   7%  13%  27%
+  turkey        67%  20%   7%   7%   0%   <- front-loaded: possible position bias
+  atlanta       40%  13%  33%  13%   0%
+  opinion        7%   0%   0%  67%  27%
 
 SOURCE YIELD (sent -> picked -> published)
-  atlanta      AJC             25 ->   2 ->   0
-  atlanta      GPB             25 ->   8 ->   0
-  atlanta      WSB-TV          25 ->   5 ->   1
+  atlanta      AJC             25 ->   7 ->   2
+  atlanta      GPB             25 ->   1 ->   0
+  atlanta      WSB-TV          25 ->   7 ->   2
   global       AP              25 ->   1 ->   0
-  global       BBC             20 ->   0 ->   0   <- zero picks
-  global       GPB              0 ->   0 ->   5
-  global       Guardian        20 ->   3 ->   0
-  global       NYT             15 ->   6 ->   0
-  global       Reuters         25 ->   5 ->   0
+  global       BBC             20 ->   2 ->   0
+  global       GPB              0 ->   0 ->   1
+  global       Guardian        20 ->   2 ->   0
+  global       HDN              0 ->   0 ->   1
+  global       NYT             15 ->   4 ->   2
+  global       Reuters         25 ->   6 ->   1
   opinion      AJC             25 ->   0 ->   0   <- zero picks
-  opinion      BBC             25 ->   1 ->   0
-  opinion      NPR              7 ->   1 ->   0
-  opinion      NYT             20 ->   7 ->   3
-  opinion      Sözcü            7 ->   0 ->   0
-  opinion      T24             22 ->   4 ->   2
-  turkey       BBC Türkçe      12 ->   3 ->   1
-  turkey       Cumhuriyet      12 ->   0 ->   0   <- zero picks
-  turkey       HDN             20 ->  12 ->   1
+  opinion      BBC             25 ->   0 ->   0   <- zero picks
+  opinion      NPR              5 ->   0 ->   0
+  opinion      NYT             20 ->   1 ->   1
+  opinion      Sözcü            0 ->   0 ->   0
+  opinion      T24             25 ->  14 ->   4
+  turkey       BBC Türkçe      12 ->   2 ->   2
+  turkey       Cumhuriyet      12 ->   1 ->   0
+  turkey       HDN             20 ->  10 ->   0
   turkey       Now TV          25 ->   0 ->   0   <- zero picks
   turkey       Sözcü           12 ->   0 ->   0   <- zero picks
-  turkey       T24             25 ->   0 ->   0   <- zero picks
-  us-politics  AJC              0 ->   0 ->   1
-  us-politics  AP              25 ->   2 ->   1
-  us-politics  BBC             17 ->   3 ->   1
-  us-politics  GPB              0 ->   0 ->   1
-  us-politics  NPR             10 ->   0 ->   0   <- zero picks
-  us-politics  NYT             25 ->   8 ->   1
-  us-politics  PBS NewsHour    12 ->   2 ->   0
+  turkey       T24             25 ->   2 ->   1
+  us-politics  AP              25 ->   5 ->   1
+  us-politics  BBC             22 ->   1 ->   0
+  us-politics  NPR             10 ->   1 ->   0
+  us-politics  NYT             25 ->   3 ->   3
+  us-politics  PBS NewsHour    16 ->   5 ->   1
   us-politics  ProPublica       5 ->   0 ->   0
-  us-politics  WSB-TV           0 ->   0 ->   1
 
 ZERO-PICK SOURCES (first titles, to judge: junk feed or ignored?)
-  us-politics | NPR
-      'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race
-      Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba
-      U.N. Security Council to hold emergency meeting on Trump's Cuba attack
   us-politics | ProPublica
+      I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them
+      A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpaye
       Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Stil
-      Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested The
-      10 Stories Behind Our Journalism This Year
-  global | BBC
-      Eleven-year-old becomes Mongolia's top Buddhist leader
-      Finland's president tells BBC how Putin apologised for downed Russian missile
-      How the rivalry between the US and Cuba began
-  turkey | Cumhuriyet
-      31 Aralık'ta noterler açık mı? 31 Aralık Perşembe noterler kaça kadar açık?
-      Eski Galatasaraylı futbolcu Sabri Sarıoğlu'nun acı günü
-      2 polisi şehit etmişti: 'Cezai sorumluluğu' tam çıktı!
   turkey | Sözcü
-      EYT’yi kaçıranlar için yeni formül: Gözler kritik tarihe çevrildi
-      Vergiden kurtulmak için bütün kasabayı beyaza boyadılar
-      Altını olanlar dikkat: Ünlü ekonomist 2027 için tarih verdi
-  turkey | T24
-      #manas enerji
-      CANLI | Atilla Güner’le Akşam Baskısı’nda neler var?
-      CANLI | Fon vurgununda yeni iddialar neler; Özlale, Hulusi Akar’a ne yanıt verdi?
+      Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı
+      Baba Vanga'nın 2027 kehanetinde 4 burcun yüzü gülecek, 1 burç için zor bir yıl başlayacak
+      Kahramanmaraş’ta depo yangını, ekipler müdahale ediyor
   turkey | Now TV
-      Ömür Usta Dizisi 14 Bölüm
-      Efsane Futbol Programı 61 Bölüm
+      Ömür Usta Dizisi 13 Bölüm
       Yeraltı Dizisi 28 Bölüm
-  opinion | Sözcü
-      Alışverişte, trafikte ve araç kiralamada yeni dönem: Sayılı günler sonra yeni kurallar dev
-      Medaim Yanık kimdir? Prof. Dr. Medaim Yanık neden öldü? Medaim ne demek?
-      Prof. Dr. Medaim Yanık'tan acı haber
+      Dizi, Film, Haber, TV
+  opinion | NPR
+      292: Ard Louis: The Wonder of Science : No Small Endeavor with Lee C. Camp
+      U.S. defends Cuba strikes during U.N. Security Council emergency meeting
+      China may prioritize relationship despite rhetoric on U.S. export-control bills
+  opinion | BBC
+      'Saints more than matched third best team in country'
+      'St Mirren at risk of spending 150th anniversary in the Championship'
+      'Confidence surging through Rangers squad'
 
 CLUSTERING
-  AI clustering: ok   71 candidates -> 32 groups   sizes {1: 23, 2: 5, 3: 1, 5: 1, 7: 1, 23: 1}
+  AI clustering: ok   75 candidates -> 41 groups   sizes {1: 28, 2: 6, 3: 1, 4: 3, 5: 1, 6: 1, 9: 1}
   response repairs: {'omitted_candidate': 1}
-  auto-merged by similarity: 1
-      0.40  AP: With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisp  |  NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan
-  WEAK LINKS (18): cluster members barely similar to the rest; review for false merges
-      0.01 cluster-13 (size 5) Reuters: Putin phones Cuban president to express solidarity over 'illegal' US strike
-      0.01 cluster-68 (size 3) T24: Tutuklanan gazeteci Sabahattin İsmail’in X hesabından: Rüşvet ve peşkeş konularını yazdım
-      0.02 cluster-13 (size 5) BBC Türkçe: BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti
-      0.03 cluster-58 (size 7) BBC: Newspaper headlines: Trump's 'Cuban missile crisis' condemned
-      0.04 cluster-0 (size 23) AP: US strikes Cuba in a major escalation leading to a diplomatic rupture
-      0.04 cluster-13 (size 5) AP: Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint
-      0.04 cluster-58 (size 7) NYT: Trump’s Strikes on Cuba Are a Cold War Trap
-      0.05 cluster-0 (size 23) GPB: U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down
-      0.05 cluster-0 (size 23) NYT: Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
-      0.05 cluster-58 (size 7) NPR: U.N. Security Council to hold emergency meeting on Trump’s Cuba attack
-      0.06 cluster-0 (size 23) BBC Türkçe: Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi
-      0.07 cluster-58 (size 7) NYT: Trump Attacked Cuba. What Now?
-      0.08 cluster-58 (size 7) NYT: ‘Here We Go Again’: Anger After a U.S. Attack on Cuba
-      0.09 cluster-58 (size 7) NYT: Mark Kelly: Time to Stop This Reckless President
-      0.09 cluster-58 (size 7) NYT: Trump’s Attack on Cuba Is Illegal and Undisciplined
-      0.10 cluster-0 (size 23) NYT: U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts
-      0.10 cluster-4 (size 2) NYT: Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes
-      0.10 cluster-4 (size 2) NYT: U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates
-  CROSS-SECTION clusters (3): one event seen in several sections; one copy is kept
-      cluster-0 ['atlanta', 'global', 'turkey', 'us-politics']
-      cluster-13 ['global', 'turkey', 'us-politics']
-      cluster-20 ['global', 'turkey']
+  auto-merged by similarity: 0
+  WEAK LINKS (4): cluster members barely similar to the rest; review for false merges
+      0.00 cluster-72 (size 2) T24: Tarihçi ve yazar Harari'den yapay zekâ uyarısı: En büyük korkum katil robotlar değil, kole
+      0.00 cluster-72 (size 2) NYT: We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.
+      0.04 cluster-9 (size 2) AP: Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force
+      0.04 cluster-9 (size 2) AP: North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his cou
+  CROSS-SECTION clusters (2): one event seen in several sections; one copy is kept
+      cluster-0 ['global', 'us-politics']
+      cluster-1 ['global', 'us-politics']
   MULTI-MEMBER clusters:
-      cluster-0 (23)
-          NYT: Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision
+      cluster-0 (9)
           PBS NewsHour: Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes
-          AP: With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere
-          NYT: The U.S. Attack on Cuba
-          BBC: Trump chose a limited strike on Cuba - but what comes next is unclear
-          NYT: Why Trump Ordered Strikes on Cuba
-          NYT: How The New York Times Is Fact-Checking Trump on Cuba Strikes
-          Reuters: Trump faces mounting questions over Cuba strikes as US weighs next steps
-          Guardian: US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and Chin
-          AP: US strikes Cuba in a major escalation leading to a diplomatic rupture
-          Guardian: Divided and evasive: US allies’ response to Cuba attack fails credibility test again
-          Reuters: Is the US attack on Cuba legal?
-          NYT: Law Experts Condemn Strike on Cuba
-          NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan
-          GPB: U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down
-          NYT: Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route
-          Guardian: Experts and officials question what’s next after Trump’s strikes on Cuba
-          NYT: U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts
-          Reuters: China condemns US strike on Cuba but hails steady ties with Washington
-          BBC Türkçe: Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi
-          WSB-TV: Atlanta protesters divided over U.S. military strikes against Cuba
-          AJC: Democrats pan Trump strikes in Cuba; local reaction is mixed
-          WSB-TV: Georgia Tech professor weighs in on U.S. attack on Cuba
-      cluster-4 (2)
-          NYT: Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes
-          NYT: U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates
-      cluster-6 (2)
+          PBS NewsHour: Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress
+          AP: Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'
           PBS NewsHour: WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate
-          BBC: Democrats push war powers measure after Trump's strikes on Cuba
+          PBS NewsHour: What we know about the U.S. military strike on Cuba
+          Reuters: Armed military vehicles, soldiers, posted in Cuba's capital, Reuters witnesses say
+          NYT: Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana
+          Reuters: Trump's Cuba strikes open new chapter with no clear endgame
+          Reuters: US intelligence has not found that Cuba is developing missiles cited by Trump, sources say
+      cluster-1 (6)
+          NYT: Trump Weighs New Round of Major Strikes Against Iran
+          Reuters: Iran says it is ready for renewed war as Trump weighs resuming strikes
+          BBC: Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes
+          NYT: Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes
+          Guardian: Oil price jumps after Trump said to be weighing up fresh strikes on Iran
+          Reuters: Oil prices up over 5% after report that US is weighing new Iran strikes
+      cluster-6 (5)
+          NPR: A Trump-friendly planning panel is voting on his D.C. projects. It could take days
+          NYT: Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects
+          AP: Key panel set to approve Trump's Washington projects days before Democrats take over Congress
+          BBC: Trump's latest plans to reshape Washington face dramatic New Year's Eve vote
+          PBS NewsHour: WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects
+      cluster-9 (2)
+          AP: Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force
+          AP: North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country
       cluster-11 (2)
-          WSB-TV: Georgia-senator led bill aimed at protecting military spouses signed into federal law
-          AJC: Trump signs Warnock’s bill ending remarriage penalty for military widows
-      cluster-13 (5)
-          AP: Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint
-          NYT: Live Updates: U.S. and Cuba Spar at U.N. Meeting
-          GPB: U.N. Security Council to hold emergency meeting on Trump's Cuba attack
-          Reuters: Putin phones Cuban president to express solidarity over 'illegal' US strike
-          BBC Türkçe: BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti
-      cluster-20 (2)
-          GPB: Palestinian death toll from the Israel-Hamas war has reached 75,000
-          HDN: Gaza death toll hits 75,000 as Palesitnians face another year of uncertainty
-      cluster-44 (2)
-          BBC Türkçe: Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?
-          HDN: Türkiye to introduce stricter food inspections, labeling rules in 2027
-      cluster-58 (7)
-          NYT: Mark Kelly: Time to Stop This Reckless President
-          NYT: Trump Attacked Cuba. What Now?
-          NYT: Trump’s Attack on Cuba Is Illegal and Undisciplined
-          NYT: Trump’s Strikes on Cuba Are a Cold War Trap
-          BBC: Newspaper headlines: Trump's 'Cuban missile crisis' condemned
-          NPR: U.N. Security Council to hold emergency meeting on Trump’s Cuba attack
-          NYT: ‘Here We Go Again’: Anger After a U.S. Attack on Cuba
-      cluster-68 (3)
-          T24: "Casusluk" davasında tahliye edilen Merdan Yanardağ: İmamoğlu, 19 Mart operasyonlarında Kılıçdaroğlu
-          T24: Sözcü yazarı Saygı Öztürk: İBB davasında kim ne kadar cezaevinde kalabilir, kimler tahliye olabilir?
-          T24: Tutuklanan gazeteci Sabahattin İsmail’in X hesabından: Rüşvet ve peşkeş konularını yazdım
+          NYT: Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years
+          AP: Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers
+      cluster-25 (4)
+          NYT: Inside Ukraine’s Largest Counteroffensive of the Year
+          AP: Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners
+          BBC: Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way
+          Guardian: Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends
+      cluster-32 (3)
+          HDN: Ankara seeks US action in letter after S-400 exit
+          HDN: US welcomes Türkiye’s S-400 move as step toward F-35 deal
+          BBC Türkçe: S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?
+      cluster-34 (2)
+          T24: Bakan Tekin: YouTube, TikTok ve X'i de dava dilekçemize dâhil ettik; maddi ve manevi tazminat talep 
+          HDN: Ministry to take legal action against 3 social media platforms over child safety
+      cluster-41 (4)
+          HDN: 23 killed as tour bus plunges into ravine in eastern Türkiye
+          BBC Türkçe: Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yedi yaralı entübe edildi
+          T24: Erzurum'da facia: Yılbaşını kutlamak için Tiflis'e giden yolcu otobüsü şarampole devrildi; 23 ölü, 6
+          Cumhuriyet: Erzurum'da katliam gibi kaza... 23 kişi hayatını kaybetti: Otobüsün o görüntüleri ortaya çıktı
+      cluster-46 (4)
+          AJC: Arrest warrants filed against Jonesboro mayor after council votes to remove her
+          WSB-TV: Exclusive: Deputies arrive at embattled Jonesboro mayor’s property as she faces felony charges
+          WSB-TV: Jonesboro Mayor Donya Sartor faces three felony warrants for alleged evidence tampering
+          WSB-TV: Jonesboro mayor arrested, released from jail after felony charges
+      cluster-60 (2)
+          T24: Millî Gazete yazarı Zeki Ceyhan: 2026 fon vurgunu yılı oldu
+          T24: Fon vurgunu araştırması: Her üç kişiden ikisi haberdar, vurgunu duyanların yüzde 39'u yatırım yapmak
+      cluster-64 (2)
+          T24: Iğdır'da "nihilist" paylaşımlardan tutuklanan 15 yaşındaki çocuk hakkında emniyet raporu: Okul saldı
+          T24: Iğdır'da "nihilist paylaşımlar" gerekçesiyle bir kişi tutuklandı; Emniyet paylaşımların içeriğini aç
+      cluster-72 (2)
+          T24: Tarihçi ve yazar Harari'den yapay zekâ uyarısı: En büyük korkum katil robotlar değil, kolektif bunam
+          NYT: We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.
   LEXICAL AUDIT (similar but not merged): 3 shown
-      0.27  NYT: Trump’s Remarks on Taiwan Hint at Major Policy Change  |  NYT: Trump’s Strike on Cuba Could Embolden China on Taiwan
-      0.23  WSB-TV: Georgia-senator led bill aimed at protecting military spouses signed into federa  |  WSB-TV: Atlanta protesters divided over U.S. military strikes against Cuba
-      0.21  PBS NewsHour: Drones and Monroe Doctrine among reasons Trump and officials give to justify Cub  |  PBS NewsHour: WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to r
+      0.36  AJC: Guest Column: Why gambling should not be expanded in Georgia  |  AJC: Guest column — Georgia’s children in foster care belong to all of us
+      0.30  AJC: Guest Column - Voters want the shady deals to stop. Start with Georgia’s Cumberl  |  AJC: Guest Column: Why gambling should not be expanded in Georgia
+      0.25  AJC: Guest Column - Voters want the shady deals to stop. Start with Georgia’s Cumberl  |  AJC: Guest column — Georgia’s children in foster care belong to all of us
 
 SCORES (min / median / max)
-  us-politics   picks 6 / 8 / 9        published 6 / 7.0 / 9
-  global        picks 5 / 8 / 9        published 7 / 8 / 9
-  turkey        picks 6 / 7 / 9        published 7 / 8.0 / 9
-  atlanta       picks 6 / 7 / 9        published 7 / 7 / 7
-  opinion       picks 7 / 8 / 9        published 7 / 8 / 9
+  us-politics   picks 8 / 8 / 9        published 8 / 8 / 9
+  global        picks 7 / 8 / 9        published 5 / 7 / 8
+  turkey        picks 5 / 7 / 9        published 6 / 8 / 8
+  atlanta       picks 6 / 7 / 9        published 7 / 7.5 / 9
+  opinion       picks 6 / 7 / 9        published 6 / 9 / 9
 
-PUBLISHED (19) section | score | age | source | title
- * us-politics    9   15.3h  NYT: Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision
-   us-politics    7    3.2h  BBC: 'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes
-   us-politics    7   18.5h  WSB-TV: Congress delays FDA food safety tracking rules designed to stop outbreaks faster
-   us-politics    7    1.0h  AP: Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint
-   us-politics    7    8.3h  AJC: Trump signs Warnock’s bill ending remarriage penalty for military widows
-   us-politics    6    2.3h  GPB: What the first Muslim U.S. senator will mean to these American Muslims
- * global         9   11.3h  GPB: Palestinian death toll from the Israel-Hamas war has reached 75,000
-   global         9   11.8h  GPB: Putin admits Russian missile crossed into Finland in an 'unintentional' incident
-   global         8   12.0h  GPB: Several dead as powerful storm hits East Coast with rain and snow
-   global         8    2.2h  GPB: Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-   global         7    8.4h  GPB: Cubans in Florida rejoice, see glimmer of hope in US strike
- * turkey         9    5.2h  HDN: Erdoğan warns against uncontrolled AI growth
-   turkey         7    8.4h  BBC Türkçe: Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?
- * atlanta        7    5.3h  WSB-TV: Delta Air Lines announces travel waiver for Cuba flights
- * opinion        9    1.7h  NYT: Mark Kelly: Time to Stop This Reckless President
-   opinion        8   45.3h  T24: Medya Ombudsmanı | Faruk Bildirici | Trump’ı sansürleyip gerçeği çarpıttılar
-   opinion        8    1.1h  NYT: I Backed the Cuban Revolution. It Betrayed Us.
-   opinion        7   13.3h  T24: "Casusluk" davasında tahliye edilen Merdan Yanardağ: İmamoğlu, 19 Mart operasyonlarında Kılıçdaroğlu'nun onayının olduğunu düşünüyor, ben de aynı kanaatteyim
-   opinion        8    4.2h  NYT: We Already Know How to Open Cuba
+PUBLISHED (22) section | score | age | source | title
+ * us-politics    9   49.6h  PBS NewsHour: Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes
+   us-politics    9   14.9h  NYT: Trump Weighs New Round of Major Strikes Against Iran
+   us-politics    8   36.9h  AP: Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force
+   us-politics    8    1.9h  NYT: Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects
+   us-politics    8    7.5h  NYT: Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years
+ * global         8    3.7h  Reuters: From solar power to alleged spying: Trump strikes threaten China-Cuba ties
+   global         8    7.1h  NYT: How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War
+   global         6    6.9h  GPB: India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir
+   global         5    8.4h  HDN: World bids farewell to year of war, AI fears and climate devastation
+   global         7    2.4h  NYT: Inside Ukraine’s Largest Counteroffensive of the Year
+ * turkey         8   13.6h  T24: Bakan Tekin: YouTube, TikTok ve X'i de dava dilekçemize dâhil ettik; maddi ve manevi tazminat talep edeceğiz
+   turkey         8    9.4h  BBC Türkçe: S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?
+   turkey         6    6.2h  BBC Türkçe: Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yedi yaralı entübe edildi
+ * atlanta        9    0.9h  AJC: Arrest warrants filed against Jonesboro mayor after council votes to remove her
+   atlanta        7   18.5h  WSB-TV: 2 former Milton police officers charged with misusing Flock cameras, given $10,000 bond
+   atlanta        8    6.6h  AJC: Guest Column - Voters want the shady deals to stop. Start with Georgia’s Cumberland Island.
+   atlanta        7    2.3h  WSB-TV: Clinician killed in apparent random shooting was Georgia Tech graduate
+ * opinion        9   10.0h  T24: Millî Gazete yazarı Zeki Ceyhan: 2026 fon vurgunu yılı oldu
+   opinion        6   21.2h  NYT: We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.
+   opinion        9   11.7h  T24: Sabah yazarı Donat: Ocak ayında emekli maaşları artacak ama kimse memnun olmayacak, Mehmet Şimşek'in işi zor
+   opinion        9    4.5h  T24: Yaşandı ve bitti: 2026'da ay ay Türkiye’de ve dünyada neler oldu?
+   opinion        8    5.8h  T24: Iğdır'da "nihilist" paylaşımlardan tutuklanan 15 yaşındaki çocuk hakkında emniyet raporu: Okul saldırısı riski olabilir; saldırganları taklit ediyor, çocukların öldürülmesini savunuyor, Nazi sembolleri çiziyor
 
 POSSIBLE REPEATS OF THE LAST 3 DAYS (similarity >= 0.3; may be updates, not repeats)
   (none found, or no earlier runs on file)
 
-FEED PROBLEMS (0)
+FEED PROBLEMS (1)
+  opinion | Sözcü: 0 items sent (empty, all seen, or out of window)

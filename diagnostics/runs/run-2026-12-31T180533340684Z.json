@@ -1,0 +1,1111 @@
+{
+ "started": "2026-12-31T18:05:33.340684+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 436
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 23,
+   "in_window": 23,
+   "unseen": 22,
+   "sent": 22,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 16,
+   "unseen": 16,
+   "sent": 16,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 56,
+   "in_window": 56,
+   "unseen": 56,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 39,
+   "unseen": 39,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 33,
+   "in_window": 33,
+   "unseen": 33,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 23,
+   "unseen": 23,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 99,
+   "unseen": 99,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 88,
+   "in_window": 87,
+   "unseen": 86,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 95,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 39,
+   "unseen": 36,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 5,
+   "in_window": 5,
+   "unseen": 5,
+   "sent": 5,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 55,
+   "in_window": 55,
+   "unseen": 55,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 31,
+   "in_window": 31,
+   "unseen": 30,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 87,
+   "in_window": 86,
+   "unseen": 85,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 0,
+   "in_window": 0,
+   "unseen": 0,
+   "sent": 0,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 41001,
+  "completion_tokens": 3466,
+  "cost": 0.005486500000000001,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 7676,
+    "completion_tokens": 610
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 8166,
+    "completion_tokens": 604
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 8600,
+    "completion_tokens": 701
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5250,
+    "completion_tokens": 502
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5645,
+    "completion_tokens": 760
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5664,
+    "completion_tokens": 289
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 95,
+   "picks": 15,
+   "position_quintiles": [
+    4,
+    4,
+    1,
+    3,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 17,
+    "AP": 25,
+    "BBC": 22,
+    "PBS NewsHour": 16,
+    "NPR": 10,
+    "ProPublica": 5
+   },
+   "by_source_picks": {
+    "NYT": 3,
+    "AP": 5,
+    "BBC": 1,
+    "PBS NewsHour": 5,
+    "NPR": 1
+   },
+   "zero_pick_sources": {
+    "ProPublica": [
+     "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them",
+     "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpaye",
+     "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Stil"
+    ]
+   },
+   "score_min": 8,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 94,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    2,
+    1,
+    2,
+    4
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 13,
+    "AP": 22,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 4,
+    "Guardian": 2,
+    "BBC": 2,
+    "AP": 1,
+    "Reuters": 6
+   },
+   "zero_pick_sources": {},
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 9
+  },
+  "turkey": {
+   "candidates": 98,
+   "picks": 15,
+   "position_quintiles": [
+    10,
+    3,
+    1,
+    1,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 17
+   },
+   "by_source_picks": {
+    "HDN": 10,
+    "BBC Türkçe": 2,
+    "Cumhuriyet": 1,
+    "T24": 2
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı",
+     "Baba Vanga'nın 2027 kehanetinde 4 burcun yüzü gülecek, 1 burç için zor bir yıl başlayacak",
+     "Kahramanmaraş’ta depo yangını, ekipler müdahale ediyor"
+    ],
+    "Now TV": [
+     "Ömür Usta Dizisi 13 Bölüm",
+     "Yeraltı Dizisi 28 Bölüm",
+     "Dizi, Film, Haber, TV"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 75,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    2,
+    5,
+    2,
+    0
+   ],
+   "by_source_candidates": {
+    "AJC": 25,
+    "WSB-TV": 25,
+    "GPB": 25
+   },
+   "by_source_picks": {
+    "AJC": 7,
+    "WSB-TV": 7,
+    "GPB": 1
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "opinion": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    1,
+    0,
+    0,
+    10,
+    4
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "NPR": 5,
+    "BBC": 25,
+    "T24": 24
+   },
+   "by_source_picks": {
+    "NYT": 1,
+    "T24": 14
+   },
+   "zero_pick_sources": {
+    "NPR": [
+     "292: Ard Louis: The Wonder of Science : No Small Endeavor with Lee C. Camp",
+     "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+    ],
+    "BBC": [
+     "'Saints more than matched third best team in country'",
+     "'St Mirren at risk of spending 150th anniversary in the Championship'",
+     "'Confidence surging through Rangers squad'"
+    ]
+   },
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 7,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 3,
+   "distinct_events": 8,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 11,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 75,
+  "groups": 41,
+  "size_histogram": {
+   "1": 28,
+   "2": 6,
+   "3": 1,
+   "4": 3,
+   "5": 1,
+   "6": 1,
+   "9": 1
+  },
+  "auto_merged": [],
+  "weak_links": [
+   {
+    "cluster": "cluster-72",
+    "cluster_size": 2,
+    "similarity": 0.0,
+    "source": "T24",
+    "section": "opinion",
+    "title": "Tarihçi ve yazar Harari'den yapay zekâ uyarısı: En büyük korkum katil robotlar değil, kole"
+   },
+   {
+    "cluster": "cluster-72",
+    "cluster_size": 2,
+    "similarity": 0.0,
+    "source": "NYT",
+    "section": "opinion",
+    "title": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027."
+   },
+   {
+    "cluster": "cluster-9",
+    "cluster_size": 2,
+    "similarity": 0.04,
+    "source": "AP",
+    "section": "us-politics",
+    "title": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force"
+   },
+   {
+    "cluster": "cluster-9",
+    "cluster_size": 2,
+    "similarity": 0.04,
+    "source": "AP",
+    "section": "us-politics",
+    "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his cou"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "global",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-1",
+    "sections": [
+     "global",
+     "us-politics"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "What we know about the U.S. military strike on Cuba"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Armed military vehicles, soldiers, posted in Cuba's capital, Reuters witnesses say"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Trump's Cuba strikes open new chapter with no clear endgame"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-1",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Weighs New Round of Major Strikes Against Iran"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Oil prices up over 5% after report that US is weighing new Iran strikes"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-6",
+    "members": [
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "A Trump-friendly planning panel is voting on his D.C. projects. It could take days"
+     },
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-9",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-11",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "us-politics",
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-25",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year"
+     },
+     {
+      "source": "AP",
+      "section": "global",
+      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners"
+     },
+     {
+      "source": "BBC",
+      "section": "global",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-32",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Ankara seeks US action in letter after S-400 exit"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "US welcomes Türkiye’s S-400 move as step toward F-35 deal"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-34",
+    "members": [
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Bakan Tekin: YouTube, TikTok ve X'i de dava dilekçemize dâhil ettik; maddi ve manevi tazminat talep "
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Ministry to take legal action against 3 social media platforms over child safety"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-41",
+    "members": [
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "23 killed as tour bus plunges into ravine in eastern Türkiye"
+     },
+     {
+      "source": "BBC Türkçe",
+      "section": "turkey",
+      "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yedi yaralı entübe edildi"
+     },
+     {
+      "source": "T24",
+      "section": "turkey",
+      "title": "Erzurum'da facia: Yılbaşını kutlamak için Tiflis'e giden yolcu otobüsü şarampole devrildi; 23 ölü, 6"
+     },
+     {
+      "source": "Cumhuriyet",
+      "section": "turkey",
+      "title": "Erzurum'da katliam gibi kaza... 23 kişi hayatını kaybetti: Otobüsün o görüntüleri ortaya çıktı"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-46",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Arrest warrants filed against Jonesboro mayor after council votes to remove her"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Exclusive: Deputies arrive at embattled Jonesboro mayor’s property as she faces felony charges"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Jonesboro Mayor Donya Sartor faces three felony warrants for alleged evidence tampering"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Jonesboro mayor arrested, released from jail after felony charges"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-60",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Millî Gazete yazarı Zeki Ceyhan: 2026 fon vurgunu yılı oldu"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Fon vurgunu araştırması: Her üç kişiden ikisi haberdar, vurgunu duyanların yüzde 39'u yatırım yapmak"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-64",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Iğdır'da \"nihilist\" paylaşımlardan tutuklanan 15 yaşındaki çocuk hakkında emniyet raporu: Okul saldı"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Iğdır'da \"nihilist paylaşımlar\" gerekçesiyle bir kişi tutuklandı; Emniyet paylaşımların içeriğini aç"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-72",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Tarihçi ve yazar Harari'den yapay zekâ uyarısı: En büyük korkum katil robotlar değil, kolektif bunam"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027."
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.36,
+    "a": "AJC: Guest Column: Why gambling should not be expanded in Georgia",
+    "b": "AJC: Guest column — Georgia’s children in foster care belong to all of us"
+   },
+   {
+    "similarity": 0.3,
+    "a": "AJC: Guest Column - Voters want the shady deals to stop. Start with Georgia’s Cumberl",
+    "b": "AJC: Guest Column: Why gambling should not be expanded in Georgia"
+   },
+   {
+    "similarity": 0.25,
+    "a": "AJC: Guest Column - Voters want the shady deals to stop. Start with Georgia’s Cumberl",
+    "b": "AJC: Guest column — Georgia’s children in foster care belong to all of us"
+   }
+  ]
+ },
+ "repairs": {
+  "omitted_candidate": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+   "link": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
+   "score": 9,
+   "star": true,
+   "age_hours": 49.6,
+   "summary": "Drones and Monroe Doctrine cited by Trump and officials to justify U.S. airstrikes on Cuba."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Weighs New Round of Major Strikes Against Iran",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "score": 9,
+   "star": false,
+   "age_hours": 14.9,
+   "summary": "Trump weighs new round of major strikes against Iran, with Israeli military on high alert."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWFlHNGQzM0txV1Y5UHdya1NpY1FxVUNnR1pWYVM3RS15dUFUOEVLVjZPVEFWTTJZSTNNRlN5QXdGbkpVSzBpQUxOb0V6M3A4aEhSSlFidEpuNW54M2w0YnpZUUZudVFRT3R4VGRUV0RvWHF1Vy0xVER0dHFBTDhpQUgteEZaVEJsei1vd1FfU3VjV0pWc3hzdTZkcW10TjhwdGprUFQ3cEdfWWdkNzlDbHRrTlFtZDJJVWpEejJuY1h2ajdFRFJfSnMxRWw0UVZSVGw3V2ZGWmFFOXNlLWFxbHI5V1U?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 36.9,
+   "summary": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 1.9,
+   "summary": "Federal planning board meets to rush approval of Trump’s construction projects before Democrats take Congress."
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.5,
+   "summary": "Trump signs bill banning Chinese cars from the U.S. for the next 15 years."
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 3.7,
+   "summary": "Trump's strikes on Cuba, from solar power to alleged spying, threaten China-Cuba ties."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 7.1,
+   "summary": "Tehran’s secret plans and a critical mistake reshaped the Iran War after an early Israeli and American attack killed Khamenei."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTN1YnNtMDFkaVlJQmptYWdVZzRGX1MtcUxhRFhZZVdMcDVtQjhCSENROXZBZ2l6YUNvaWRNSjl3X0VvQXZIZG53YllLSjFxRWZIb3Nva2xNWEV3X3BMMURwaHNBOGpsUXBra3VaR0VUdXMtaU1IbzFzeEh6aWgwTjVfNzNkeEpZMWRDcmFtOEoycTcyQXBZLWlsZ3Q0a1hsYzlmOVhzRlZKZEpJR3NFX1haMGE3eUxs?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 6.9,
+   "summary": "India minister reports at least 65 people killed in an avalanche in Himalayan Kashmir."
+  },
+  {
+   "section": "global",
+   "source": "HDN",
+   "title": "World bids farewell to year of war, AI fears and climate devastation",
+   "link": "https://www.hurriyetdailynews.com/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation-231241",
+   "score": 5,
+   "star": false,
+   "age_hours": 8.4,
+   "summary": "The world bid farewell to 2026, a year marked by Middle East conflict, AI ubiquity, and climate-related disasters."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.4,
+   "summary": "Ukraine's largest counteroffensive of the year shows momentum on the battlefield is no longer going Russia's way."
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "title": "Bakan Tekin: YouTube, TikTok ve X'i de dava dilekçemize dâhil ettik; maddi ve manevi tazminat talep edeceğiz",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZVg4WkhoQkhiYVdpeUlLeU5YelhwNi0ya19LZE5FMFJYbW5pMTJVd0VfN0ZvcDd4UlR5VF9NS0dJaVQwdE02c1djQnB6cG5ObVZLVTVGWWIwaXZfRkNQbVZlZlZnWEMzZmllOFBENVl2TEhTeFk5bGVFLTIxM3l6aHlsZWIxQWZnbEtUWDdMUnhXMlluVEQwMDNOelFSdjk2c21IdDZOZXhrZU5YMm4xUGdzRnVlTGg5SE04T1hyWVljanVCLXAtT1M3UTgya01tZTNr?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 13.6,
+   "summary": "Minister Tekin stated YouTube, TikTok, and X are included in a lawsuit seeking material and moral damages for child safety failures."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?",
+   "link": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo?at_medium=RSS&at_campaign=rss",
+   "score": 8,
+   "star": false,
+   "age_hours": 9.4,
+   "summary": "Türkiye announced the removal of Russian S-400 systems, a key obstacle to its potential return to the F-35 fighter jet program."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yedi yaralı entübe edildi",
+   "link": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss",
+   "score": 6,
+   "star": false,
+   "age_hours": 6.2,
+   "summary": "A tour bus traveling from Diyarbakır to Georgia crashed in eastern Türkiye, killing 23 people and injuring 26."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Arrest warrants filed against Jonesboro mayor after council votes to remove her",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGl0QmR5UGxoTEVrbGpaYjBSWDkya0hFVU9lOE52XzYzSjh6RC05SzFiZEoxd1NwR1V2U3U0YXhROVFHeXd6NkFqYnd3V05KVTF5cVJBc2NscTZRLUhkZW9nZV85N2JsWWVBMC03UVFtek9Gd3hyR3k0dkNVTjhXbUVKUEI?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 0.9,
+   "summary": "Jonesboro mayor faces felony warrants for alleged evidence tampering after council votes to remove her."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "2 former Milton police officers charged with misusing Flock cameras, given $10,000 bond",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnQ2ZzRNWVh1TFVXdFlXanZEUk4xRndBNkJGbkFzVGZwTmx3RVVsY3NENm1wOEgwMzhOM0N2MGZoUl9Ob1B1bndGSXNXZ0w1YU9CdmItR0NQTkZ1WW9DSW9rck9EMW1Qb0lTOGpVZzVDTDlELU10ekpWUUdXQ1BSUGNGTDNLVkZWRVhTVWhIZ2hGdDZzOXlhcmpnLTNNWVFQSllBSHV3UDVXT2EyejdtVnE1LXVwZXBjR0pNNzA2VE55enYwamJwTHFvQXl2aUFrWkdZSdIB6AFBVV95cUxNY0JhX3NHRllMMWhGOUtSUDdkT2E0SEFOcDQ3RmY2Y3gxRmpYcVkxRnNQblNWUWsxYlZXUUlfN0JMN1h3blhBRlBabGNxQ3VJcUMyUHg1aHdJNUZyYWxabDNKc0paaW9vNWZWd3YzRXFoNnI3VW5MaDktd2NoMnNydk5DX1FlZGxiTklteWdwLUF3ZnBxNEVraTFZdXBhY25UUEhOdXdnS19OR1Bmek9YNkJTdWRVQVBfd2tkU3dOYUVEQnNyTVptbnZaM1JNdE5JZ2JzTVBuY1JJNS1RZjJlRUhaVTVyTlFN?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 18.5,
+   "summary": "Two former Milton police officers charged with misusing Flock cameras."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Guest Column - Voters want the shady deals to stop. Start with Georgia’s Cumberland Island.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2phZkZTaVh5cVJTb1FZN3NyOG1pNDhNYUgxZEFHY2wyYThPMklUbTI3RkczMUM1ZDNQdzJyeF9GWGY3VnQxd1FITHAwRjJuUzVHWVhBSjVtRUhwX0hvbkdYM0hhVGMxdk1QY1NqSTkyMk0ta0VFVDhYbEs4M2c3WmZnMTNVN0c3RXBz?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 6.6,
+   "summary": "Guest column argues voters want shady deals to stop, starting with Georgia’s Cumberland Island."
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "title": "Clinician killed in apparent random shooting was Georgia Tech graduate",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV3VRVzlDS1U2Z0hrc1ZYZ1d3MDcxSjgxb1lwVWMtRWlvdDFvZzB3cU14UWxpU20yNi1hQndzSUdMZEVpOE1rWW52MDhSakhWcWVqX0UxZHdsbEhZcDJYNjYySjczalVyX3dHOG0xd0FiVkZHZDJtUWVsZWxhN0RMNFRWSmdZdmo3X0NYMEYteHdsWXl3Wk1OUHZGSEJaVzJsU2VSMHVEZF9vMFNoZEM2NVAzMnpfa0RRSVhBcy04cTdTRGhqcm5XcU4tdDE1RW10NVE?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 2.3,
+   "summary": "Clinician killed in an apparent random shooting was a Georgia Tech graduate."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Millî Gazete yazarı Zeki Ceyhan: 2026 fon vurgunu yılı oldu",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHNPMHplS2toamhpaHhjaEFHYjVLX0QwOWMycXpmUnFkMnNsUXowTkxqMmtneHVua0NGZ2NOMzVoVHhWd21LSjVZamNRWEJPRmE1SFB2SlJ4VFRSTmw4VG9PMFNhcGxSZVhid3hIb1l4WWllN3dnellFNFlZRXRITXhFSkQ5Y0cyZHo0Q0FJSGR0bVZFdDNKTg?oc=5",
+   "score": 9,
+   "star": true,
+   "age_hours": 10.0,
+   "summary": "Millî Gazete writer Zeki Ceyhan states that 2026 was a year of fund fraud."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.",
+   "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+   "score": 6,
+   "star": false,
+   "age_hours": 21.2,
+   "summary": "The danger of AI can no longer be ignored; bipartisan congressional action is needed in 2027."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Sabah yazarı Donat: Ocak ayında emekli maaşları artacak ama kimse memnun olmayacak, Mehmet Şimşek'in işi zor",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNEtQaDhsbE83QTlvRVoyMGh5RG43V2VGZkdJVGtwdzhNTlEwb2F0dGg1ZVBWMTdGd1hlOGN2Qks3UTNjNjdWVWdaT0RHSnM5eEtrYXJseHRlQ2xVXy1UU1liZlhTT3UwUFNYM2JEVGhnR01DRi1DZTZib0xYcTNYcFJVOEhHcU1OcHZYSUpiMnFNZ3dIVXVuNDJrYW1pVHhsWDVuUmtwTzBadzZyOHktWl9DR0lOQW55S3FrYWtrUS1uYzZmempERWtOTWtJQUlhd2lSZVl4UQ?oc=5",
+   "score": 9,
+   "star": false,
+   "age_hours": 11.7,
+   "summary": "Retirement pensions will increase in January, but no one will be satisfied; Mehmet Şimşek's job is difficult."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Yaşandı ve bitti: 2026'da ay ay Türkiye’de ve dünyada neler oldu?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMWN5V1ZaTE9UNENRSWEzaGUteGh4SFotZVdxcUVWVWFZVDFjcGNINUNtUGhmR0Q3QmdCS3dDNzlJamNYVURDS19VTHY4djJzZU5RMGpYcHR3U25tUzYtWUYtaDFnZElXS1lvWVBFTEFDcjVadjgtLTNtcmgzR1ExS3AwMXlILUstN2U4RnhwWURBOUdhWGg5bzRHUQ?oc=5",
+   "score": 9,
+   "star": false,
+   "age_hours": 4.5,
+   "summary": "A month-by-month review of significant events in Turkey and the world during 2026."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "Iğdır'da \"nihilist\" paylaşımlardan tutuklanan 15 yaşındaki çocuk hakkında emniyet raporu: Okul saldırısı riski olabilir; saldırganları taklit ediyor, çocukların öldürülmesini savunuyor, Nazi sembolleri çiziyor",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPMmtFUzVvQXF0dnZGOXRvYXRHM1FkN2MyQzBjWEZaQkU5Z2NENU5DZ2ZZWjh1dWhMZVRyVG90V3hjeVV4ektoelgtcnZuY1JiUHdod1JTZVp4M1J2UkJqcGhzTUY2dkJiakhpN1dQdG5yaEtBcTl2cFg4UXdEQXc3ZENRQmQ0Qk51S0xob0d3V1Zhb2RleGxJaC1LczZWbGJQc1NhSjZEc1RsSWhzVW5XWXVqRENjdmxVVVZaWVFkSkQzNjlWOU9FeHBGb19HRk1HOVVnX29oNVpvall1bTBMSFFYQkpHWVF1Q0JvY3NfY3BOX1dkM05JcTBsVG9aeC11X3hMOVE4ZVhGWTg1RUswaHgtaTM5R29QUk5Zd1RoTlVWemRtMDJUSl9MRHFDdWdkbk5jYk1JVVd6WXdrTDZPTWwzaS1tbW9NTHlwdW1CNnpjeGpfUFRB?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.8,
+   "summary": "A police report on a 15-year-old arrested for 'nihilist' posts in Iğdır indicates a risk of school attacks."
+  }
+ ],
+ "repeats": [],
+ "finished": "2026-12-31T18:05:54.886095+00:00",
+ "seconds": 21.5
+}
