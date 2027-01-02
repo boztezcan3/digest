@@ -1,0 +1,1095 @@
+{
+ "started": "2027-01-02T17:03:06.008011+00:00",
+ "model": "google/gemini-2.5-flash-lite",
+ "status": "ok",
+ "error": null,
+ "notes": {
+  "candidates_after_dedupe": 421
+ },
+ "counters": {},
+ "events": [],
+ "feeds": [
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 18,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NYT",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "returned": 24,
+   "in_window": 16,
+   "unseen": 16,
+   "sent": 16,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "returned": 20,
+   "in_window": 20,
+   "unseen": 20,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "returned": 10,
+   "in_window": 10,
+   "unseen": 10,
+   "sent": 10,
+   "error": null
+  },
+  {
+   "section": "us-politics",
+   "source": "ProPublica",
+   "returned": 20,
+   "in_window": 2,
+   "unseen": 2,
+   "sent": 2,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "returned": 62,
+   "in_window": 62,
+   "unseen": 62,
+   "sent": 15,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Guardian",
+   "returned": 45,
+   "in_window": 41,
+   "unseen": 41,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "returned": 42,
+   "in_window": 39,
+   "unseen": 39,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "AP",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "global",
+   "source": "Reuters",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "returned": 64,
+   "in_window": 22,
+   "unseen": 22,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "returned": 16,
+   "in_window": 15,
+   "unseen": 15,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Cumhuriyet",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Sözcü",
+   "returned": 50,
+   "in_window": 50,
+   "unseen": 50,
+   "sent": 12,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "T24",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 100,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "turkey",
+   "source": "Now TV",
+   "returned": 100,
+   "in_window": 89,
+   "unseen": 89,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "returned": 83,
+   "in_window": 81,
+   "unseen": 79,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "WSB-TV",
+   "returned": 100,
+   "in_window": 100,
+   "unseen": 98,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "returned": 100,
+   "in_window": 90,
+   "unseen": 89,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "returned": 50,
+   "in_window": 37,
+   "unseen": 35,
+   "sent": 20,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "NPR",
+   "returned": 3,
+   "in_window": 3,
+   "unseen": 3,
+   "sent": 3,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "returned": 49,
+   "in_window": 49,
+   "unseen": 49,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "returned": 25,
+   "in_window": 25,
+   "unseen": 21,
+   "sent": 21,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "returned": 81,
+   "in_window": 79,
+   "unseen": 77,
+   "sent": 25,
+   "error": null
+  },
+  {
+   "section": "opinion",
+   "source": "Sözcü",
+   "returned": 2,
+   "in_window": 2,
+   "unseen": 2,
+   "sent": 2,
+   "error": null
+  }
+ ],
+ "usage": {
+  "calls": 6,
+  "prompt_tokens": 39209,
+  "completion_tokens": 3504,
+  "cost": 0.005322499999999999,
+  "by_label": {
+   "selection:us-politics": {
+    "calls": 1,
+    "prompt_tokens": 7792,
+    "completion_tokens": 559
+   },
+   "selection:global": {
+    "calls": 1,
+    "prompt_tokens": 7254,
+    "completion_tokens": 696
+   },
+   "selection:turkey": {
+    "calls": 1,
+    "prompt_tokens": 8846,
+    "completion_tokens": 745
+   },
+   "selection:atlanta": {
+    "calls": 1,
+    "prompt_tokens": 5214,
+    "completion_tokens": 611
+   },
+   "selection:opinion": {
+    "calls": 1,
+    "prompt_tokens": 5047,
+    "completion_tokens": 600
+   },
+   "cluster": {
+    "calls": 1,
+    "prompt_tokens": 5056,
+    "completion_tokens": 293
+   }
+  }
+ },
+ "selection": {
+  "us-politics": {
+   "candidates": 93,
+   "picks": 15,
+   "position_quintiles": [
+    0,
+    5,
+    3,
+    4,
+    3
+   ],
+   "by_source_candidates": {
+    "NYT": 20,
+    "AP": 25,
+    "BBC": 16,
+    "PBS NewsHour": 20,
+    "NPR": 10,
+    "ProPublica": 2
+   },
+   "by_source_picks": {
+    "AP": 6,
+    "BBC": 2,
+    "PBS NewsHour": 4,
+    "NPR": 3
+   },
+   "zero_pick_sources": {
+    "NYT": [
+     "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+     "Trump Declassifies Sensitive Intelligence on Iran",
+     "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care."
+    ],
+    "ProPublica": [
+     "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on De",
+     "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them"
+    ]
+   },
+   "score_min": 8,
+   "score_median": 9,
+   "score_max": 9
+  },
+  "global": {
+   "candidates": 83,
+   "picks": 15,
+   "position_quintiles": [
+    7,
+    6,
+    1,
+    1,
+    0
+   ],
+   "by_source_candidates": {
+    "NYT": 14,
+    "Guardian": 20,
+    "BBC": 15,
+    "AP": 9,
+    "Reuters": 25
+   },
+   "by_source_picks": {
+    "NYT": 5,
+    "Guardian": 8,
+    "BBC": 1,
+    "Reuters": 1
+   },
+   "zero_pick_sources": {
+    "AP": [
+     "Stockton throws 2 touchdown passes as top seed Georgia rolls past BYU 31-15 in Peach quart",
+     "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico electi",
+     "Carr throws 3 TDs after long layoff as Notre Dame beats Iowa in Cotton to move into CFP se"
+    ]
+   },
+   "score_min": 7,
+   "score_median": 8,
+   "score_max": 10
+  },
+  "turkey": {
+   "candidates": 99,
+   "picks": 15,
+   "position_quintiles": [
+    13,
+    2,
+    0,
+    0,
+    0
+   ],
+   "by_source_candidates": {
+    "HDN": 20,
+    "BBC Türkçe": 12,
+    "Cumhuriyet": 12,
+    "Sözcü": 12,
+    "T24": 25,
+    "Now TV": 18
+   },
+   "by_source_picks": {
+    "HDN": 13,
+    "BBC Türkçe": 1,
+    "Cumhuriyet": 1
+   },
+   "zero_pick_sources": {
+    "Sözcü": [
+     "Gökçeada’da teknesi batan balıkçı yüzerek kurtuldu",
+     "Kayıp olarak aranıyordu: Balat Sahili'nde cesedi bulundu",
+     "Ferdi Tayfur unutulmadı! Sevenleri 2’nci yılında Yeniköy Mezarlığı’na akın etti"
+    ],
+    "T24": [
+     "#abdulkadir altay",
+     "İsrail Başbakanı Eisenkot, \"Uzun süre hazırlandık\" dedi, saldırıların 'sınırlı' olduğunu s",
+     "Gizliliği kaldırıldı: ABD'nin İran'a yönelik yeni saldırılarına gerekçe gösterdiği istihba"
+    ],
+    "Now TV": [
+     "Anne Yarısı Dizisi 13 Bölüm",
+     "Ömür Usta Dizisi 11 Bölüm",
+     "Yeraltı Dizisi 29 Bölüm"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  },
+  "atlanta": {
+   "candidates": 74,
+   "picks": 15,
+   "position_quintiles": [
+    3,
+    5,
+    1,
+    4,
+    2
+   ],
+   "by_source_candidates": {
+    "AJC": 24,
+    "WSB-TV": 25,
+    "GPB": 25
+   },
+   "by_source_picks": {
+    "AJC": 6,
+    "WSB-TV": 3,
+    "GPB": 6
+   },
+   "zero_pick_sources": {},
+   "score_min": 6,
+   "score_median": 7,
+   "score_max": 8
+  },
+  "opinion": {
+   "candidates": 72,
+   "picks": 15,
+   "position_quintiles": [
+    6,
+    2,
+    1,
+    1,
+    5
+   ],
+   "by_source_candidates": {
+    "NYT": 19,
+    "NPR": 3,
+    "BBC": 25,
+    "T24": 21,
+    "AJC": 2,
+    "Sözcü": 2
+   },
+   "by_source_picks": {
+    "NYT": 8,
+    "BBC": 1,
+    "T24": 5,
+    "AJC": 1
+   },
+   "zero_pick_sources": {
+    "NPR": [
+     "Morning Edition",
+     "Why does your favorite chocolate bar taste different? : Control F",
+     "292: Ard Louis: The Wonder of Science : No Small Endeavor with Lee C. Camp"
+    ],
+    "Sözcü": [
+     "İngiltere'de öğretmensiz eğitim modeli başlıyor",
+     "Amerika'nın Nostradamus'u”ndan 2027 kehaneti"
+    ]
+   },
+   "score_min": 5,
+   "score_median": 7,
+   "score_max": 9
+  }
+ },
+ "sections": {
+  "us-politics": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 5,
+   "taken_by_earlier_section": 0,
+   "stopped": "ran out of events"
+  },
+  "global": {
+   "quota": 6,
+   "published": 5,
+   "distinct_events": 7,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "turkey": {
+   "quota": 4,
+   "published": 2,
+   "distinct_events": 12,
+   "taken_by_earlier_section": 2,
+   "stopped": "ran out of events"
+  },
+  "atlanta": {
+   "quota": 4,
+   "published": 4,
+   "distinct_events": 7,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  },
+  "opinion": {
+   "quota": 5,
+   "published": 5,
+   "distinct_events": 13,
+   "taken_by_earlier_section": 0,
+   "stopped": "quota reached"
+  }
+ },
+ "clusters": {
+  "ai_clustering": "ok",
+  "candidates": 74,
+  "groups": 40,
+  "size_histogram": {
+   "1": 32,
+   "2": 6,
+   "9": 1,
+   "21": 1
+  },
+  "auto_merged": [
+   {
+    "similarity": 0.46,
+    "a": "PBS NewsHour: Live updates: U.S., Israel launch new strikes against Iran",
+    "b": "PBS NewsHour: WATCH: Trump speaks after new U.S.-Israel strikes on Iran"
+   }
+  ],
+  "weak_links": [
+   {
+    "cluster": "cluster-15",
+    "cluster_size": 9,
+    "similarity": 0.03,
+    "source": "Cumhuriyet",
+    "section": "turkey",
+    "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 'Ateşkes sağlanarak çatışmaların yerini diplomasinin alma"
+   },
+   {
+    "cluster": "cluster-15",
+    "cluster_size": 9,
+    "similarity": 0.08,
+    "source": "Guardian",
+    "section": "global",
+    "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the sam"
+   },
+   {
+    "cluster": "cluster-13",
+    "cluster_size": 2,
+    "similarity": 0.09,
+    "source": "AP",
+    "section": "us-politics",
+    "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba"
+   },
+   {
+    "cluster": "cluster-13",
+    "cluster_size": 2,
+    "similarity": 0.09,
+    "source": "Guardian",
+    "section": "global",
+    "title": "Two Democrats call for Trump’s impeachment over US military strikes in Iran"
+   },
+   {
+    "cluster": "cluster-15",
+    "cluster_size": 9,
+    "similarity": 0.1,
+    "source": "NYT",
+    "section": "global",
+    "title": "Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says"
+   }
+  ],
+  "cross_section": [
+   {
+    "cluster": "cluster-0",
+    "sections": [
+     "global",
+     "turkey",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-13",
+    "sections": [
+     "global",
+     "us-politics"
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "sections": [
+     "global",
+     "turkey"
+    ]
+   }
+  ],
+  "multi_member_clusters": [
+   {
+    "cluster": "cluster-0",
+    "members": [
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Live updates: U.S., Israel launch new strikes against Iran"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "NPR special coverage: Trump holds press conference on renewed Iran strikes"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news"
+     },
+     {
+      "source": "NPR",
+      "section": "us-politics",
+      "title": "Trump holds news conference on renewed attacks on Iran"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "US and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf"
+     },
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "WATCH: Trump speaks after new U.S.-Israel strikes on Iran"
+     },
+     {
+      "source": "BBC",
+      "section": "us-politics",
+      "title": "What we know about US and Israel's latest strikes on Iran"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Why have the US and Israel launched fresh airstrikes on Iran?"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Targets of Recent Strikes Include Nuclear Complexes and Embassies"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "The U.S. and Israel have launched new strikes against Iran"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "global",
+      "title": "US and Israel target Iran’s leaders as Tehran's retaliation kills at least 16 across Gulf"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say"
+     },
+     {
+      "source": "Reuters",
+      "section": "global",
+      "title": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war"
+     },
+     {
+      "source": "GPB",
+      "section": "global",
+      "title": "Trump holds news conference on renewed attacks on Iran"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Middle East on high alert after US-Israeli strikes on Iran"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "US, Israel press Iran offensive as Trump vows ‘total victory’"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-5",
+    "members": [
+     {
+      "source": "PBS NewsHour",
+      "section": "us-politics",
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes"
+     },
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-13",
+    "members": [
+     {
+      "source": "AP",
+      "section": "us-politics",
+      "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Two Democrats call for Trump’s impeachment over US military strikes in Iran"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-15",
+    "members": [
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Trump says US will ‘continue until we have destroyed Iran’s war machine’ as he rails against Democra"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats"
+     },
+     {
+      "source": "Guardian",
+      "section": "global",
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency"
+     },
+     {
+      "source": "NYT",
+      "section": "global",
+      "title": "Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Fidan holds emergency talks on Iran with regional counterparts"
+     },
+     {
+      "source": "Cumhuriyet",
+      "section": "turkey",
+      "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 'Ateşkes sağlanarak çatışmaların yerini diplomasinin almasını bekli"
+     },
+     {
+      "source": "HDN",
+      "section": "turkey",
+      "title": "Türkiye denies use of its airspace in strikes on Iran"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-52",
+    "members": [
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Family seeks justice after 1-month-old baby killed in New Year’s Eve crash in Cobb County"
+     },
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Girl dies after New Year’s Eve car crash in Cobb County"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-56",
+    "members": [
+     {
+      "source": "AJC",
+      "section": "atlanta",
+      "title": "Gwinnett police probe killing of man found outside building on New Year’s Day"
+     },
+     {
+      "source": "WSB-TV",
+      "section": "atlanta",
+      "title": "Man found shot to death outside Gwinnett home on New Year’s Day"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-64",
+    "members": [
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "How Democrats Can Form a Lasting Governing Majority"
+     },
+     {
+      "source": "NYT",
+      "section": "opinion",
+      "title": "How Democrats Can Win in 2028"
+     }
+    ]
+   },
+   {
+    "cluster": "cluster-70",
+    "members": [
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "Fon vurgunu araştırması: Her üç kişiden ikisi haberdar, vurgunu duyanların yüzde 39'u yatırım yapmak"
+     },
+     {
+      "source": "T24",
+      "section": "opinion",
+      "title": "T24 okurları 2026 yılının kelimesini seçti: Fon skandalı"
+     }
+    ]
+   }
+  ],
+  "audit_pairs": [
+   {
+    "similarity": 0.35,
+    "a": "GPB: News Articles: Israel Iran",
+    "b": "GPB: Trump holds news conference on renewed attacks on Iran"
+   },
+   {
+    "similarity": 0.24,
+    "a": "BBC: Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "b": "Guardian: Trump lashes out with madness and fire in Iran as his power grows weaker at home"
+   },
+   {
+    "similarity": 0.24,
+    "a": "GPB: The U.S. and Israel have launched new strikes against Iran",
+    "b": "GPB: News Articles: Israel Iran"
+   },
+   {
+    "similarity": 0.21,
+    "a": "AJC: Guest column: Tort reform protects insurance companies. What about injured Georg",
+    "b": "AJC: Guest column: Why term limits for Supreme Court justices are a bad idea"
+   },
+   {
+    "similarity": 0.2,
+    "a": "Guardian: Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab ",
+    "b": "Guardian: Why have the US and Israel launched fresh airstrikes on Iran?"
+   }
+  ]
+ },
+ "repairs": {
+  "bad_or_repeated_index": 1
+ },
+ "published": [
+  {
+   "section": "us-politics",
+   "source": "BBC",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "score": 9,
+   "star": true,
+   "age_hours": 13.6,
+   "summary": "Analysis: Trump reignites Iran war and readies for fight with Congress."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+   "link": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+   "score": 9,
+   "star": false,
+   "age_hours": 3.4,
+   "summary": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes."
+  },
+  {
+   "section": "us-politics",
+   "source": "NPR",
+   "title": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+   "link": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "score": 9,
+   "star": false,
+   "age_hours": 4.4,
+   "summary": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs."
+  },
+  {
+   "section": "us-politics",
+   "source": "AP",
+   "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 14.6,
+   "summary": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba."
+  },
+  {
+   "section": "us-politics",
+   "source": "PBS NewsHour",
+   "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
+   "score": 8,
+   "star": false,
+   "age_hours": 17.5,
+   "summary": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran."
+  },
+  {
+   "section": "global",
+   "source": "NYT",
+   "title": "Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "score": 8,
+   "star": true,
+   "age_hours": 0.1,
+   "summary": "Trump vows to continue large-scale strikes on Iran, citing increased threats and aiming to dismantle Iranian threats."
+  },
+  {
+   "section": "global",
+   "source": "BBC",
+   "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+   "score": 7,
+   "star": false,
+   "age_hours": 3.5,
+   "summary": "Commentary suggests successful wars have clear objectives, which this renewed conflict with Iran lacks."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "News Articles: Israel Iran",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KMDh0MmNOYjViakphRW80X1BqOTk4YTlQYXVIUzN6V0V1QkMzbFhYMHE3bmpVcV9SaGZ1R0tFUnBlQVMzMTJHdEFiRmQ1SU55TzZnY1F0WWE?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 13.7,
+   "summary": "News Articles: Israel Iran."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "News Wrap: Russian strikes target Ukraine's drone facilities | Watch PBS News Hour Online | PBS",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTVZ1UHVhWGF0b3JldWtvU1pTcklLbXhTcGtqTl9VeEVnN2U5eTFSblZmRWdsT0RscmJlOUNtWU1xR1NkSm9jUWtzdmVvSlpfaF9rWko5aGtpdGpMYjFJODJhempZbUNuZVg4YndRMG5oZW9SaEI5bkFxcFpvR0FwYTdfclJYVEhNYjU3M3lDN0lUSDBRTHJValZ2TWt0RkFjRGFYbE1RQlZIcmFtcXM2clgtUFhQeGFuN2NvVURHN1lYcDE1TkNqR0ZPRlQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 25.3,
+   "summary": "News Wrap: Russian strikes target Ukraine's drone facilities."
+  },
+  {
+   "section": "global",
+   "source": "GPB",
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSFM4aGoxWTVqTjJUZkpfbl9EbUNVeUxBREVadUtIQUN5dkJEc0FaS3VpYXllNC1yUnk3blZZYXNsZU1jcVNTLTcyanpJX3Axc09qaERrRnpDcy1CMjhUNFUwSk9CXzF2TjdQZWhKeTctOVFXeGl5bElFNmR1RGRSekluM3JYVUszLVNNV3FZdFJpOEltSmtCcDA0SVJSWTVxMzk4eEJqbGwtUQ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 29.2,
+   "summary": "Pope urges peace and salvation for world dominated by 'worship of power'."
+  },
+  {
+   "section": "turkey",
+   "source": "HDN",
+   "title": "Türkiye condemns Israel’s deadly New Year’s Day attacks on Gaza",
+   "link": "https://www.hurriyetdailynews.com/turkiye-condemns-israels-deadly-new-years-day-attacks-on-gaza-231294",
+   "score": 9,
+   "star": true,
+   "age_hours": 11.1,
+   "summary": "Türkiye condemns Israel's New Year's Day attacks on Gaza, stating they undermine peace efforts and regional stability."
+  },
+  {
+   "section": "turkey",
+   "source": "BBC Türkçe",
+   "title": "Enflasyon rakamları açıklanacak: Beklentiler ne yönde?",
+   "link": "https://www.bbc.com/turkce/articles/c5pvvkmzmjedo?at_medium=RSS&at_campaign=rss",
+   "score": 6,
+   "star": false,
+   "age_hours": 27.0,
+   "summary": "Turkey's inflation rate is expected to fall below 30% in December, with official figures due January 4."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Guest column: Tort reform protects insurance companies. What about injured Georgians?",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84NkYwR3dmRVp4NnRVTXdEZnZJMVZzSm1HTnk1NHpKaDF6Y0lzdnp5eW5pUUZNWHJaMURySzhKMGsxTXZXWEpmM1RFUndOclJ1Yng1ODJRMmRQTDdrMnpMU3VLeVdQak9kY1ljd3ZCN3psZFE?oc=5",
+   "score": 8,
+   "star": true,
+   "age_hours": 6.1,
+   "summary": "Guest column argues tort reform protects insurance companies at the expense of injured Georgians."
+  },
+  {
+   "section": "atlanta",
+   "source": "GPB",
+   "title": "Is Private Equity Ruining Everything?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVZHX3pEaWZheTlxRGNqZlhydGczQWZ1OTBsVktDSXFfQjFqZmt6bDI4OU14ZWxYQ2RITEdNOWxqODdPNy1DbzdRUllaR1ZWZDczQXpWWmtvdEZWUTNrV0hLWVI3RGlKemZLa3FULVFoMlVndTRoSmh3cjNVVWc2Um8yeWV3ZU9kMExGYXlmX0FnQQ?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 16.3,
+   "summary": "Is Private Equity Ruining Everything?"
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Murder case dismissed after 3 years in limbo on ‘dead docket’",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zeVgzZEo3RXZWckxrZVhjYU5BSkdMbGM3c0hudGw5VHhDY1E0MG1zR01vZ2pxUlBlSHNKRHh6N2Y5SUhaQ1BybWhtU0JXc2pCS3Y2RDRKS2Naa0VETnJfVDBjdTFXY05lQ2c0V3BTSWE?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 5.1,
+   "summary": "Murder case dismissed after three years in limbo on 'dead docket'."
+  },
+  {
+   "section": "atlanta",
+   "source": "AJC",
+   "title": "Girl dies after New Year’s Eve car crash in Cobb County",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tQTE0ZkQxYm55SDFmVjZCRFB2b193VnRQSi1qTERKNWRUN0NaWmh4WUhHWDRqNDFOcjkxSXNlVnlOS2FlWlFoODZJdFBmdkxlRFJreE9ReU8xcnZyb2t5QVBXZEZCelJxeTlJ?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 18.6,
+   "summary": "Girl dies after New Year’s Eve car crash in Cobb County."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Cuba Is a Distraction. A Bigger Global Game Is Afoot.",
+   "link": "https://www.nytimes.com/2027/01/02/opinion/cuba-trump-putin-xi.html",
+   "score": 9,
+   "star": true,
+   "age_hours": 2.3,
+   "summary": "Trump’s Donroe Doctrine may impact Europe and Asia more than the Americas, suggesting a larger global game is underway."
+  },
+  {
+   "section": "opinion",
+   "source": "BBC",
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ckN0NUZTRUFRRVpleUs0aXJfRmFLVDNGXzhXcldqWmpScm9OVUtKOFRMNjQwM05DWmZEdHZDRjVTQ1dWUFpYX3h5VTlHcXhBMFRLbWZBaUhtbEU?oc=5",
+   "score": 8,
+   "star": false,
+   "age_hours": 15.3,
+   "summary": "Canada, under Carney, is actively pushing back against Trump's policies, adopting a firm stance."
+  },
+  {
+   "section": "opinion",
+   "source": "AJC",
+   "title": "Buying a Car in 2027? Here's What to Expect.",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lN0E2aVUxaUk4SVRFT0VQdFBYMU80R2ZoQkJMNnBpazZCVEExVDltTE5BSGNsYWQ5NEg4dlVPcFpua01MSDhQdllUSzhyRFNCZEhhMm5feXVoZkNyd1JlX0t0N3pZdGs?oc=5",
+   "score": 7,
+   "star": false,
+   "age_hours": 30.1,
+   "summary": "Advice for consumers on what to expect when buying a car in 2027."
+  },
+  {
+   "section": "opinion",
+   "source": "T24",
+   "title": "2023 seçimleri öncesinde CHP'nin masasındaki anket: Kılıçdaroğlu kaybediyordu; Yavaş ve İmamoğlu, Erdoğan’ı ikinci turda geçiyordu",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzZnTjBsNXgtc1NmNlZUYmFORWhpVWFpNGZnYVZydlh0QTZLMWZNRmlqLUR1eU8tMkxtTFBHLUdrV2ZDMEZKSUxJaEVDZl9VT0FCMVViNXB1RlQ4T2lNcTdhYURpWmFWV1lOdEtQRWtIYTA0ZnJVUFFJd0t1MGJuLXZzT29jNENkeEJXOXY5bVJCUGpkY2t5QktCSS0zLWQ5ek90OG9yOVNlUkxLdmJqZE1iWlRzeVRuWV9LWDQ3ZTdURG1WYjhmZC11cWxZQ2pZYjllRG5IdEQ5dXB0Qnc?oc=5",
+   "score": 6,
+   "star": false,
+   "age_hours": 59.3,
+   "summary": "A pre-2023 election poll indicated Kılıçdaroğlu was losing, while Yavaş and İmamoğlu could beat Erdoğan in a runoff."
+  },
+  {
+   "section": "opinion",
+   "source": "NYT",
+   "title": "Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+   "link": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+   "score": 8,
+   "star": false,
+   "age_hours": 20.2,
+   "summary": "Banning Chinese EVs could hinder Detroit's progress, despite their sleek design, affordability, and efficiency."
+  }
+ ],
+ "repeats": [],
+ "finished": "2027-01-02T17:03:27.611113+00:00",
+ "seconds": 21.6
+}
